@@ -24,6 +24,56 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-mengeong-sambil-bawa-mainan-malam",
+    title: "Konser Tengah Malam dengan Tikus-tikusan: Kenapa Kucing Suka Mengeong Sambil Membawa Mainan?",
+    category: "Perilaku",
+    excerpt:
+      "Tengah malam terdengar meong panjang, ternyata anabul sedang pawai bawa mainan. Yuk pahami alasannya dan cara menanggapinya tanpa kurang tidur.",
+    date: "2026-11-29",
+    readTime: 4,
+    author: "Tim Deholic Cattery",
+    icon: "heart",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-mengeong-sambil-bawa-mainan-malam.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga berjalan di lorong rumah yang remang pada malam hari sambil menggigit mainan tikus-tikusan, cahaya lampu tidur hangat, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Jam sebelas malam. Lampu sudah dimatikan, selimut sudah pas di dagu, mata mulai berat. Lalu dari arah ruang tengah terdengar suara yang tidak biasa: "Mrrraaaoooww... mrrroowww..." Panjang, dalam, agak dramatis, seperti penyanyi opera yang sedang pemanasan. Kamu bangun, mengintip, dan di sana dia: anabul berjalan pelan dengan tikus-tikusan di mulutnya, mengeong sepanjang lorong seolah sedang mengumumkan sesuatu yang sangat penting.</p>
+      <p>Kalau anabul di rumahmu punya "pertunjukan malam" seperti ini, kamu tidak sendirian. Banyak pemilik kucing mengenal momen parade mainan sambil bersuara ini. Yuk kita bahas kenapa hal ini bisa terjadi dan bagaimana menanggapinya tanpa harus kehilangan jam tidur.</p>
+
+      <h2>Suaranya beda dari meong biasa</h2>
+      <p>Hal pertama yang sering bikin pemilik heran: suara saat membawa mainan ini biasanya terdengar lain. Lebih berat, lebih panjang, kadang agak teredam karena mulutnya sedang penuh. Kucing memang punya banyak ragam suara, dan masing-masing bisa muncul dalam situasi yang berbeda. Kalau kamu ingin kenalan lebih jauh dengan "kosakata" anabul, artikel <a href="/artikel/arti-suara-kucing-meong-dengkur-desis/">arti suara kucing buat pemula</a> bisa jadi titik awal yang seru.</p>
+      <p>Yang jelas, suara ini umumnya bukan tanda marah. Pada banyak kucing, ia muncul bersama ekor yang tegak dan langkah yang santai, alias suasana hati yang cukup percaya diri.</p>
+
+      <h2>Kenapa harus malam-malam?</h2>
+      <p>Kucing secara alami cenderung lebih aktif di waktu senja dan dini hari. Saat rumah mulai sepi dan kamu bersiap tidur, sebagian anabul justru baru masuk "jam kerja". Energi yang belum tersalurkan seharian bisa keluar dalam bentuk zoomies, dan pada sebagian kucing, dalam bentuk parade mainan lengkap dengan narasi suara. Kalau anabulmu juga suka balapan di lorong tengah malam, kamu mungkin akan merasa akrab dengan artikel <a href="/artikel/zoomies-kucing-tengah-malam/">kenapa kucing kena zoomies</a>.</p>
+
+      <h2>Beberapa kemungkinan alasannya</h2>
+      <p>Kita tidak bisa membaca pikiran anabul, jadi anggap ini sebagai dugaan yang masuk akal, bukan kepastian:</p>
+      <ul>
+        <li><strong>Insting berburu yang "selesai".</strong> Mainan yang dibawa di mulut mirip dengan mangsa yang baru ditangkap. Bagi sebagian kucing, membawa "tangkapan" sambil bersuara terasa seperti bagian dari ritual berburu, walaupun mangsanya cuma tikus-tikusan bulu.</li>
+        <li><strong>Memanggil kamu.</strong> Banyak kucing belajar bahwa suara tertentu membuat pemiliknya datang. Kalau dulu kamu pernah bangun dan memujinya, wajar kalau ia mengulang trik yang sama.</li>
+        <li><strong>Mengajak main.</strong> Mainan di mulut plus suara keras bisa jadi undangan: "Ayo, lempar ini lagi!"</li>
+        <li><strong>Membawa ke tempat aman.</strong> Sebagian kucing suka memindahkan mainan ke spot favorit, misalnya dekat kasur atau mangkuk makan. Ini masih bersaudara dengan kebiasaan membawa "hadiah" yang pernah kita bahas di artikel <a href="/artikel/kucing-membawa-hadiah-dan-menyembunyikan-mainan/">kenapa kucing suka bawa hadiah dan sembunyikan mainan</a>.</li>
+      </ul>
+
+      <h2>Cara menanggapinya dengan santai</h2>
+      <p>Kabar baiknya, perilaku ini umumnya tidak perlu dihentikan. Yang bisa kita lakukan adalah membuatnya lebih "ramah jam tidur":</p>
+      <ol>
+        <li><strong>Jadwalkan sesi main sebelum tidur.</strong> Ajak anabul bermain aktif sekitar 10 sampai 15 menit di malam hari, misalnya dengan mainan pancing. Akhiri dengan membiarkannya "menangkap" mainannya, lalu beri makan malam kecil. Banyak kucing jadi lebih tenang setelah rangkaian main, makan, lalu istirahat.</li>
+        <li><strong>Beri pujian singkat, bukan pesta.</strong> Kalau ia datang membawa mainan, ucapkan "pinter" dengan suara pelan dan elus sebentar. Tidak perlu bangun lalu main heboh jam dua pagi, karena itu bisa mengajarinya bahwa konser malam selalu berhasil.</li>
+        <li><strong>Simpan mainan favorit di malam hari.</strong> Kalau suaranya benar-benar mengganggu tidur, coba simpan mainan andalannya dan sisakan mainan yang lebih "kalem" di luar.</li>
+        <li><strong>Rotasi mainan.</strong> Ganti-ganti mainan beberapa hari sekali supaya siang hari pun terasa seru, sehingga energi tidak menumpuk untuk malam.</li>
+        <li><strong>Periksa kondisi mainan.</strong> Karena sering dibawa di mulut, cek apakah ada bagian yang lepas, benang terurai, atau potongan kecil yang bisa tertelan. Ganti mainan yang sudah rusak.</li>
+      </ol>
+
+      <h2>Kapan perlu tanya dokter hewan?</h2>
+      <p>Kalau anabul tiba-tiba jadi jauh lebih sering mengeong keras di malam hari padahal sebelumnya tidak, terlihat gelisah, kebingungan, atau ada perubahan lain seperti nafsu makan dan kebiasaan ke kotak pasir, sebaiknya konsultasikan ke dokter hewan. Perubahan suara yang mendadak, apalagi pada kucing yang lebih tua, layak diperiksa supaya kamu lebih tenang.</p>
+
+      <h2>Penutup</h2>
+      <p>Parade mainan tengah malam memang bisa bikin kaget, tapi bagi banyak kucing ini adalah cara mereka menyalurkan insting, energi, dan rasa ingin ditemani. Dengan sesi main yang cukup dan respons yang santai, konser malam si anabul bisa pelan-pelan bergeser jadi pertunjukan sore yang lebih bersahabat. Dan kalau suatu malam ia tetap datang dengan tikus-tikusan di mulut, ya sudah, terima saja penghargaannya dengan senyum setengah mengantuk.</p>
+    `,
+  },
+  {
     slug: "kucing-duduk-di-koper-saat-mau-pergi",
     title: "Penumpang Gelap di Dalam Koper: Kenapa Kucing Suka Duduk di Tas Saat Kamu Mau Pergi?",
     category: "Perilaku",
