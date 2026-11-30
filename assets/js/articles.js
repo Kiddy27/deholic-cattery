@@ -24,6 +24,53 @@
 
 window.ARTICLES = [
   {
+    slug: "ekor-kucing-tegak-bergetar-saat-menyambut",
+    title: "Antena Berbulu Lagi Menyala: Kenapa Ekor Kucing Tegak dan Bergetar Saat Menyambutmu Pulang?",
+    category: "Perilaku",
+    excerpt:
+      "Pulang kerja disambut ekor tegak yang bergetar halus? Yuk kenali arti sapaan antena berbulu ini dan cara membalasnya dengan manis.",
+    date: "2026-11-30",
+    readTime: 4,
+    author: "Tim Deholic Cattery",
+    icon: "heart",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/ekor-kucing-tegak-bergetar-saat-menyambut.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga berjalan menyambut di depan pintu rumah dengan ekor tegak lurus dan ujung melengkung, sepasang sepatu di lantai, cahaya sore hangat, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kunci pintu baru saja diputar. Belum sempat sepatu dilepas, dari ujung lorong muncul sosok berbulu yang berjalan mantap ke arahmu. Ekornya berdiri tegak lurus seperti tiang bendera, ujungnya sedikit melengkung, dan kadang... bergetar halus, seolah ada mesin kecil yang menyala di dalamnya. Lalu dia berhenti di depan kakimu dan menatap, seperti petugas yang menunggu laporan harian.</p>
+      <p>Momen ini termasuk salah satu yang paling bikin hati meleleh bagi pemilik kucing. Tapi sebenarnya, apa sih yang sedang "disiarkan" oleh antena berbulu itu? Yuk kita bahas pelan-pelan, tanpa perlu kamus khusus.</p>
+
+      <h2>Ekor tegak: bendera putih versi kucing (tapi versi ramah)</h2>
+      <p>Di antara banyak posisi ekor, ekor yang berdiri tegak sering dianggap sebagai salah satu sinyal paling bersahabat dari kucing. Umumnya posisi ini muncul ketika anabul merasa santai, percaya diri, dan senang bertemu seseorang. Ibaratnya, dia sedang melambai sambil bilang, "Hai, aku datang dengan damai, dan ngomong-ngomong mangkukku kosong."</p>
+      <p>Ujung ekor yang sedikit melengkung seperti tanda tanya juga sering terlihat di momen sapaan. Banyak pemilik menangkapnya sebagai suasana hati yang ceria dan penasaran. Tentu tiap kucing punya gaya masing-masing, jadi anggap ini sebagai panduan umum, bukan rumus pasti.</p>
+
+      <h2>Lalu, kenapa ekornya bergetar?</h2>
+      <p>Getaran halus di ekor yang tegak, terutama saat kucing mendekatimu, sering dikaitkan dengan rasa antusias. Bayangkan anak kecil yang melompat-lompat kecil saat orang tuanya pulang. Kucing tidak melompat-lompat (biasanya, karena gengsi), jadi semangatnya "bocor" lewat ekor.</p>
+      <p>Getaran ini sering muncul bersamaan dengan hal-hal lain yang manis: mengeong pendek, mendengkur, atau langsung menggosokkan badan ke kakimu. Kalau anabulmu juga hobi menyundul, kamu bisa baca lebih lanjut di artikel <a href="/artikel/kucing-suka-menyundul-kepala/">kenapa kucing suka head bunting</a>. Kombinasi ekor tegak bergetar plus sundulan kepala itu kurang lebih setara dengan pelukan versi kucing.</p>
+
+      <h2>Bagian dari ritual menyambut kamu pulang</h2>
+      <p>Banyak kucing punya semacam "upacara penyambutan" sendiri. Ada yang sudah duduk di depan pintu sebelum kamu masuk, ada yang baru muncul setelah mendengar suara kunci, ada juga yang pura-pura cuek dulu lalu tiba-tiba datang dengan ekor setinggi menara. Kalau kamu penasaran dengan kebiasaan menunggu di depan pintu ini, cek juga <a href="/artikel/kucing-menunggu-di-depan-pintu/">kenapa kucing suka menunggu kamu pulang</a>.</p>
+      <p>Bagi kucing yang hidupnya penuh rutinitas, kedatanganmu bisa jadi penanda hal-hal seru: waktu makan, waktu main, atau sekadar ada teman lagi di rumah. Wajar kalau antenanya langsung menyala.</p>
+
+      <h2>Cara membalas sapaan si antena berbulu</h2>
+      <p>Kabar baiknya, membalas sapaan ini tidak butuh keahlian khusus. Beberapa ide sederhana:</p>
+      <ul>
+        <li><strong>Turunkan badan sedikit.</strong> Berjongkok atau menunduk membuatmu terlihat kurang "menjulang" dan lebih mudah didekati.</li>
+        <li><strong>Sodorkan tangan, biarkan dia memutuskan.</strong> Ulurkan jari pelan-pelan dan biarkan anabul mengendus atau menyundul duluan. Kalau dia menggosokkan pipinya, itu undangan untuk elusan ringan.</li>
+        <li><strong>Sapa dengan suara lembut.</strong> Sebut namanya atau ajak ngobrol sebentar. Banyak kucing tampak menikmati perhatian singkat ini.</li>
+        <li><strong>Coba kedipan pelan.</strong> Tatap sebentar lalu kedipkan mata perlahan. Trik ini dibahas lengkap di artikel <a href="/artikel/kedipan-pelan-kucing-slow-blink/">slow blink untuk ngobrol santai dengan anabul</a>.</li>
+        <li><strong>Jangan langsung diangkat.</strong> Walau gemas, sebagian kucing lebih suka sapaan di lantai dulu. Ikuti ritmenya.</li>
+      </ul>
+
+      <h2>Kapan getaran ekor perlu diperhatikan lebih jauh?</h2>
+      <p>Sebagian besar getaran ekor saat menyambut adalah hal yang manis dan normal. Namun, gerakan ekor tegak yang bergetar kadang juga terlihat saat kucing menandai area dengan menyemprotkan urin, terutama pada kucing yang belum disteril. Bedanya, saat menandai biasanya kucing membelakangi dinding atau benda tegak, dan ada bekas cairan atau bau menyengat di sana.</p>
+      <p>Kalau kamu melihat pola seperti itu, atau ada perubahan lain seperti ekor yang tiba-tiba sering terkulai, anabul terlihat kesakitan saat ekornya disentuh, atau kebiasaan buang air yang berubah, sebaiknya konsultasikan ke dokter hewan. Dokter hewan bisa membantu mencari tahu penyebabnya dan memberi saran yang sesuai dengan kondisi kucingmu.</p>
+
+      <h2>Rayakan sapaan kecil setiap hari</h2>
+      <p>Di tengah hari yang melelahkan, disambut ekor tegak yang bergetar itu rasanya seperti mendapat tepuk tangan kecil hanya karena berhasil pulang. Jadi lain kali antena berbulu itu menyala, luangkan semenit untuk berjongkok, menyapa, dan membalas semangatnya. Sepatu bisa menunggu. Kucing yang sedang antusias? Sebaiknya jangan dibuat menunggu terlalu lama, nanti dia mulai protes di depan mangkuk.</p>
+`,
+  },
+  {
     slug: "kucing-mengeong-sambil-bawa-mainan-malam",
     title: "Konser Tengah Malam dengan Tikus-tikusan: Kenapa Kucing Suka Mengeong Sambil Membawa Mainan?",
     category: "Perilaku",
