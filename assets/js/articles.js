@@ -24,6 +24,54 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-duduk-di-buku-atau-kertas-yang-dibaca",
+    title: "Halaman 37 Disegel Bulu: Kenapa Kucing Suka Duduk di Buku atau Kertas yang Sedang Kamu Baca?",
+    category: "Perilaku",
+    excerpt:
+      "Baru buka buku, anabul langsung rebahan di halamannya? Yuk kenali alasan kucing suka duduk di kertas dan cara memberi spot pengganti yang menggoda.",
+    date: "2026-12-01",
+    readTime: 4,
+    author: "Tim Deholic Cattery",
+    icon: "eye",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-duduk-di-buku-atau-kertas-yang-dibaca.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga rebahan santai di atas buku yang terbuka di meja, secangkir teh dan kacamata baca di sampingnya, cahaya pagi lembut, gaya pastel tanpa teks",
+    content: `
+      <p>Kamu sudah menyiapkan segalanya: teh hangat, posisi duduk yang pas, dan buku yang dari kemarin ingin dilanjutkan. Baru saja sampai di halaman 37, tiba-tiba ada bayangan abu-abu melompat ke meja. Tanpa permisi, dia berjalan pelan, berputar sekali, lalu rebahan tepat di atas halaman yang sedang kamu baca. Ceritanya resmi ditunda. Penulisnya kalah pamor dengan seekor kucing.</p>
+      <p>Kalau ini terdengar akrab, tenang, kamu tidak sendirian. Kebiasaan duduk di buku, koran, dokumen kerja, atau selembar kertas yang tergeletak termasuk kelakuan klasik anabul. Yuk kita intip kira-kira apa yang ada di kepala si penyegel halaman ini.</p>
+
+      <h2>1. Kamu sedang fokus ke sesuatu, dan itu bukan dia</h2>
+      <p>Coba perhatikan: kucing jarang tertarik pada buku yang tergeletak di rak. Tapi begitu buku itu ada di tanganmu dan matamu menempel ke halamannya, mendadak buku itu jadi benda paling menarik sedunia. Banyak pemilik melihat pola yang sama: kucing mendekat justru saat perhatianmu sedang tertuju ke hal lain.</p>
+      <p>Masuk akal, kan? Dari sudut pandang anabul, kamu sedang menatap lama-lama sebuah benda tipis yang tidak bergerak. Cara tercepat untuk mengalihkan tatapan itu adalah dengan menjadi benda tersebut. Kebiasaan ini mirip saudara dekatnya, yaitu hobi rebahan di keyboard, yang pernah kita bahas di artikel <a href="/artikel/kucing-suka-duduk-di-laptop/">kenapa kucing suka duduk di laptop</a>.</p>
+
+      <h2>2. Kertas itu ada di "wilayah" favoritnya: dekat kamu</h2>
+      <p>Buku yang sedang dibaca biasanya ada di pangkuan, di meja tepat di depanmu, atau di kasur di sebelahmu. Artinya, posisinya super dekat dengan orang kesayangannya. Untuk kucing yang suka nempel, duduk di atas buku adalah cara praktis untuk berada sedekat mungkin denganmu sekaligus memastikan kamu tidak bisa pura-pura tidak melihatnya.</p>
+      <p>Bonusnya, buku dan kertas yang sudah kamu pegang membawa sedikit aroma tanganmu. Bagi hidung kucing yang peka, itu bisa terasa akrab dan menenangkan.</p>
+
+      <h2>3. Permukaan baru selalu perlu "diperiksa"</h2>
+      <p>Kucing dikenal suka mengklaim benda yang baru muncul di sekitarnya, entah itu tas belanja, kardus, atau selembar kertas yang tiba-tiba ada di lantai. Ada yang menduga ini bagian dari rasa penasaran dan kebiasaan menandai wilayah dengan bau tubuhnya. Kalau anabulmu juga langsung duduk di barang apa pun yang baru dibawa pulang, kamu mungkin suka membaca <a href="/artikel/kucing-klaim-barang-baru-atau-tas-belanja/">kenapa kucing langsung duduk di atas barang baru</a>.</p>
+
+      <h2>4. Kertas itu ternyata cukup nyaman</h2>
+      <p>Jangan remehkan selembar koran. Permukaannya datar, sedikit hangat kalau baru terkena tangan atau sinar matahari, dan kadang berbunyi kresek-kresek yang menarik. Buku yang terbuka juga membentuk area kecil yang pas untuk badan yang suka meringkuk. Banyak kucing tampak senang dengan "batas" sederhana seperti ini, mirip dengan bagaimana mereka betah di dalam kotak.</p>
+
+      <h2>Cara membaca dengan tenang tanpa bikin anabul cemberut</h2>
+      <p>Kabar baiknya, kamu tidak harus memilih antara membaca dan disayang kucing. Beberapa trik yang bisa dicoba:</p>
+      <ul>
+        <li><strong>Siapkan "buku umpan".</strong> Taruh majalah lama atau selembar kertas bekas di sebelahmu sebelum mulai membaca. Kalau beruntung, anabul memilih yang itu dan kamu bisa lanjut ke halaman 38.</li>
+        <li><strong>Sediakan spot empuk di dekatmu.</strong> Selimut kecil atau bantal di samping kursi baca bisa jadi alternatif yang tetap dekat denganmu. Ide memilih alas yang disukai kucing ada di artikel <a href="/artikel/memilih-tempat-tidur-kucing/">memilih tempat tidur kucing</a>.</li>
+        <li><strong>Beri perhatian dulu, baru baca.</strong> Lima menit mengelus atau main singkat sebelum membuka buku kadang cukup untuk mengisi "baterai sosial" si anabul, sehingga dia lebih rela tidur sendiri.</li>
+        <li><strong>Pindahkan dengan lembut, bukan dengan marah.</strong> Angkat atau arahkan dia pelan-pelan ke spot pengganti. Hindari menyentak buku dari bawah badannya agar dia tidak kaget.</li>
+        <li><strong>Simpan dokumen penting di tempat aman.</strong> Kertas kerja, surat penting, atau buku pinjaman sebaiknya tidak dibiarkan terbuka di meja. Bulu, cakar iseng, dan kadang muntahan hairball bukan kombinasi yang ramah untuk dokumen.</li>
+      </ul>
+
+      <h2>Kapan perlu lebih diperhatikan?</h2>
+      <p>Duduk di atas kertas umumnya kebiasaan yang normal dan menggemaskan. Tapi kalau anabulmu mulai sering mengunyah atau menelan kertas, tisu, atau benda lain yang bukan makanan, sebaiknya jangan dianggap sepele. Simpan benda-benda itu jauh dari jangkauannya dan konsultasikan ke dokter hewan, terutama jika muncul muntah, nafsu makan menurun, atau perubahan pada buang airnya.</p>
+
+      <h2>Anggap saja pembatas buku yang bisa mendengkur</h2>
+      <p>Pada akhirnya, kucing yang duduk di bukumu sedang menyampaikan pesan sederhana: "Aku di sini, dan aku juga penting." Kadang cara terbaik menanggapinya adalah menutup buku sebentar, mengelus kepalanya, lalu melanjutkan membaca setelah dia puas. Ceritanya tidak akan ke mana-mana. Dan jujur saja, pembatas buku mana lagi yang bisa mendengkur dan menghangatkan halaman 37?</p>
+`,
+  },
+  {
     slug: "ekor-kucing-tegak-bergetar-saat-menyambut",
     title: "Antena Berbulu Lagi Menyala: Kenapa Ekor Kucing Tegak dan Bergetar Saat Menyambutmu Pulang?",
     category: "Perilaku",
