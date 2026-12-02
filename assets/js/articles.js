@@ -24,6 +24,54 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-ikut-olahraga-dan-klaim-matras",
+    title: "Instruktur Yoga Berbulu: Kenapa Kucing Langsung Mengklaim Matras Saat Kamu Olahraga?",
+    category: "Gaya Hidup",
+    excerpt:
+      "Matras baru digelar, anabul langsung rebahan di tengahnya? Kenali alasan kucing ikut nimbrung saat kamu olahraga dan cara tetap bergerak dengan aman.",
+    date: "2026-12-02",
+    readTime: 4,
+    author: "Tim Deholic Cattery",
+    icon: "heart",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-ikut-olahraga-dan-klaim-matras.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga rebahan santai di tengah matras yoga berwarna lembut di ruang tamu, sepasang kaki pemilik terlihat di tepi matras, cahaya pagi hangat, gaya pastel tanpa teks",
+    content: `
+      <p>Matras sudah digelar, video olahraga sudah diputar, dan kamu baru saja menarik napas untuk gerakan pertama. Tiba-tiba, dari arah sofa, muncul sosok abu-abu berjalan santai. Dia menginjak ujung matras, mengendus sebentar, lalu rebahan tepat di tengahnya. Sesi olahraga resmi berubah jadi sesi "ya sudah, aku stretching di lantai saja".</p>
+      <p>Kalau kamu pernah mengalami ini, selamat, kamu punya instruktur yoga berbulu yang tidak pernah diundang. Kebiasaan kucing mengklaim matras atau "ikut-ikutan" saat kamu olahraga di lantai termasuk hal yang sering diceritakan pemilik kucing. Yuk kita intip kira-kira apa yang ada di kepala si peserta dadakan ini, plus cara tetap bisa berkeringat tanpa drama.</p>
+
+      <h2>1. Kamu turun ke "levelnya"</h2>
+      <p>Sehari-hari, kamu berdiri, duduk di kursi, atau rebahan di kasur. Begitu kamu tiba-tiba berbaring atau merangkak di lantai, dunia anabul ikut berubah: manusianya sekarang sejajar dengan dia. Bagi banyak kucing, ini terlihat seperti undangan untuk mendekat, mengendus wajahmu, atau sekadar memastikan kamu baik-baik saja di bawah sana.</p>
+      <p>Apalagi gerakan olahraga sering kali aneh di matanya. Kaki diangkat-angkat, badan membungkuk, tangan terulur. Wajar kalau dia penasaran dan memilih menonton dari jarak paling dekat, yaitu dari atas punggungmu.</p>
+
+      <h2>2. Matras itu benda baru yang empuk dan beraroma kamu</h2>
+      <p>Matras olahraga biasanya empuk, sedikit hangat setelah dipakai, dan menyimpan aroma tubuhmu. Kombinasi ini cukup menggoda bagi kucing yang memang suka tempat nyaman dengan bau orang kesayangannya. Ditambah lagi, matras yang digelar di tengah ruangan adalah "wilayah baru" yang belum dia periksa, dan kucing senang meninjau barang yang muncul tiba-tiba. Kelakuan ini mirip dengan hobi mereka <a href="/artikel/kucing-klaim-barang-baru-atau-tas-belanja/">langsung duduk di atas barang baru atau tas belanja</a>.</p>
+
+      <h2>3. Perhatianmu sedang tidak tertuju padanya</h2>
+      <p>Saat olahraga, matamu fokus ke layar, napasmu fokus ke hitungan, dan anabul tidak ada dalam daftar prioritas. Sebagian kucing tampaknya cepat menyadari hal ini, lalu memilih cara paling efektif untuk kembali jadi pusat perhatian: berada tepat di tempat kamu akan bergerak. Polanya mirip dengan kebiasaan <a href="/artikel/kucing-suka-duduk-di-laptop/">duduk di laptop saat kamu sedang kerja</a>. Bukan karena benci olahraga, tapi karena dia ingin ikut dihitung.</p>
+
+      <h2>4. Gerakanmu mirip ajakan main</h2>
+      <p>Tangan yang bergerak naik turun, tali skipping yang berayun, atau ujung handuk yang melambai bisa terlihat seperti mainan bagi kucing yang sedang aktif. Tidak heran kalau ada anabul yang tiba-tiba menerkam jari kaki atau mengejar tali. Dari sudut pandangnya, kamu sedang mengajak main, padahal kamu sedang berjuang menyelesaikan set ketiga.</p>
+
+      <h2>Cara olahraga bareng anabul dengan aman</h2>
+      <p>Kabar baiknya, kamu tidak perlu memilih antara badan bugar dan kucing bahagia. Beberapa trik sederhana ini bisa dicoba:</p>
+      <ul>
+        <li><strong>Siapkan "matras" khusus untuknya.</strong> Letakkan selimut kecil atau alas empuk di samping matrasmu. Kalau dia mau duduk di situ, puji dengan suara lembut atau beri camilan kecil. Lama-lama dia bisa belajar bahwa itu kursi penontonnya.</li>
+        <li><strong>Ajak main sebelum olahraga.</strong> Sesi main 5 sampai 10 menit dengan mainan tongkat bisa membantu menyalurkan energinya dulu. Kalau butuh ide, intip panduan <a href="/artikel/sesi-main-kucing-singkat-efektif/">sesi main kucing yang singkat tapi efektif</a>.</li>
+        <li><strong>Simpan alat berbahaya dari jangkauan.</strong> Barbel, beban kaki, atau tali resistance sebaiknya tidak dibiarkan tergeletak saat kamu lengah. Kucing yang penasaran bisa menyenggol atau tersangkut.</li>
+        <li><strong>Perhatikan langkahmu.</strong> Untuk gerakan melompat atau lari di tempat, cek dulu posisi anabul. Kucing suka muncul diam-diam di belakang kaki, dan tidak ada yang mau insiden injak ekor.</li>
+        <li><strong>Jangan paksa dia pergi dengan kasar.</strong> Kalau dia sudah terlanjur rebahan di matras, angkat pelan dan pindahkan ke alasnya sendiri. Atau, anggap saja ini kesempatan latihan sabar.</li>
+        <li><strong>Pilih gerakan yang "ramah kucing".</strong> Peregangan ringan sambil duduk bisa jadi momen bonding yang menyenangkan. Biarkan dia mengendus atau duduk di dekatmu selama kamu tetap nyaman dan aman.</li>
+      </ul>
+
+      <h2>Kapan perlu lebih waspada?</h2>
+      <p>Pada umumnya, kucing yang ikut nimbrung saat olahraga hanya sedang penasaran atau cari perhatian. Tapi kalau dia tiba-tiba sangat lengket, gelisah, atau perilakunya berubah drastis dibanding biasanya, coba perhatikan tanda lain seperti nafsu makan dan kebiasaan ke kotak pasir. Bila ada yang terasa janggal, sebaiknya konsultasikan ke dokter hewan.</p>
+
+      <h2>Penutup: personal trainer paling imut sedunia</h2>
+      <p>Kucing yang mengklaim matras memang bisa bikin target olahraga mundur beberapa menit. Tapi di balik itu, ada pesan sederhana: dia ingin dekat dengan kamu, termasuk saat kamu sedang ngos-ngosan. Siapkan alas kecil di sampingmu, simpan alat dengan rapi, lalu nikmati sesi olahraga dengan penonton setia yang sesekali ikut "plank" di atas punggungmu.</p>
+    `,
+  },
+  {
     slug: "kucing-duduk-di-buku-atau-kertas-yang-dibaca",
     title: "Halaman 37 Disegel Bulu: Kenapa Kucing Suka Duduk di Buku atau Kertas yang Sedang Kamu Baca?",
     category: "Perilaku",
