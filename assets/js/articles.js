@@ -24,6 +24,60 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-pamer-perut-lalu-menerkam",
+    title: "Jebakan Perut Empuk: Kenapa Kucing Pamer Perut tapi Menerkam Saat Dielus?",
+    category: "Perilaku",
+    excerpt:
+      "Anabul berguling pamer perut, tapi begitu dielus tanganmu langsung diterkam? Kenali arti perut terbuka dan cara mengelus yang lebih disukai kucing.",
+    date: "2026-12-03",
+    readTime: 4,
+    author: "Tim Deholic Cattery",
+    icon: "paw",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-pamer-perut-lalu-menerkam.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga berbaring telentang di karpet lembut memamerkan perut bulatnya, kaki terlipat lucu, tangan pemilik terulur pelan dari samping, cahaya sore hangat, gaya pastel tanpa teks",
+    content: `
+      <p>Kamu pulang, anabul menyambut di ruang tamu, lalu... gedebuk. Dia menjatuhkan badan, berguling ke samping, dan memamerkan perut bulat yang empuk seperti bantal sofa. Matanya setengah terpejam, kakinya terlipat lucu. Kurang mengundang apa lagi, coba? Kamu pun mengulurkan tangan dengan penuh kasih sayang, dan dalam sepersekian detik, tanganmu sudah dipeluk empat kaki, digigit pelan, plus ditendang-tendang kaki belakang. Selamat, kamu baru saja masuk ke "jebakan perut" yang legendaris.</p>
+      <p>Tenang, kamu tidak sendirian. Banyak pemilik kucing pernah mengalami momen ini dan bingung: sebenarnya kucing ini minta dielus atau minta ribut? Yuk kita bedah pelan-pelan, tanpa perlu kehilangan jari.</p>
+
+      <h2>1. Perut terbuka sering berarti "aku percaya kamu"</h2>
+      <p>Perut adalah salah satu bagian tubuh kucing yang paling rentan. Di sana ada organ-organ penting yang tidak terlindungi tulang. Karena itu, ketika kucing mau berguling dan memperlihatkan perutnya di depanmu, itu umumnya tanda dia merasa aman dan santai di dekatmu. Bisa dibilang, ini versi kucing dari "aku nyaman di sini, kok".</p>
+      <p>Masalahnya, "aku percaya kamu" tidak selalu sama dengan "silakan elus perutku". Ini seperti teman yang nyaman rebahan di sofamu, tapi tetap kaget kalau tiba-tiba digelitik. Rasa percaya iya, izin pegang-pegang belum tentu.</p>
+
+      <h2>2. Kadang itu sapaan, bukan undangan</h2>
+      <p>Banyak kucing berguling saat menyambut orang kesayangannya, saat baru bangun tidur, atau saat sedang berjemur di spot favorit. Gerakan ini sering dibarengi peregangan panjang, sedikit menggeliat, dan mungkin suara dengkur. Kalau kamu memperhatikan, setelah berguling dia kadang langsung bangun lagi dan berjalan pergi. Artinya, gulingan tadi lebih mirip "halo, aku senang kamu di sini" ketimbang tiket masuk ke wahana elus perut.</p>
+      <p>Kalau anabulmu juga suka menyapa dengan cara lain, misalnya <a href="/artikel/kucing-suka-menyundul-kepala/">menyundul kepala dan menggosok badan ke kakimu</a>, itu bagian dari paket ramah tamah yang sama.</p>
+
+      <h2>3. Posisi telentang itu posisi main (dan bertahan)</h2>
+      <p>Coba perhatikan saat dua anak kucing bermain gulat. Salah satunya sering telentang, lalu memakai keempat kakinya untuk "menangkap" lawan. Posisi ini memudahkan kucing memeluk, menggigit pelan, dan menendang dengan kaki belakang. Jadi saat tanganmu masuk ke area perut, sebagian kucing langsung masuk mode main: tanganmu dianggap mainan atau lawan gulat yang seru.</p>
+      <p>Di sisi lain, kalau kucing merasa terganggu atau terpojok, posisi yang sama juga bisa dipakai untuk membela diri. Bedanya ada di bahasa tubuh yang menyertai, dan di situ kita perlu jeli.</p>
+
+      <h2>4. Cara membaca sinyal sebelum mengulurkan tangan</h2>
+      <p>Tidak ada rumus pasti, karena setiap kucing punya selera masing-masing. Tapi beberapa tanda ini bisa membantu:</p>
+      <ul>
+        <li><strong>Kemungkinan sedang santai:</strong> badan lemas, mata setengah tertutup atau berkedip pelan, telinga menghadap ke depan, ekor tenang.</li>
+        <li><strong>Kemungkinan mulai tidak nyaman:</strong> ekor mengibas atau memukul-mukul lantai, kulit punggung berkedut, telinga mulai memutar ke samping atau ke belakang, pupil tiba-tiba membesar, badan menegang.</li>
+      </ul>
+      <p>Kalau tanda kedua mulai muncul, itu waktunya menarik tangan dengan tenang. Tanda-tanda ini juga mirip dengan yang kita bahas di artikel <a href="/artikel/kucing-menggigit-pelan-saat-dielus/">kenapa kucing suka love bite saat dielus</a>, jadi layak dibaca berdampingan.</p>
+
+      <h2>5. Mengelus dengan cara yang lebih disukai anabul</h2>
+      <p>Daripada langsung menyerbu perut, coba mulai dari area yang umumnya lebih disukai banyak kucing: pipi, bawah dagu, dan pangkal telinga. Ulurkan jarimu dulu dan biarkan dia mengendus. Kalau dia menyodorkan kepala, itu lampu hijau.</p>
+      <ul>
+        <li>Elus sebentar, lalu berhenti dan lihat reaksinya. Kalau dia minta lagi dengan menyundul tanganmu, lanjutkan.</li>
+        <li>Kalau ingin mencoba area perut, sentuh sangat ringan dan singkat, jangan langsung mengusap kuat-kuat.</li>
+        <li>Hindari memakai tangan sebagai mainan saat bergulat. Gunakan mainan tongkat atau boneka tendang agar energi "menerkam" punya sasaran yang tepat.</li>
+        <li>Hormati jawabannya. Kucing yang tidak suka perutnya disentuh bukan kucing yang galak, dia hanya punya batasan.</li>
+      </ul>
+      <p>Ada juga kucing yang memang senang perutnya dielus. Kalau anabulmu termasuk golongan langka ini, nikmati saja, sambil tetap memperhatikan kapan dia sudah cukup.</p>
+
+      <h2>Kapan perlu lebih waspada?</h2>
+      <p>Kalau kucing yang biasanya santai tiba-tiba sangat sensitif saat perut atau badannya disentuh, misalnya mendesis, menghindar terus, atau terlihat kesakitan, jangan diabaikan. Perhatikan juga perubahan lain seperti nafsu makan, kebiasaan ke kotak pasir, atau perut yang terlihat berbeda dari biasanya. Bila ada yang terasa janggal, sebaiknya konsultasikan ke dokter hewan untuk memastikan semuanya baik-baik saja.</p>
+
+      <h2>Penutup: perut adalah wilayah VIP</h2>
+      <p>Pada akhirnya, perut yang dipamerkan anabul itu ibarat pintu rumah yang dibuka lebar: tanda dia nyaman denganmu, tapi bukan berarti kamu boleh langsung masuk ke kamar. Balas kepercayaannya dengan elusan di tempat yang dia suka, atau cukup dengan <a href="/artikel/kedipan-pelan-kucing-slow-blink/">kedipan pelan yang penuh cinta</a>. Siapa tahu, suatu hari dia sendiri yang menyodorkan perutnya ke tanganmu. Kalau itu terjadi, anggap saja kamu baru naik kelas jadi tamu VIP.</p>
+    `,
+  },
+  {
     slug: "kucing-ikut-olahraga-dan-klaim-matras",
     title: "Instruktur Yoga Berbulu: Kenapa Kucing Langsung Mengklaim Matras Saat Kamu Olahraga?",
     category: "Gaya Hidup",
