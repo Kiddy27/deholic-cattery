@@ -24,6 +24,53 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-penasaran-air-mengalir-tapi-ogah-mandi",
+    title: "Suka Nonton Keran, Kabur Kalau Dimandikan: Kenapa Kucing Penasaran dengan Air Mengalir?",
+    category: "Perilaku",
+    excerpt:
+      "Anabul betah menatap air keran, tapi langsung kabur saat diajak mandi? Yuk pahami hubungan rumit kucing dengan air dan cara menyikapinya.",
+    date: "2026-12-04",
+    readTime: 4,
+    author: "Tim Deholic Cattery",
+    icon: "eye",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-penasaran-air-mengalir-tapi-ogah-mandi.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga duduk di pinggir wastafel, menatap penuh rasa ingin tahu ke aliran air keran sambil mengulurkan satu kaki depan, kamar mandi bersih bernuansa lembut, gaya pastel tanpa teks",
+    content: `
+      <p>Coba perhatikan apa yang terjadi saat kamu membuka keran wastafel. Belum lima detik, ada kepala bulat abu-abu yang muncul di sebelah tanganmu. Matanya membesar, kumisnya maju, dan satu kaki depannya pelan-pelan terulur untuk menyentuh aliran air. Dia menatap air itu seperti sedang menonton film laga paling seru tahun ini.</p>
+      <p>Tapi coba saja kamu bilang "yuk, mandi." Mendadak si penonton setia itu berubah jadi ninja yang menghilang ke kolong kasur. Lho, katanya suka air? Inilah salah satu misteri rumah tangga para pemilik kucing: anabul yang terpesona pada air mengalir, tapi ogah dimandikan. Yuk kita bahas pelan-pelan, sambil tetap kering.</p>
+
+      <h2>1. Air yang bergerak itu menarik, air yang menyiram itu lain cerita</h2>
+      <p>Bagi kucing, air yang mengalir dari keran itu seperti mainan gratis. Ada suara gemericik, ada kilau cahaya yang memantul, dan ada gerakan yang tidak pernah berhenti. Kucing pada dasarnya pemburu yang mudah tertarik pada sesuatu yang bergerak, jadi aliran air bisa terasa seperti "mangsa" yang menantang untuk dicolek.</p>
+      <p>Bedanya besar sekali dengan mandi. Saat menonton keran, kucing yang memegang kendali: dia boleh mendekat, mencolek, lalu pergi kapan saja. Saat dimandikan, seluruh badannya basah, dia dipegangi, dan tidak bisa kabur. Kehilangan kendali seperti ini wajar saja kalau terasa tidak nyaman bagi banyak kucing.</p>
+
+      <h2>2. Banyak kucing lebih suka minum dari air yang mengalir</h2>
+      <p>Sebagian kucing juga datang ke wastafel bukan cuma untuk menonton, tapi untuk minum. Ada yang tampak lebih semangat minum dari keran daripada dari mangkuk yang diam di pojok dapur. Alasannya bisa macam-macam, misalnya air di mangkuk sudah lama, mangkuknya terlalu sempit sampai kumisnya tertekuk, atau letaknya kurang nyaman.</p>
+      <p>Kalau anabulmu tipe pecinta keran, ini bisa jadi petunjuk untuk mengecek lagi cara menyediakan air minum di rumah. Kami pernah membahasnya di <a href="/artikel/tips-air-minum-kucing-rumahan/">tips air minum kucing rumahan</a>, mulai dari posisi mangkuk sampai pilihan air mancur kucing.</p>
+
+      <h2>3. Bulu basah itu berat dan lama keringnya</h2>
+      <p>Coba bayangkan kamu memakai jaket bulu tebal, lalu tiba-tiba diguyur air. Berat, dingin, dan lama sekali keringnya. Kira-kira begitulah yang bisa dirasakan kucing, apalagi kucing berbulu padat seperti British Shorthair. Bulu yang basah juga membuat kucing kehilangan kehangatan, dan baunya ikut berubah karena sabun. Padahal kucing sangat memperhatikan bau tubuhnya sendiri.</p>
+      <p>Belum lagi suara air yang menyembur, kamar mandi yang licin, dan gema yang bikin semua suara terdengar lebih keras. Dari sudut pandang kucing, kamar mandi saat sesi mandi bisa terasa seperti wahana uji nyali.</p>
+
+      <h2>4. Kucing sudah punya "salon pribadi"</h2>
+      <p>Kabar baiknya, kebanyakan kucing rumahan yang sehat sudah rajin merawat dirinya sendiri. Lidahnya yang kasar bekerja seperti sisir, dan dia bisa menghabiskan waktu cukup lama setiap hari untuk menjilati bulunya. Karena itu, banyak kucing indoor umumnya tidak perlu sering dimandikan. Biasanya mandi baru dibutuhkan kalau badannya kena kotoran yang sulit dibersihkan, atau kalau dokter hewan menyarankan untuk kondisi tertentu.</p>
+      <p>Untuk perawatan rutin, menyisir bulu sering kali jauh lebih bermanfaat dan jauh lebih minim drama. Kalau butuh panduan, mampir ke artikel <a href="/artikel/merawat-bulu-kucing/">cara merawat bulu kucing</a>. Dan kalau kamu ragu apakah anabulmu perlu dimandikan, apalagi kalau ada masalah kulit atau bulu, sebaiknya tanyakan langsung ke dokter hewan.</p>
+
+      <h2>Cara bersahabat dengan si pengamat air</h2>
+      <ul>
+        <li><strong>Biarkan dia menonton dengan aman.</strong> Kalau dia suka duduk di pinggir wastafel, pastikan tidak ada barang berbahaya di sekitarnya, dan jangan pernah memakai air panas saat dia sedang mencolek-colek.</li>
+        <li><strong>Jaga mangkuk air tetap segar.</strong> Ganti airnya secara rutin dan cuci mangkuknya, supaya dia tidak hanya mengandalkan keran.</li>
+        <li><strong>Jangan iseng mencipratkan air.</strong> Ini bisa bikin kucing kaget dan kurang percaya padamu. Biarkan interaksinya dengan air tetap atas kemauannya sendiri.</li>
+        <li><strong>Kalau terpaksa harus mandi, buat sesingkat dan setenang mungkin.</strong> Siapkan semua perlengkapan lebih dulu, pakai air hangat suam-suam kuku, jangan sampai air masuk ke telinga dan wajah, dan siapkan handuk tebal. Kalau anabul sangat stres, minta bantuan dokter hewan atau groomer yang berpengalaman.</li>
+        <li><strong>Hormati jarak aman kamar mandi.</strong> Banyak kucing memang suka ikut ke kamar mandi, seperti yang kami ceritakan di <a href="/artikel/kucing-suka-mengikuti-ke-kamar-mandi/">kenapa kucing suka ikut ke kamar mandi</a>. Ikut menemani bukan berarti dia mau ikut basah, jadi biarkan dia tetap jadi penonton di luar "zona cipratan".</li>
+      </ul>
+
+      <h2>Penutup</h2>
+      <p>Jadi, anabul yang terpesona pada keran tapi kabur saat diajak mandi bukan sedang plin-plan. Dia hanya suka air dengan syarat dan ketentuan berlaku: boleh dilihat, boleh dicolek, boleh diminum, asal jangan disiramkan ke seluruh badan. Cukup adil, kan? Kita pun sebenarnya suka melihat hujan dari balik jendela, tapi belum tentu mau berlari di tengahnya tanpa payung.</p>
+      <p>Jadi lain kali dia nongkrong di wastafel sambil menatap air dengan serius, biarkan saja dia menikmati tontonannya. Siapa tahu, bagi dia, itu memang acara TV terbaik di rumah.</p>
+    `,
+  },
+  {
     slug: "kucing-pamer-perut-lalu-menerkam",
     title: "Jebakan Perut Empuk: Kenapa Kucing Pamer Perut tapi Menerkam Saat Dielus?",
     category: "Perilaku",
