@@ -24,6 +24,60 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-bingung-saat-furnitur-ditata-ulang",
+    title: "Ruang Tamu Baru, Anabul Bingung: Kenapa Kucing Mengendus ke Mana-mana Saat Furnitur Ditata Ulang?",
+    category: "Gaya Hidup",
+    excerpt:
+      "Sofa digeser, anabul langsung jadi detektif? Yuk pahami kenapa kucing bingung saat rumah ditata ulang dan cara membantunya cepat betah lagi.",
+    date: "2026-12-05",
+    readTime: 4,
+    author: "Tim Deholic Cattery",
+    icon: "home",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-bingung-saat-furnitur-ditata-ulang.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga berjalan pelan dengan badan merendah sambil mengendus kaki sofa yang baru digeser di ruang tamu yang ditata ulang, ada kardus kosong di sudut, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Akhir tahun biasanya bikin kita tiba-tiba semangat beberes. Sofa digeser ke dekat jendela, rak buku pindah ke pojok, karpet diganti yang baru. Hasilnya? Ruang tamu terasa segar, kita puas, dan rasanya ingin foto lalu pamer ke grup keluarga.</p>
+      <p>Lalu muncullah si anabul. Dia berhenti di ambang pintu, menatap ruangan seperti tamu yang salah masuk rumah. Badannya merendah, langkahnya pelan, hidungnya sibuk mengendus kaki sofa satu per satu. Seolah-olah dia sedang bertanya, "Siapa yang berani mengubah kantor saya tanpa rapat dulu?" Tenang, reaksi seperti ini umumnya wajar. Yuk kita pahami kenapa, dan bagaimana membantunya cepat betah lagi.</p>
+
+      <h2>1. Bagi kucing, rumah adalah peta yang sudah dihafal</h2>
+      <p>Kucing umumnya menyukai lingkungan yang bisa ditebak. Dia hafal jalur favorit dari kasur ke mangkuk makan, tahu sudut mana yang paling hangat di sore hari, dan punya "pos pantau" andalan untuk mengawasi seisi rumah. Saat furnitur berpindah, peta di kepalanya mendadak tidak cocok lagi dengan kenyataan.</p>
+      <p>Mirip seperti kita yang datang ke minimarket langganan lalu mendapati semua rak sudah ditata ulang. Barangnya sama, tapi kita tetap bingung dan butuh waktu untuk menemukan kecap. Itulah kenapa rutinitas dan lingkungan yang stabil sering membantu kucing merasa tenang, seperti yang pernah kita bahas di <a href="/artikel/rutinitas-harian-kucing/">artikel tentang rutinitas harian kucing</a>.</p>
+
+      <h2>2. Bau yang familiar ikut "hilang"</h2>
+      <p>Kucing banyak mengandalkan penciuman untuk mengenali wilayahnya. Lewat gosokan pipi dan badan, dia meninggalkan jejak bau di kaki meja, sudut sofa, atau pinggir pintu. Saat barang digeser, dicuci, atau diganti dengan yang baru, jejak bau itu bisa berkurang atau malah tergantikan aroma asing dari toko dan kardus.</p>
+      <p>Makanya jangan heran kalau setelah beberes, anabul jadi rajin mengendus lalu menggosokkan kepalanya ke barang-barang. Dia sedang "menandatangani ulang" rumahnya, kurang lebih seperti saat dia rajin <a href="/artikel/kucing-suka-menyundul-kepala/">menyundul kepala dan gosok-gosok di kakimu</a>. Biarkan saja, itu bagian dari proses dia merasa memiliki ruangan itu lagi.</p>
+
+      <h2>3. Tanda-tanda anabul masih beradaptasi</h2>
+      <p>Setiap kucing punya gaya sendiri dalam menghadapi perubahan. Beberapa hal yang umum terlihat antara lain:</p>
+      <ul>
+        <li>Berjalan pelan dengan badan merendah sambil mengendus ke mana-mana.</li>
+        <li>Lebih sering bersembunyi di kolong kasur atau di tempat lama yang tidak berubah.</li>
+        <li>Duduk lama di satu titik sambil mengamati ruangan, seperti mandor proyek.</li>
+        <li>Malah langsung naik ke sofa di posisi barunya, seakan bilang "oke, ini sekarang punyaku."</li>
+      </ul>
+      <p>Kebanyakan kucing akan kembali santai setelah beberapa waktu. Tapi kalau anabul terlihat terus gelisah, tidak mau makan, buang air di luar kotak pasir, atau tampak tidak seperti biasanya selama lebih dari sehari dua hari, sebaiknya konsultasikan ke dokter hewan untuk memastikan tidak ada masalah lain.</p>
+
+      <h2>4. Cara membantu kucing cepat nyaman lagi</h2>
+      <p>Kabar baiknya, kamu tidak perlu membatalkan rencana dekorasi demi anabul. Cukup beri dia sedikit bantuan:</p>
+      <ul>
+        <li><strong>Pindahkan sedikit demi sedikit.</strong> Kalau memungkinkan, jangan rombak semua ruangan dalam sehari. Geser satu atau dua barang dulu, beri jeda, baru lanjut.</li>
+        <li><strong>Pertahankan "titik penting".</strong> Usahakan mangkuk makan, air minum, dan kotak pasir tetap di tempat yang sama. Kalau kotak pasir memang harus dipindah, lakukan bertahap dan pastikan lokasinya tetap tenang, seperti tips di <a href="/artikel/panduan-kotak-pasir-kucing/">panduan kotak pasir kucing</a>.</li>
+        <li><strong>Bawa bau lama ke tempat baru.</strong> Selimut atau alas tidur favoritnya bisa diletakkan di dekat furnitur baru. Aroma yang dia kenal membantu ruangan terasa lebih "rumah".</li>
+        <li><strong>Sediakan tempat sembunyi.</strong> Kardus atau kasur tertutup di sudut yang tenang memberi dia tempat menenangkan diri sambil mengamati dari jauh.</li>
+        <li><strong>Ajak main dan beri camilan di area baru.</strong> Sesi main singkat atau camilan kecil di dekat sofa yang baru digeser bisa membantu dia mengaitkan ruangan itu dengan hal-hal menyenangkan.</li>
+        <li><strong>Jangan dipaksa.</strong> Menggendong lalu "menaruh" kucing di dekat barang baru biasanya malah membuatnya makin waspada. Biarkan dia mendekat dengan kecepatannya sendiri.</li>
+      </ul>
+
+      <h2>5. Cek keamanan setelah beberes</h2>
+      <p>Sebelum merayakan rumah yang tampak baru, coba lihat ruangan dari "sudut pandang kucing". Adakah celah sempit di belakang lemari yang bisa membuatnya terjepit? Rak tinggi yang goyang kalau dilompati? Kabel yang kini menjuntai di lokasi baru? Barang kecil hasil bongkar kardus yang tercecer di lantai? Merapikan hal-hal ini membantu anabul menjelajah dengan aman.</p>
+
+      <h2>Penutup</h2>
+      <p>Jadi, kalau anabul terlihat bingung setelah ruang tamu ditata ulang, dia tidak sedang protes soal selera desainmu. Dia hanya sedang memperbarui peta, mengecek bau, dan memastikan wilayahnya masih aman. Beri dia waktu, pertahankan hal-hal penting tetap di tempatnya, dan siapkan sedikit camilan sebagai "biaya renovasi".</p>
+      <p>Siapa tahu, beberapa hari lagi dia sudah menemukan spot favorit baru, dan kamu yang malah harus mengalah karena kursi barumu ternyata lebih cocok jadi kasurnya.</p>
+    `,
+  },
+  {
     slug: "kucing-penasaran-air-mengalir-tapi-ogah-mandi",
     title: "Suka Nonton Keran, Kabur Kalau Dimandikan: Kenapa Kucing Penasaran dengan Air Mengalir?",
     category: "Perilaku",
