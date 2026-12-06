@@ -24,6 +24,51 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-dan-dekorasi-akhir-tahun",
+    title: "Pohon Natal Dikira Tiang Panjat: Cara Akur antara Anabul dan Dekorasi Akhir Tahun",
+    category: "Gaya Hidup",
+    excerpt:
+      "Pohon berkilau, lampu kelap-kelip, anabul langsung beraksi? Yuk atur dekorasi akhir tahun supaya rumah tetap meriah dan kucing tetap aman.",
+    date: "2026-12-06",
+    readTime: 4,
+    author: "Tim Deholic Cattery",
+    icon: "shield",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-dan-dekorasi-akhir-tahun.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga duduk penasaran menatap bola hiasan yang menggantung di dahan bawah pohon Natal kecil berlampu hangat di ruang tamu, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Desember datang, dan tiba-tiba rumah terasa lebih meriah. Ada yang mulai memasang pohon Natal, ada yang menggantung lampu kelap-kelip di jendela, ada juga yang sekadar menaruh hiasan kecil di meja sebagai penanda akhir tahun. Kita senang, rumah jadi cantik, dan rasanya ingin langsung foto-foto.</p>
+      <p>Lalu si anabul lewat. Dia berhenti, menatap pohon berkilau itu lama sekali, dan matanya membesar seperti baru menemukan taman bermain gratis. Bola-bola menggantung, pita berayun, lampu berkedip... dari sudut pandang kucing, ini bukan dekorasi. Ini wahana. Supaya suasana tetap meriah tanpa drama pohon roboh jam dua pagi, yuk kita bahas cara membuat dekorasi akhir tahun yang lebih ramah kucing.</p>
+
+      <h2>1. Kenapa dekorasi begitu menggoda buat kucing?</h2>
+      <p>Kucing pada dasarnya penasaran dengan benda baru di wilayahnya. Barang yang bergoyang, berkilau, dan menggantung juga cocok sekali dengan naluri berburunya: ada yang bisa ditepuk, dikejar, dan digigit. Pohon tinggi pun sering terlihat seperti tiang panjat yang menantang, apalagi kalau letaknya dekat jendela atau sofa yang bisa dijadikan landasan lompat.</p>
+      <p>Jadi kalau anabul langsung "inspeksi", itu bukan karena dia nakal. Dia hanya sedang menjadi kucing. Tugas kita adalah mengatur rumah supaya rasa penasarannya tersalurkan dengan aman.</p>
+
+      <h2>2. Pohon yang kokoh lebih tenang di hati</h2>
+      <p>Kalau memasang pohon Natal, pilih alas yang lebar dan berat supaya tidak mudah goyang. Sebagian pemilik kucing juga mengikat bagian atas pohon ke dinding atau jendela dengan tali yang tidak terlihat mencolok, sebagai pengaman tambahan kalau ada pendaki berbulu yang nekat.</p>
+      <p>Perhatikan juga posisinya. Hindari menaruh pohon tepat di samping rak, sofa, atau meja yang bisa jadi papan loncatan. Untuk minggu-minggu awal, ada yang memilih memasang pohon tanpa hiasan dulu selama satu atau dua hari, supaya anabul sempat mengendus dan "memeriksanya" sampai bosan sebelum bola-bola berkilau dipasang.</p>
+
+      <h2>3. Hiasan: taruh yang rapuh di atas, yang aman di bawah</h2>
+      <p>Bagian bawah pohon adalah zona tangan kucing. Di area ini, sebaiknya gunakan hiasan yang tidak mudah pecah, misalnya dari kain, kayu, atau plastik tebal. Hiasan kaca atau yang punya bagian kecil dan tajam lebih aman disimpan di bagian atas, atau tidak dipakai sama sekali selama ada kucing yang hobi menepuk.</p>
+      <p>Pita tipis berkilau, benang, dan tali hiasan juga perlu diwaspadai. Benda panjang dan tipis seperti ini memang menarik untuk dimainkan, tapi berisiko kalau sampai tertelan. Kita sudah pernah membahas kenapa kucing suka benda semacam ini di <a href="/artikel/kucing-suka-kantong-plastik-dan-tali/">artikel tentang mainan terlarang seperti kresek dan tali</a>. Kalau kamu curiga anabul menelan benda seperti itu, jangan coba menarik sendiri, segera hubungi dokter hewan.</p>
+
+      <h2>4. Lampu kelap-kelip dan kabelnya</h2>
+      <p>Lampu hias membuat rumah hangat, tapi kabelnya bisa jadi sasaran gigitan baru. Rapikan kabel menempel ke dinding atau masukkan ke pelindung kabel, dan usahakan sambungan colokan tidak berada di lantai yang mudah dijangkau. Cabut lampu saat kamu tidur atau keluar rumah, karena itu juga lebih hemat dan tenang.</p>
+      <p>Kalau anabulmu memang punya riwayat hobi mengunyah kabel, intip lagi tips di <a href="/artikel/kucing-menggigit-kabel-charger/">artikel tentang kucing yang suka menggigit kabel charger</a>. Prinsipnya sama: amankan kabel dan sediakan alternatif yang boleh digigit.</p>
+
+      <h2>5. Tanaman, lilin, dan camilan pesta</h2>
+      <p>Beberapa tanaman yang sering muncul sebagai dekorasi musiman bisa kurang aman untuk kucing. Sebelum membawa tanaman baru ke rumah, cek dulu keamanannya atau tanyakan ke dokter hewan. Kalau ragu, tanaman artifisial bisa jadi pilihan yang lebih santai. Panduan umumnya pernah kita tulis di <a href="/artikel/kucing-dan-tanaman-hias/">artikel tentang anabul dan tanaman hias</a>.</p>
+      <p>Lilin menyala sebaiknya tidak ditinggal tanpa pengawasan, karena ekor yang lewat bisa saja terlalu dekat dengan api. Begitu juga makanan pesta di meja: simpan camilan, cokelat, dan sisa masakan di tempat tertutup. Wajah memelas anabul memang sulit dilawan, tapi makanan manusia belum tentu cocok untuk perutnya.</p>
+
+      <h2>6. Beri "hadiah" versi kucing</h2>
+      <p>Cara paling ampuh mengurangi godaan adalah memberi pilihan yang lebih menarik. Siapkan mainan tongkat bulu, bola kertas, atau kardus kosong yang boleh dia acak-acak sesukanya. Ajak main sebentar setiap hari supaya energinya tersalurkan, sehingga pohon Natal tidak lagi jadi satu-satunya hiburan.</p>
+      <p>Kalau dia mendekati dekorasi, alihkan dengan lembut ke mainannya, lalu puji atau beri camilan kecil saat dia memilih mainan. Hindari memarahi atau menyemprot air, karena itu bisa membuatnya takut tanpa benar-benar paham apa yang salah.</p>
+
+      <h2>Penutup: meriah boleh, aman wajib</h2>
+      <p>Dengan sedikit penyesuaian, rumah tetap bisa cantik di akhir tahun dan anabul tetap aman. Mungkin akan ada satu-dua bola hiasan yang berpindah ke kolong sofa, tapi anggap saja itu caranya ikut merayakan. Dan kalau suatu pagi kamu menemukan si kucing tidur melingkar di bawah pohon, persis seperti kado berbulu, selamat, dekorasimu sudah resmi lulus inspeksi.</p>
+`,
+  },
+  {
     slug: "kucing-bingung-saat-furnitur-ditata-ulang",
     title: "Ruang Tamu Baru, Anabul Bingung: Kenapa Kucing Mengendus ke Mana-mana Saat Furnitur Ditata Ulang?",
     category: "Gaya Hidup",
