@@ -24,6 +24,54 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-masuk-kardus-paket-baru",
+    title: "Isinya Dicuekin, Kardusnya Dikuasai: Kenapa Kucing Langsung Masuk ke Kardus Paket yang Baru Datang?",
+    category: "Perilaku",
+    excerpt:
+      "Paket baru dibuka, isinya dicuekin, kardusnya langsung dihuni. Yuk kenali kenapa kucing cinta kotak kosong dan cara bikin rumah kardus yang aman.",
+    date: "2026-12-07",
+    readTime: 4,
+    author: "Tim Deholic Cattery",
+    icon: "home",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-masuk-kardus-paket-baru.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga duduk puas di dalam kardus paket cokelat yang baru dibuka, hanya kepala dan telinganya menyembul, dengan barang belanjaan tergeletak dicuekin di sampingnya, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kurir datang, paket mendarat di depan pintu, dan kamu membukanya dengan semangat. Barang yang sudah ditunggu-tunggu berminggu-minggu akhirnya tiba. Tapi sebelum kamu sempat mencobanya, ada sosok abu-abu yang melangkah pelan, mengendus pinggiran kardus, lalu... masuk. Duduk. Melipat kaki. Menatapmu seolah berkata, "Terima kasih, rumah barunya pas."</p>
+      <p>Barang yang harganya lumayan itu? Dicuekin total. Yang dianggap hadiah justru kardusnya. Kalau ini terdengar akrab, tenang, kamu tidak sendirian. Kucing dan kardus memang pasangan yang susah dipisahkan. Yuk kita intip kenapa begitu, dan bagaimana menjadikan kebiasaan ini tetap aman dan menyenangkan.</p>
+
+      <h2>1. Ruang sempit terasa seperti benteng</h2>
+      <p>Kucing pada dasarnya suka tempat yang tertutup di beberapa sisi. Di dalam kardus, punggungnya terlindungi dinding, dan ia bisa mengamati sekitar tanpa merasa terlalu terbuka. Bagi banyak kucing, ini memberi rasa aman, mirip seperti kita yang betah duduk di pojok kafe sambil memperhatikan orang lewat.</p>
+      <p>Kebiasaan mencari ruang mungil ini juga yang membuat anabul suka tidur di wastafel, keranjang baju, atau sela-sela rak. Kita pernah membahasnya lebih panjang di <a href="/artikel/kucing-suka-tidur-di-tempat-aneh/">artikel tentang kucing yang suka tidur di tempat aneh</a>.</p>
+
+      <h2>2. Barang baru = wajib diperiksa</h2>
+      <p>Kardus paket adalah benda asing yang tiba-tiba muncul di wilayah kekuasaan kucing. Baunya pun penuh cerita: ada aroma gudang, kendaraan, mungkin tangan-tangan orang yang mengemasnya. Buat hidung kucing, ini seperti koran berisi berita terbaru. Tak heran ia ingin mengendus, menggosokkan pipi, lalu mendudukinya sebagai tanda "ini sekarang punyaku".</p>
+
+      <h2>3. Hangat dan empuk dengan cara yang sederhana</h2>
+      <p>Kardus cukup baik menahan hangat tubuh, apalagi kalau ukurannya pas dengan badan si kucing. Itu sebabnya anabul sering memilih kardus yang tampak terlalu kecil, lalu memaksakan diri masuk dengan gaya "roti tawar dalam cetakan". Selama ia bisa keluar-masuk dengan mudah, biarkan saja ia menikmati sauna pribadinya.</p>
+
+      <h2>4. Markas untuk berburu dan bermain</h2>
+      <p>Dari dalam kardus, kucing bisa mengintip lalu menerkam mainan yang lewat. Kardus juga enak digaruk dan digigit di pinggirannya. Jadi selain tempat istirahat, kardus berfungsi sebagai pos pengintaian sekaligus arena olahraga. Paket sekecil apa pun bisa langsung berubah jadi taman bermain.</p>
+
+      <h2>Cara bikin "rumah kardus" yang aman</h2>
+      <p>Kardus memang murah meriah, tapi ada beberapa hal kecil yang perlu diperhatikan sebelum menyerahkannya ke anabul:</p>
+      <ul>
+        <li><strong>Lepas selotip, staples, dan label.</strong> Selotip bisa lengket di bulu atau digigit, sementara staples bisa tajam. Cek seluruh sisi kardus sebelum diberikan.</li>
+        <li><strong>Buang plastik dan tali pengikat.</strong> Bubble wrap, plastik pembungkus, dan tali rafia sebaiknya langsung disimpan jauh dari jangkauan. Alasannya pernah kita bahas di <a href="/artikel/kucing-suka-kantong-plastik-dan-tali/">artikel tentang kucing, kresek, dan tali</a>.</li>
+        <li><strong>Pastikan kardus bersih dan kering.</strong> Kardus yang lembap, berbau tajam, atau pernah terkena cairan sebaiknya tidak dipakai.</li>
+        <li><strong>Buat dua "pintu".</strong> Potong satu lubang tambahan di sisi lain supaya kucing punya jalan keluar alternatif. Ini juga membuat permainan petak umpet jadi lebih seru.</li>
+        <li><strong>Tambahkan alas lembut.</strong> Selembar handuk bekas atau kain tipis bisa membuat kardus terasa seperti kamar pribadi. Untuk ide tempat tidur yang lebih permanen, intip juga <a href="/artikel/memilih-tempat-tidur-kucing/">panduan memilih tempat tidur kucing</a>.</li>
+        <li><strong>Ganti kalau sudah rusak.</strong> Kardus yang sudah penyok, robek parah, atau kotor waktunya pensiun. Tenang, paket berikutnya pasti datang juga.</li>
+      </ul>
+
+      <h2>Kapan perlu diperhatikan lebih?</h2>
+      <p>Masuk kardus umumnya perilaku yang normal dan sehat. Namun kalau anabul tiba-tiba terus-menerus bersembunyi, tidak mau keluar untuk makan, terlihat lemas, atau perilakunya berubah drastis, itu bisa jadi tanda ia sedang tidak nyaman atau tidak enak badan. Dalam situasi seperti itu, sebaiknya konsultasikan ke dokter hewan daripada menebak-nebak sendiri.</p>
+
+      <h2>Penutup: hadiah terbaik kadang gratis</h2>
+      <p>Kita bisa membelikan kasur mahal, menara panjat, dan mainan berkilau, tapi kucing tetap punya selera sendiri. Kadang yang paling membuatnya bahagia justru kardus bekas yang tadinya mau langsung kita buang. Jadi lain kali paket datang, sisihkan dulu kardusnya, bersihkan dari selotip dan plastik, lalu serahkan ke sang penghuni rumah. Barangnya untukmu, kardusnya untuk dia. Adil, kan?</p>
+`,
+  },
+  {
     slug: "kucing-dan-dekorasi-akhir-tahun",
     title: "Pohon Natal Dikira Tiang Panjat: Cara Akur antara Anabul dan Dekorasi Akhir Tahun",
     category: "Gaya Hidup",
