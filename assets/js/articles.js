@@ -24,6 +24,55 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-melilitkan-ekor-ke-kaki",
+    title: "Dililit Selendang Berbulu: Kenapa Kucing Suka Melilitkan Ekornya ke Kakimu?",
+    category: "Perilaku",
+    excerpt:
+      "Tiba-tiba ada ekor lembut melingkar di betis? Yuk kenali arti sapaan ekor ala kucing dan cara membalasnya dengan sopan dan hangat.",
+    date: "2026-12-08",
+    readTime: 4,
+    author: "Tim Deholic Cattery",
+    icon: "heart",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-melilitkan-ekor-ke-kaki.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga berjalan di lantai dapur sambil melilitkan ekornya dengan lembut ke betis pemiliknya yang berdiri memegang cangkir, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu sedang berdiri di dapur, menuang air atau mengaduk kopi, lalu tiba-tiba ada sesuatu yang lembut melingkar di betis. Pelan, hangat, berbulu. Kamu menunduk, dan di sana ada si anabul abu-abu yang lewat sambil menyapukan ekornya ke kakimu, seperti selendang yang dililitkan dengan penuh gaya. Lalu ia berjalan lagi tanpa penjelasan, seolah tidak terjadi apa-apa.</p>
+      <p>Kalau momen ini sering terjadi di rumahmu, selamat: kamu sedang menerima salah satu "salam" khas dunia kucing. Yuk kita bahas kenapa kucing suka melilitkan atau menyapukan ekornya ke kaki pemiliknya, apa saja kemungkinan artinya, dan bagaimana membalas sapaan ini dengan cara yang disukai anabul.</p>
+
+      <h2>1. Versi kucing dari rangkulan santai</h2>
+      <p>Di antara sesama kucing yang akrab, kita kadang bisa melihat mereka berjalan berdampingan sambil saling menyentuhkan badan atau mengaitkan ekor. Gerakan ini umumnya dianggap sebagai tanda kedekatan dan rasa nyaman. Saat ekornya melingkar di kakimu, banyak pemilik kucing mengartikannya sebagai ajakan ramah, kira-kira seperti teman lama yang menepuk bahu sambil bilang, "Hai, aku di sini."</p>
+      <p>Sapaan ini sering datang satu paket dengan gestur lain, misalnya ekor yang berdiri tegak saat menyambut. Kalau penasaran dengan "antena" yang satu itu, kita pernah membahasnya di <a href="/artikel/ekor-kucing-tegak-bergetar-saat-menyambut/">artikel tentang ekor kucing yang tegak dan bergetar</a>.</p>
+
+      <h2>2. Sekalian menitipkan bau</h2>
+      <p>Kucing banyak berkomunikasi lewat aroma. Saat menggosokkan badan dan ekornya ke kakimu, ia ikut meninggalkan jejak bau yang mungkin tidak tercium oleh hidung manusia, tapi cukup jelas buat sesama kucing. Pesannya kurang lebih: "Orang ini bagian dari kelompokku."</p>
+      <p>Biasanya gerakan ini dimulai dari kepala atau pipi, lalu berlanjut ke badan, dan ditutup dengan sapuan ekor. Bagian kepalanya sudah pernah kita kupas di <a href="/artikel/kucing-suka-menyundul-kepala/">artikel tentang kucing yang suka menyundul kepala</a>. Jadi lilitan ekor bisa dibilang "tanda tangan" di akhir surat.</p>
+
+      <h2>3. Kode halus: "Ngomong-ngomong, mangkukku kosong"</h2>
+      <p>Jujur saja, tidak semua lilitan ekor murni romantis. Kalau sapaan ini muncul tepat saat kamu berdiri di dekat lemari makanan, kemungkinan besar ada agenda tersembunyi. Kucing cepat belajar bahwa mondar-mandir di sekitar kaki manusia sering diikuti dengan hal-hal menyenangkan, entah itu makanan, perhatian, atau sesi main.</p>
+      <p>Tidak apa-apa, kok. Justru ini tanda ia percaya bahwa kamu adalah orang yang bisa diandalkan. Hanya saja, kalau kamu sedang menjaga jadwal makan, sapaan manis ini cukup dibalas dengan elusan, bukan camilan tambahan setiap kali.</p>
+
+      <h2>4. Ekor melingkar saat duduk di dekatmu</h2>
+      <p>Ada juga versi yang lebih kalem. Anabul duduk di sebelahmu di sofa, lalu ekornya pelan-pelan dilingkarkan ke lenganmu atau diletakkan di pahamu. Pada banyak kucing, posisi ini terlihat seperti cara sederhana untuk tetap "terhubung" tanpa harus naik ke pangkuan. Ia ingin dekat, tapi tetap dengan gaya cool khas kucing.</p>
+      <p>Perlu diingat, arti gerakan ekor bisa berbeda tergantung konteks. Ekor yang melingkar lembut berbeda dengan ekor yang dikibas-kibaskan cepat atau dihentak-hentakkan ke lantai. Yang terakhir sering jadi tanda anabul mulai kesal atau terlalu terstimulasi. Jadi selalu lihat bahasa tubuhnya secara keseluruhan: telinga, mata, dan posisi badan.</p>
+
+      <h2>Cara membalas sapaan ekor dengan sopan</h2>
+      <ul>
+        <li><strong>Sapa balik dengan suara lembut.</strong> Sebut namanya atau ucapkan "halo" dengan nada santai. Banyak kucing tampak senang saat sapaannya direspons.</li>
+        <li><strong>Tawarkan tangan, jangan langsung menangkap.</strong> Ulurkan jari di dekat hidung atau pipinya dan biarkan ia memutuskan mau digosok atau tidak.</li>
+        <li><strong>Elus di area favorit.</strong> Umumnya pipi, dagu, dan belakang telinga lebih aman daripada ekor. Banyak kucing kurang suka ekornya dipegang atau ditarik, jadi biarkan ekor tetap jadi "milik pribadi" si anabul.</li>
+        <li><strong>Balas dengan kedipan pelan.</strong> Kalau ia duduk agak jauh setelah menyapa, coba tatap lembut lalu kedipkan mata perlahan. Caranya ada di <a href="/artikel/kedipan-pelan-kucing-slow-blink/">artikel tentang slow blink</a>.</li>
+        <li><strong>Hati-hati melangkah.</strong> Kucing yang sedang melilit kaki kadang ikut berjalan di sela langkahmu. Pelankan gerakan supaya tidak ada ekor atau kaki mungil yang terinjak.</li>
+      </ul>
+
+      <h2>Kapan perlu diperhatikan lebih?</h2>
+      <p>Menggosokkan badan dan ekor umumnya perilaku normal. Tapi kalau anabul tiba-tiba sering menggosok-gosokkan badan dengan cara yang tidak biasa, terlihat gelisah, sering menjilati atau menggigit ekornya sendiri, atau ekornya tampak lemas dan tidak digerakkan seperti biasa, sebaiknya jangan ditebak-tebak sendiri. Konsultasikan ke dokter hewan supaya penyebabnya bisa dicek dengan tepat.</p>
+
+      <h2>Penutup: selendang berbulu tanda sayang</h2>
+      <p>Lilitan ekor mungkin hanya berlangsung dua detik, tapi pesannya cukup jelas: kamu dianggap bagian penting dari dunianya. Kadang memang dibarengi kode minta makan, kadang hanya ingin menyapa sambil lewat. Apa pun alasannya, nikmati saja selendang berbulu gratis itu, balas dengan sapaan hangat, dan biarkan anabul tahu bahwa salamnya sudah diterima dengan baik.</p>
+`,
+  },
+  {
     slug: "kucing-masuk-kardus-paket-baru",
     title: "Isinya Dicuekin, Kardusnya Dikuasai: Kenapa Kucing Langsung Masuk ke Kardus Paket yang Baru Datang?",
     category: "Perilaku",
