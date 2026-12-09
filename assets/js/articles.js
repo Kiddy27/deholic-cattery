@@ -24,6 +24,65 @@
 
 window.ARTICLES = [
   {
+    slug: "cara-berkenalan-dengan-kucing-lewat-ujung-jari",
+    title: "Salam Ujung Jari: Cara Sopan Berkenalan dengan Kucing Baru atau Kucing Teman",
+    category: "Perilaku",
+    excerpt:
+      "Kucing teman kabur saat mau dielus? Coba salam ujung jari: cara kalem berkenalan yang membiarkan anabul memegang kendali.",
+    date: "2026-12-09",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "paw",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/cara-berkenalan-dengan-kucing-lewat-ujung-jari.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga mengendus ujung jari seseorang yang duduk bersila di lantai ruang tamu sambil mengulurkan satu jari dengan pelan, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu main ke rumah teman, lalu dari balik sofa muncul seekor kucing yang menatapmu dengan ekspresi ala satpam kompleks: "Mas, Mbak, ada keperluan apa?" Refleks pertama kebanyakan orang adalah langsung jongkok, memanggil dengan suara cempreng, lalu meraih kepalanya untuk dielus. Hasilnya? Si kucing mundur pelan, atau malah kabur ke kolong meja sambil meninggalkan tatapan penuh penghakiman.</p>
+      <p>Tenang, itu bukan berarti kamu ditolak selamanya. Kucing hanya punya tata krama perkenalan yang sedikit berbeda dengan manusia. Salah satu cara yang sering dipakai pecinta kucing adalah "salam ujung jari": mengulurkan satu jari pelan-pelan dan membiarkan si kucing yang memutuskan mau mendekat atau tidak. Yuk kita bahas kenapa cara ini sering berhasil dan bagaimana melakukannya dengan sopan.</p>
+
+      <h2>1. Hidung dulu, baru hati</h2>
+      <p>Kucing banyak mengenali dunia lewat penciuman. Saat bertemu sesuatu yang baru, entah sepatu, tas belanja, atau manusia asing, biasanya ia akan mengendus dulu sebelum memutuskan apakah hal itu aman. Ujung jari yang diulurkan kira-kira berfungsi seperti "kartu nama": kecil, tidak mengancam, dan bisa dicium dengan leluasa.</p>
+
+      <h2>2. Cara mengulurkan jari yang sopan</h2>
+      <p>Kedengarannya sederhana, tapi ada beberapa detail kecil yang membuat perkenalan terasa lebih nyaman buat si kucing:</p>
+      <ul>
+        <li><strong>Turunkan badan.</strong> Duduk atau jongkok agar kamu tidak terlihat seperti menara raksasa. Tidak perlu langsung mendekat, biarkan ada jarak.</li>
+        <li><strong>Ulurkan satu jari, bukan seluruh tangan.</strong> Arahkan pelan ke sekitar hidungnya, tapi berhenti beberapa senti sebelum menyentuh. Biarkan ia yang menutup jaraknya.</li>
+        <li><strong>Jangan menatap terlalu tajam.</strong> Tatapan lurus tanpa kedip bisa terasa menantang. Coba alihkan pandangan sedikit, atau kirim kedipan pelan. Soal kedipan ini, ada pembahasan lengkapnya di <a href="/artikel/kedipan-pelan-kucing-slow-blink/">artikel tentang slow blink</a>.</li>
+        <li><strong>Pakai suara pelan.</strong> Bicara lembut atau diam saja. Suara heboh dan gerakan mendadak biasanya justru bikin kucing waspada.</li>
+      </ul>
+
+      <h2>3. Membaca jawabannya</h2>
+      <p>Setelah jari terulur, sekarang giliran si kucing yang bicara, tentu dalam bahasa tubuh. Beberapa jawaban yang umum:</p>
+      <ul>
+        <li><strong>Mengendus lalu menggosokkan pipi atau kepala ke jarimu.</strong> Ini sering dianggap sebagai lampu hijau. Ia seperti bilang, "Oke, kamu boleh masuk daftar tamu." Kalau ia lanjut menyundul, kamu mungkin sudah naik level. Kebiasaan menyundul ini kita bahas di <a href="/artikel/kucing-suka-menyundul-kepala/">artikel tentang kucing yang suka menyundul kepala</a>.</li>
+        <li><strong>Mengendus lalu diam atau pergi.</strong> Bukan penolakan pribadi. Bisa jadi ia hanya butuh waktu, atau sedang tidak mood bersosialisasi. Hormati keputusannya.</li>
+        <li><strong>Telinga mengarah ke samping atau belakang, badan merendah, ekor dikibas-kibas.</strong> Tanda ia kurang nyaman. Tarik jarimu pelan-pelan dan beri ruang.</li>
+      </ul>
+      <p>Kalau lampu hijau sudah menyala, elus di area yang umumnya disukai kucing, seperti pipi, bawah dagu, atau belakang telinga. Untuk perkenalan pertama, sebaiknya hindari perut dan ekor dulu. Banyak kucing yang sensitif di area itu, apalagi dengan orang yang baru dikenal.</p>
+
+      <h2>4. Kesalahan kecil yang sering terjadi</h2>
+      <p>Ada beberapa kebiasaan yang niatnya baik tapi sering bikin kucing tidak nyaman:</p>
+      <ul>
+        <li>Langsung mengangkat atau menggendong kucing yang belum kenal.</li>
+        <li>Mengejar kucing yang sudah menjauh, misalnya sampai mengintip ke kolong kasur.</li>
+        <li>Menyodorkan tangan dari atas kepala, yang bisa terasa seperti "ada yang mau menerkam".</li>
+        <li>Terus mengelus padahal ekornya mulai mengibas dan kulit punggungnya berkedut.</li>
+      </ul>
+      <p>Pada dasarnya, kuncinya satu: biarkan kucing memegang kendali. Kucing yang merasa punya pilihan biasanya lebih cepat merasa aman.</p>
+
+      <h2>5. Kalau kamu yang jadi tuan rumah</h2>
+      <p>Tips ini juga berguna untuk dibagikan ke tamu yang datang ke rumahmu. Sebelum teman-teman heboh ingin memeluk si anabul, kamu bisa memberi "briefing" singkat: duduk dulu, ulurkan jari, dan tunggu. Pastikan juga anabul punya tempat untuk menyingkir kalau ia sedang tidak ingin bersosialisasi. Panduan lebih lengkap soal ini ada di <a href="/artikel/kucing-nyaman-saat-ada-tamu/">artikel tentang membuat kucing tetap nyaman saat ada tamu</a>.</p>
+      <p>Dan kalau kamu baru saja mengadopsi kucing, cara perkenalan pelan seperti ini juga bisa jadi bagian dari proses adaptasinya di minggu-minggu pertama. Sabar sedikit, hasilnya biasanya sepadan.</p>
+
+      <h2>Kapan perlu bertanya ke dokter hewan?</h2>
+      <p>Setiap kucing punya kepribadian sendiri. Ada yang langsung ramah ke semua orang, ada juga yang butuh berhari-hari sebelum mau mendekat. Itu wajar. Namun, kalau kucing yang biasanya ramah tiba-tiba menghindar dari sentuhan, mendesis saat bagian tubuh tertentu disentuh, atau terlihat kesakitan, ada baiknya kamu berkonsultasi dengan dokter hewan untuk memastikan tidak ada masalah kesehatan di baliknya.</p>
+
+      <h2>Penutup</h2>
+      <p>Berkenalan dengan kucing itu sebenarnya mirip berkenalan dengan orang yang pemalu: jangan buru-buru, beri ruang, dan biarkan ia yang menentukan tempo. Satu jari yang terulur pelan-pelan bisa jadi awal persahabatan yang manis. Dan kalau hari ini ia cuma mengendus lalu pergi, jangan baper. Besok masih ada kesempatan, apalagi kalau kamu datang dengan sikap kalem dan kedipan pelan andalan.</p>
+    `,
+  },
+  {
     slug: "kucing-melilitkan-ekor-ke-kaki",
     title: "Dililit Selendang Berbulu: Kenapa Kucing Suka Melilitkan Ekornya ke Kakimu?",
     category: "Perilaku",
