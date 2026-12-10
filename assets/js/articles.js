@@ -24,6 +24,52 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-menyesuaikan-diri-setelah-ditinggal-liburan",
+    title: "Pulang Liburan, Disambut Bayangan Berbulu: Cara Membantu Kucing Menyesuaikan Diri Setelah Ditinggal Beberapa Hari",
+    category: "Gaya Hidup",
+    excerpt:
+      "Baru pulang liburan, anabul nempel terus atau malah cuek? Begini cara kalem membantu kucing kembali nyaman setelah ditinggal beberapa hari.",
+    date: "2026-12-10",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "home",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-menyesuaikan-diri-setelah-ditinggal-liburan.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga duduk di samping koper yang baru dibuka di ruang tamu, menatap pemiliknya yang tersenyum sambil melepas jaket, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Koper sudah diseret masuk, sandal baru dilepas, dan kamu belum sempat duduk. Tapi dari arah dapur sudah terdengar langkah kecil yang mendekat. Lalu dimulailah sesi "pemeriksaan": kopermu diendus dari ujung ke ujung, kakimu dililit, dan ke mana pun kamu pergi, ada bayangan berbulu yang mengikuti. Bahkan ke kamar mandi pun kamu tidak lagi punya privasi.</p>
+      <p>Di rumah lain, ceritanya bisa terbalik. Si kucing cuma melirik sebentar, lalu balik badan dan tidur lagi seolah berkata, "Oh, kamu masih ingat alamat rumah?" Dua reaksi ini sama-sama sering terjadi setelah kucing ditinggal beberapa hari. Kabar baiknya, ada beberapa hal sederhana yang bisa kamu lakukan supaya masa "adaptasi ulang" ini berjalan mulus.</p>
+
+      <h2>1. Kenapa reaksinya bisa beda-beda?</h2>
+      <p>Banyak kucing menyukai rutinitas yang bisa ditebak: jam makan, jam main, dan jam kamu biasanya duduk di sofa. Saat kamu pergi, rutinitas itu ikut berubah, meskipun ada yang datang memberi makan. Begitu kamu pulang, setiap kucing punya caranya sendiri untuk "menyetel ulang" keadaan.</p>
+      <p>Ada yang langsung menempel karena ingin memastikan semuanya kembali normal. Ada juga yang butuh waktu, mengamati dari jauh, lalu pelan-pelan mendekat sendiri. Sikap cuek di jam-jam pertama belum tentu tanda ia marah atau lupa. Bisa jadi ia hanya sedang memproses bau-bau asing yang kamu bawa pulang dari perjalanan.</p>
+
+      <h2>2. Biarkan sesi endus-endus berlangsung</h2>
+      <p>Koper, tas, dan baju yang kamu pakai selama liburan membawa banyak aroma baru: bandara, hotel, kendaraan, mungkin juga kucing atau anjing milik orang lain. Wajar kalau anabul ingin menginspeksinya dengan teliti, mirip dengan kebiasaan mengendus sepatu dan tas sepulang dari luar, hanya saja versi liburan ini biasanya lebih panjang.</p>
+      <p>Jadi, kalau memungkinkan, jangan buru-buru menyimpan koper. Biarkan ia mengendus sepuasnya. Satu catatan kecil: pastikan tidak ada barang berbahaya yang mudah dijangkau dari dalam tas, seperti obat, kantong plastik, tali, atau camilan manusia.</p>
+
+      <h2>3. Kembalikan rutinitas secepatnya</h2>
+      <p>Cara paling ampuh untuk bilang "semuanya sudah normal lagi" sering kali bukan pelukan, melainkan jadwal. Coba kembalikan jam makan, jam main, dan jam bersih-bersih kotak pasir seperti sebelum kamu pergi. Kalau kamu belum ingat ritme harian anabul secara detail, panduan <a href="/artikel/rutinitas-harian-kucing/">rutinitas harian kucing</a> bisa jadi pengingat yang praktis.</p>
+      <p>Satu hal yang sering terlupa: periksa juga kotak pasirnya. Selama kamu pergi, mungkin kotak pasir tidak dibersihkan sesering biasanya. Pasir yang bersih dan segar adalah sambutan pulang yang sangat dihargai oleh kebanyakan kucing.</p>
+
+      <h2>4. Sediakan waktu main yang khusus</h2>
+      <p>Setelah beres-beres, sisihkan sepuluh sampai lima belas menit untuk sesi main dengan tongkat bulu atau mainan favoritnya. Bermain bersama membantu menyalurkan energi yang mungkin menumpuk selama kamu pergi, sekaligus jadi momen untuk kembali akrab. Kalau ia termasuk tipe yang sedikit jaga jarak, mainan bertongkat juga memberi kesempatan untuk berinteraksi tanpa harus langsung dipeluk.</p>
+
+      <h2>5. Kalau anabul jadi super nempel</h2>
+      <p>Diikuti dari ruang ke ruang, ditunggu di depan pintu kamar mandi, atau ditemani tidur sampai susah bergerak? Untuk banyak kucing, fase "lem super" ini biasanya mereda sendiri setelah rutinitas kembali stabil. Nikmati saja perhatiannya, tapi tetap jaga jadwal yang konsisten. Kamu juga bisa menyediakan spot nyaman di dekat tempatmu biasa bekerja atau bersantai, supaya ia bisa dekat tanpa harus duduk di atas keyboard.</p>
+
+      <h2>6. Kalau anabul jadi jual mahal</h2>
+      <p>Yang ini butuh sedikit kesabaran. Hindari mengejar atau memaksa menggendong. Duduklah dengan santai, ajak bicara dengan suara pelan, dan biarkan ia yang mendekat. Camilan kecil yang biasa ia sukai bisa membantu membangun suasana positif. Biasanya, dalam waktu yang tidak terlalu lama, si "jual mahal" akan kembali mengeong minta perhatian, mungkin lengkap dengan <a href="/artikel/ekor-kucing-tegak-bergetar-saat-menyambut/">ekor tegak yang bergetar saat menyambutmu</a>.</p>
+
+      <h2>7. Kapan perlu bertanya ke dokter hewan?</h2>
+      <p>Perubahan sikap yang ringan setelah ditinggal umumnya bukan hal yang perlu dikhawatirkan. Namun, kalau kamu melihat hal-hal seperti nafsu makan yang turun drastis, tidak mau minum, buang air di luar kotak pasir terus-menerus, muntah berulang, atau ia terlihat lemas dan bersembunyi lebih lama dari biasanya, sebaiknya jangan ditunggu. Konsultasikan dengan dokter hewan agar penyebabnya bisa diperiksa dengan tepat.</p>
+
+      <h2>Bonus: siapkan perjalanan berikutnya</h2>
+      <p>Belajar dari liburan kali ini, ada beberapa hal yang bisa membuat perpisahan berikutnya lebih ringan. Minta orang yang menjaga untuk mengikuti jadwal makan dan main yang sama, tinggalkan kaus yang sudah kamu pakai di tempat tidurnya supaya ada aroma yang familiar, dan siapkan catatan berisi kebiasaan serta kontak dokter hewan langganan. Kalau ia termasuk tipe yang <a href="/artikel/kucing-duduk-di-koper-saat-mau-pergi/">suka duduk di dalam koper saat kamu berkemas</a>, mungkin itu juga tanda kecil bahwa ia memperhatikan setiap perubahan di rumah.</p>
+      <p>Pada akhirnya, kucing tidak butuh oleh-oleh dari tempat wisata. Mereka cukup senang dengan mangkuk yang terisi tepat waktu, kotak pasir yang bersih, dan manusianya yang kembali duduk di tempat biasa. Selamat datang di rumah, dan selamat menjalani tugas sebagai staf pribadi anabul lagi!</p>
+    `,
+  },
+  {
     slug: "cara-berkenalan-dengan-kucing-lewat-ujung-jari",
     title: "Salam Ujung Jari: Cara Sopan Berkenalan dengan Kucing Baru atau Kucing Teman",
     category: "Perilaku",
