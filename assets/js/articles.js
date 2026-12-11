@@ -24,6 +24,62 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-terpukau-kipas-angin-berputar",
+    title: "Penonton Setia Baling-Baling: Kenapa Kucing Terpukau Kipas Angin dan Cara Menjaganya Tetap Aman",
+    category: "Perilaku",
+    excerpt:
+      "Anabul betah menatap kipas angin berputar? Ini alasan kucing terpukau benda berputar, plus cara sederhana menjaga area kipas tetap aman.",
+    date: "2026-12-11",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "eye",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-terpukau-kipas-angin-berputar.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga duduk tegak di lantai, menatap penasaran kipas angin meja berpelindung rapat yang sedang berputar, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Siang hari di Jakarta, kipas angin menyala, dan kamu akhirnya bisa bernapas lega. Tapi ada satu penonton yang jauh lebih serius daripada kamu: si anabul. Ia duduk tegak di depan kipas, kepala sedikit miring, mata membulat, mengikuti putaran baling-baling seperti sedang menonton final sepak bola. Sesekali ekornya berkedut. Sesekali kakinya terangkat, seolah ingin ikut "menangkap" sesuatu.</p>
+      <p>Lucu, iya. Tapi wajar juga kalau kamu sedikit deg-degan, karena kipas angin bukan mainan. Yuk, kita bahas kenapa benda berputar bisa begitu memikat buat kucing, dan bagaimana caranya supaya tontonan seru ini tetap aman.</p>
+
+      <h2>1. Kenapa kucing betah memandangi kipas?</h2>
+      <p>Kucing pada dasarnya adalah pemburu kecil yang sangat peka terhadap gerakan. Sesuatu yang bergerak cepat, berulang, dan sedikit sulit ditebak sering kali langsung menarik perhatian mereka. Baling-baling kipas, bayangan yang berputar di dinding, atau pita yang berkibar di depan kipas bisa terlihat seperti "mangsa" yang terus lewat tanpa henti.</p>
+      <p>Ini mirip dengan alasan kenapa banyak kucing suka <a href="/artikel/kucing-mengejar-ekor-dan-cahaya/">mengejar ekor, bayangan, dan pantulan cahaya</a>. Bedanya, kipas juga mengeluarkan bunyi dengung dan hembusan angin yang membuat bulu bergoyang. Buat sebagian kucing, kombinasi gerakan, suara, dan angin itu seperti paket hiburan lengkap. Buat sebagian lainnya, kipas justru terasa mencurigakan, sehingga mereka mengamatinya dari jauh dengan wajah ala detektif.</p>
+
+      <h2>2. Ada juga faktor "AC gratis"</h2>
+      <p>Kadang alasannya jauh lebih sederhana: kucing cuma ingin adem. Saat udara gerah, anabul biasanya mencari tempat yang lebih sejuk, entah itu lantai keramik, kamar mandi, atau ya, persis di jalur angin kipas. Kalau kucingmu lebih sering rebahan di depan kipas daripada menatapnya, kemungkinan besar ia sedang menikmati angin, bukan berburu.</p>
+      <p>Kalau ingin tahu cara lain membantu anabul melewati hari yang panas, kamu bisa membaca tips <a href="/artikel/menjaga-kucing-tetap-sejuk-saat-panas/">menjaga kucing tetap sejuk saat cuaca panas</a>.</p>
+
+      <h2>3. Kapan rasa penasaran ini perlu diwaspadai?</h2>
+      <p>Menonton itu aman. Yang perlu dijaga adalah saat menonton berubah menjadi menyentuh. Beberapa hal yang patut diperhatikan:</p>
+      <ul>
+        <li><strong>Cakar masuk ke sela pelindung.</strong> Kalau jarak jeruji kipasmu cukup lebar, kaki kecil yang penasaran bisa saja masuk.</li>
+        <li><strong>Kipas mudah terguling.</strong> Kipas berdiri yang tinggi dan ringan bisa jatuh kalau disenggol atau dipanjat. Kaget sedikit saja bisa bikin anabul trauma, apalagi kalau sampai tertimpa.</li>
+        <li><strong>Kabel yang menjuntai.</strong> Kabel kipas sering jadi target gigitan berikutnya. Kalau anabulmu tipe penggigit, intip juga tips <a href="/artikel/kucing-menggigit-kabel-charger/">mengamankan kabel di rumah</a>.</li>
+        <li><strong>Kipas angin di lantai atau kipas mini.</strong> Kipas kecil yang diletakkan rendah berada tepat di "level mata" kucing, jadi lebih mungkin diselidiki dengan kaki.</li>
+      </ul>
+
+      <h2>4. Cara membuat area kipas lebih aman</h2>
+      <p>Kamu tidak perlu berhenti memakai kipas. Cukup lakukan beberapa penyesuaian kecil:</p>
+      <ul>
+        <li><strong>Pilih pelindung yang rapat.</strong> Kalau memungkinkan, gunakan kipas dengan jeruji yang rapat atau tambahkan penutup jaring khusus kipas.</li>
+        <li><strong>Letakkan di tempat yang stabil.</strong> Kipas dinding atau kipas meja yang diletakkan di permukaan kokoh umumnya lebih sulit dijangkau dan digulingkan dibanding kipas berdiri yang ringan.</li>
+        <li><strong>Rapikan kabel.</strong> Arahkan kabel menempel di dinding atau gunakan pelindung kabel supaya tidak terlihat seperti tali mainan.</li>
+        <li><strong>Matikan saat tidak diawasi.</strong> Kalau kamu keluar rumah dan si kucing suka iseng, lebih aman kipas dimatikan atau pintu ruangan ditutup.</li>
+        <li><strong>Hindari menggantungkan pita atau kertas di depan kipas.</strong> Memang terlihat seru, tapi itu justru mengundang anabul untuk mendekat dan menerkam.</li>
+      </ul>
+
+      <h2>5. Alihkan naluri berburunya ke mainan</h2>
+      <p>Kalau kucingmu benar-benar terobsesi dengan benda berputar, itu tanda ia sedang butuh penyaluran energi berburu. Coba ajak ia bermain dengan mainan tongkat berbulu atau pita yang kamu gerakkan sendiri. Gerakkan menjauh, sembunyikan di balik sofa, lalu munculkan lagi, persis seperti mangsa yang kabur. Sesi singkat tapi rutin seperti ini sering kali membuat anabul lebih puas dan tidak terlalu "menargetkan" kipas.</p>
+      <p>Ada juga mainan yang berputar atau bergerak sendiri, tapi tetap pilih yang aman, tanpa bagian kecil yang mudah lepas, dan awasi saat dipakai. Setelah sesi main, beri camilan kecil atau makan sebagai "hadiah buruan". Banyak kucing kemudian merasa ritual berburunya selesai dan lebih mudah diajak santai.</p>
+
+      <h2>6. Kalau kucing malah takut kipas</h2>
+      <p>Tidak semua anabul jadi penggemar. Ada yang langsung kabur begitu kipas menyala, atau menggerutu pelan setiap kali bunyinya terdengar. Tidak perlu dipaksa mendekat. Nyalakan kipas di kecepatan rendah, biarkan ia mengamati dari jarak yang ia pilih sendiri, dan pastikan ia selalu punya jalan untuk pergi ke ruangan lain. Pujian lembut atau camilan saat ia tetap tenang bisa membantu kipas terasa tidak terlalu menyeramkan.</p>
+      <p>Kalau rasa takut atau gelisahnya terlihat berlebihan, atau kamu melihat cedera kecil di kaki setelah ia "mengadu" dengan kipas, sebaiknya konsultasikan ke dokter hewan.</p>
+
+      <h2>Penutup: tontonan seru, asal aman</h2>
+      <p>Bagi kucing, kipas angin bisa jadi televisi, mesin pendingin, sekaligus musuh misterius dalam satu benda. Selama baling-balingnya terlindungi, kipasnya kokoh, dan kabelnya rapi, kamu bisa ikut menikmati pemandangan lucu ini tanpa cemas. Siapa tahu, sambil sama-sama ngadem di depan kipas, kamu dan anabul jadi punya ritual siang baru yang menyenangkan.</p>
+    `,
+  },
+  {
     slug: "kucing-menyesuaikan-diri-setelah-ditinggal-liburan",
     title: "Pulang Liburan, Disambut Bayangan Berbulu: Cara Membantu Kucing Menyesuaikan Diri Setelah Ditinggal Beberapa Hari",
     category: "Gaya Hidup",
