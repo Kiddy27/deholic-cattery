@@ -24,6 +24,61 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-suka-di-atas-mesin-cuci-dan-kulkas",
+    title: "Tahta Hangat yang Bergetar: Kenapa Kucing Suka Nongkrong di Atas Mesin Cuci dan Kulkas?",
+    category: "Perilaku",
+    excerpt:
+      "Anabul betah rebahan di atas mesin cuci atau kulkas? Ini alasan kucing suka spot hangat dan tinggi, plus tips biar kebiasaannya tetap aman.",
+    date: "2026-12-12",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "home",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-suka-di-atas-mesin-cuci-dan-kulkas.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga rebahan santai di atas mesin cuci putih beralas handuk lembut di ruang cuci yang cerah, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu baru selesai memasukkan cucian, menekan tombol, lalu berbalik sebentar. Waktu kamu menoleh lagi, sudah ada "penumpang" di atas mesin cuci. Si anabul rebahan dengan mata setengah terpejam, badan ikut bergoyang pelan mengikuti putaran mesin, wajahnya damai seperti sedang dipijat di spa bintang lima.</p>
+      <p>Atau versi lainnya: kamu membuka kulkas untuk ambil air dingin, lalu merasa ada yang mengawasi dari atas. Ternyata si bos berbulu sedang duduk di puncak kulkas, memandangimu seperti raja yang meninjau rakyatnya. Kenapa sih kucing suka sekali dua "tahta" ini? Yuk, kita bahas pelan-pelan.</p>
+
+      <h2>1. Hangat itu nikmat</h2>
+      <p>Alasan paling sederhana: banyak peralatan rumah tangga terasa hangat saat dipakai. Bagian atas kulkas sering terasa sedikit hangat, begitu juga mesin cuci yang sedang bekerja atau baru selesai mengeringkan. Kucing umumnya suka tempat yang hangat untuk tidur siang, jadi permukaan seperti ini terasa seperti kasur pemanas gratis.</p>
+      <p>Tidak heran kalau spot ini makin laris saat cuaca dingin atau hujan seharian. Kalau kamu ingin pilihan lain yang lebih aman untuk menghangatkan anabul, intip tips <a href="/artikel/kucing-nyaman-saat-musim-hujan/">bikin kucing tetap hangat di musim hujan</a>.</p>
+
+      <h2>2. Getaran pelan yang menenangkan</h2>
+      <p>Sebagian kucing tampak santai, bahkan tertidur, di atas mesin cuci yang bergetar lembut. Kita tidak bisa bertanya langsung pada mereka, tapi mungkin rasanya mirip dengan kita yang mudah mengantuk di kendaraan yang berjalan pelan. Ada juga kucing yang justru tidak suka getaran dan langsung kabur begitu mesin mulai berputar kencang. Dua-duanya normal; tiap anabul punya selera sendiri.</p>
+
+      <h2>3. Tinggi berarti aman (dan bisa mengawasi semua)</h2>
+      <p>Kucing suka tempat tinggi. Dari atas kulkas, mereka bisa melihat seluruh dapur, memantau siapa yang datang, dan tentu saja tahu persis kapan kamu membuka bungkus camilan. Posisi tinggi juga memberi rasa aman karena mereka bisa mengamati tanpa diganggu.</p>
+      <p>Kebiasaan memilih tempat tidur yang "ajaib" ini memang khas kucing. Kalau anabulmu juga suka tidur di wastafel atau keranjang baju, baca juga ulasan <a href="/artikel/kucing-suka-tidur-di-tempat-aneh/">kenapa kucing suka tidur di tempat aneh</a>.</p>
+
+      <h2>4. Dekat dengan aroma dan aktivitasmu</h2>
+      <p>Ruang cuci penuh pakaian yang beraroma pemiliknya, sementara dapur adalah pusat kegiatan rumah. Buat kucing yang suka dekat-dekat denganmu, nongkrong di atas mesin cuci atau kulkas bisa jadi cara untuk tetap "ikut" tanpa harus berada di bawah kakimu.</p>
+
+      <h2>5. Kapan perlu waspada?</h2>
+      <p>Spot ini lucu, tapi ada beberapa hal yang patut dijaga:</p>
+      <ul>
+        <li><strong>Selalu cek isi mesin cuci dan pengering sebelum dinyalakan.</strong> Kucing suka ruang tertutup yang hangat dan beraroma kamu. Biasakan menengok ke dalam tabung dan menutup pintunya saat tidak dipakai.</li>
+        <li><strong>Pendaratan yang licin.</strong> Permukaan atas mesin cuci dan kulkas biasanya licin. Lompatan yang meleset bisa bikin anabul tergelincir atau kaget.</li>
+        <li><strong>Barang di atas kulkas.</strong> Toples, botol, atau tumpukan kotak bisa disenggol jatuh. Rapikan atau pindahkan barang yang mudah pecah.</li>
+        <li><strong>Mesin yang berguncang keras.</strong> Saat mesin cuci memeras dengan kencang, guncangannya bisa membuat kucing terkejut lalu melompat panik.</li>
+        <li><strong>Kucing senior atau yang sedang kurang fit.</strong> Lompat tinggi bisa lebih berat untuk mereka. Kalau anabul tampak ragu, kesakitan, atau tidak lagi mau melompat seperti biasanya, sebaiknya konsultasikan ke dokter hewan.</li>
+      </ul>
+
+      <h2>6. Cara membuatnya lebih aman (atau memberi alternatif)</h2>
+      <p>Kamu tidak harus melarang total. Pilih yang paling cocok dengan rumahmu:</p>
+      <ul>
+        <li><strong>Beri alas antiselip.</strong> Handuk lipat atau alas karet di atas mesin cuci membuat pendaratan lebih mantap dan terasa lebih empuk.</li>
+        <li><strong>Sediakan "tangga".</strong> Kursi kecil atau rak yang kokoh di dekatnya membantu anabul naik-turun tanpa lompatan ekstrem.</li>
+        <li><strong>Bikin tahta tandingan.</strong> Cat tree atau rak dinding di dekat jendela bisa jadi pilihan tinggi yang lebih aman. Letakkan selimut yang sudah beraroma kamu supaya terasa akrab.</li>
+        <li><strong>Kasur hangat di lantai.</strong> Kasur berdinding atau kasur dengan bahan lembut di sudut yang tenang bisa menggantikan sensasi hangatnya. Panduan <a href="/artikel/memilih-tempat-tidur-kucing/">memilih tempat tidur kucing</a> bisa membantumu menemukan yang pas.</li>
+        <li><strong>Kalau memang tidak boleh naik,</strong> buat permukaannya kurang menarik, misalnya dengan menaruh barang yang aman tapi menghalangi, sambil terus mengarahkan ke spot alternatif dan memberi pujian atau camilan saat ia memakainya.</li>
+      </ul>
+
+      <h2>Penutup: raja kecil di atas tahta hangat</h2>
+      <p>Buat kucing, mesin cuci dan kulkas bukan sekadar peralatan dapur. Itu adalah singgasana hangat dengan pemandangan terbaik di rumah. Selama kamu rajin mengecek mesin sebelum dinyalakan, merapikan barang yang mudah jatuh, dan memberi pendaratan yang aman, kebiasaan ini bisa tetap jadi pemandangan lucu sehari-hari. Siapa tahu, mencuci baju jadi terasa lebih seru karena ada pengawas berbulu yang setia menemani.</p>
+    `,
+  },
+  {
     slug: "kucing-terpukau-kipas-angin-berputar",
     title: "Penonton Setia Baling-Baling: Kenapa Kucing Terpukau Kipas Angin dan Cara Menjaganya Tetap Aman",
     category: "Perilaku",
