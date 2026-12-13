@@ -24,6 +24,59 @@
 
 window.ARTICLES = [
   {
+    slug: "mengenalkan-kucing-pada-anak-kecil",
+    title: "Tangan Mungil, Bulu Lembut: Cara Mengenalkan Kucing pada Anak Kecil di Rumah",
+    category: "Gaya Hidup",
+    excerpt:
+      "Si kecil gemas ingin memeluk anabul? Ini cara mengajari anak mengelus dan bermain dengan lembut, biar kucing dan anak sama-sama nyaman.",
+    date: "2026-12-13",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "heart",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/mengenalkan-kucing-pada-anak-kecil.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga duduk tenang di karpet sementara tangan mungil seorang anak mengelus punggungnya dengan lembut, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Begitu melihat kucing, mata anak kecil langsung berbinar. "Kucing! Mau peluk!" Dalam hitungan detik, dua tangan mungil sudah terulur, siap memeluk si anabul erat-erat seperti boneka kesayangan. Sementara itu, si kucing menatap dengan ekspresi yang kira-kira berarti, "Sebentar, kita belum kenalan, lho."</p>
+      <p>Anak-anak dan kucing sebenarnya bisa jadi sahabat yang manis. Kuncinya ada di cara mengenalkan mereka. Kucing butuh rasa aman, sementara anak butuh diajari bahwa teman berbulunya bukan mainan. Yuk, kita bahas langkah-langkah santainya.</p>
+
+      <h2>1. Mulai dari cerita, bukan dari pelukan</h2>
+      <p>Sebelum pertemuan pertama, ajak si kecil ngobrol dulu. Ceritakan bahwa kucing itu makhluk hidup yang punya perasaan, bisa kaget, bisa capek, dan kadang ingin sendirian. Gunakan bahasa sederhana, misalnya "Kucing suka dielus pelan, nggak suka dipeluk kencang" atau "Kalau kucingnya pergi, berarti dia lagi mau istirahat."</p>
+      <p>Anak biasanya lebih mudah ingat kalau aturannya pendek dan diulang-ulang. Bisa juga sambil latihan mengelus boneka, supaya tangannya terbiasa bergerak lembut.</p>
+
+      <h2>2. Biarkan kucing yang mendekat duluan</h2>
+      <p>Saat bertemu, minta anak duduk tenang di lantai atau sofa, bukan mengejar. Kucing umumnya lebih nyaman mendekati sesuatu atas kemauannya sendiri. Ajari anak menyodorkan ujung jari pelan-pelan dan menunggu si anabul mengendus. Cara sapaan sopan ini juga kami bahas di artikel <a href="/artikel/cara-berkenalan-dengan-kucing-lewat-ujung-jari/">salam ujung jari untuk berkenalan dengan kucing</a>.</p>
+      <p>Kalau kucing belum mau mendekat, tidak apa-apa. Pertemuan pertama yang singkat dan tenang jauh lebih baik daripada pertemuan panjang yang bikin kucing tegang.</p>
+
+      <h2>3. Ajari "zona elus" yang aman</h2>
+      <p>Banyak kucing senang dielus di sekitar pipi, dagu, dan punggung. Sebaliknya, banyak juga yang kurang suka disentuh di perut, kaki, atau ekor. Tentu tiap kucing punya selera sendiri, jadi perhatikan reaksi anabulmu.</p>
+      <ul>
+        <li><strong>Elus searah bulu,</strong> dari kepala ke punggung, dengan telapak tangan terbuka.</li>
+        <li><strong>Jangan tarik ekor, telinga, atau kumis,</strong> sekalipun cuma "pegang sebentar".</li>
+        <li><strong>Jangan angkat atau gendong sendiri</strong> untuk anak yang masih kecil. Kalau perlu menggendong, biarkan orang dewasa yang melakukannya.</li>
+        <li><strong>Dua sampai tiga elusan dulu,</strong> lalu berhenti dan lihat apakah kucing masih mau lagi.</li>
+      </ul>
+
+      <h2>4. Kenalkan bahasa tubuh "cukup dulu, ya"</h2>
+      <p>Anak tidak harus jadi ahli perilaku kucing, tapi beberapa tanda sederhana bisa diajarkan: ekor yang dikibas-kibaskan, telinga yang menempel ke belakang, badan yang menjauh, atau suara mendesis. Semua itu bisa diartikan sebagai "aku butuh jeda". Saat itu terjadi, ajak anak berhenti mengelus dan memberi ruang.</p>
+      <p>Kadang kucing juga menggigit pelan kalau sudah merasa cukup dielus. Penjelasan lengkapnya ada di artikel <a href="/artikel/kucing-menggigit-pelan-saat-dielus/">kenapa kucing tiba-tiba menggigit saat dielus</a>, yang bisa jadi bekal orang tua untuk membaca situasi lebih cepat.</p>
+
+      <h2>5. Main bareng pakai mainan, bukan pakai tangan</h2>
+      <p>Anak-anak senang main, kucing juga. Supaya aman, gunakan mainan tongkat dengan bulu atau tali di ujungnya, jadi ada jarak antara tangan si kecil dan cakar si anabul. Hindari kebiasaan bermain dengan menggoyang-goyangkan jari atau kaki di depan kucing, karena kucing bisa belajar bahwa tangan manusia boleh diterkam.</p>
+      <p>Sesi main yang singkat dan diawasi orang dewasa sudah cukup. Setelah selesai, simpan mainan bertali di tempat yang tidak bisa dijangkau kucing saat tidak diawasi.</p>
+
+      <h2>6. Sediakan tempat kabur untuk kucing</h2>
+      <p>Rumah dengan anak kecil kadang ramai dan berisik. Pastikan kucing punya tempat tinggi atau sudut tenang yang tidak boleh diganggu anak, misalnya cat tree, rak, atau kamar tertentu. Tempat makan, minum, dan kotak pasir juga sebaiknya berada di area yang tenang. Prinsipnya mirip dengan saat rumah kedatangan banyak orang, seperti di tips <a href="/artikel/kucing-nyaman-saat-ada-tamu/">bikin kucing tetap nyaman saat ada tamu</a>.</p>
+      <p>Ajarkan aturan sederhana pada si kecil: "Kalau kucing ada di rumah-rumahannya, kita biarkan dia istirahat."</p>
+
+      <h2>7. Orang dewasa tetap jadi wasit</h2>
+      <p>Seakrab apa pun mereka nantinya, interaksi anak kecil dan kucing sebaiknya tetap diawasi orang dewasa, terutama di awal. Jaga juga kebersihan: biasakan anak cuci tangan setelah bermain dengan kucing dan jauhkan mereka dari kotak pasir. Kalau ada anggota keluarga yang tampak bersin-bersin atau gatal setelah dekat kucing, atau kalau kucing terlihat stres dan perilakunya berubah drastis, sebaiknya tanyakan ke dokter atau dokter hewan.</p>
+
+      <h2>Penutup: persahabatan yang tumbuh pelan-pelan</h2>
+      <p>Persahabatan anak dan kucing tidak harus langsung jadi di hari pertama. Dengan cerita sederhana, elusan lembut, mainan yang tepat, dan tempat istirahat yang aman, keduanya bisa belajar saling percaya. Siapa tahu, beberapa minggu lagi kamu akan menemukan pemandangan paling manis di rumah: si kecil membaca buku cerita, dan si anabul tidur santai di sebelahnya.</p>
+    `,
+  },
+  {
     slug: "kucing-suka-di-atas-mesin-cuci-dan-kulkas",
     title: "Tahta Hangat yang Bergetar: Kenapa Kucing Suka Nongkrong di Atas Mesin Cuci dan Kulkas?",
     category: "Perilaku",
