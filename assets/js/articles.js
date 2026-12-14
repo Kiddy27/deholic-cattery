@@ -24,6 +24,55 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-inspeksi-kotak-pasir-baru-dibersihkan",
+    title: "Inspektur Toilet Berbulu: Kenapa Kucing Langsung Memakai Kotak Pasir yang Baru Dibersihkan?",
+    category: "Perilaku",
+    excerpt:
+      "Baru selesai ganti pasir, anabul langsung masuk dan beraksi? Ini alasan kucing suka \"inspeksi\" kotak pasir bersih dan tips rutinitas yang nyaman.",
+    date: "2026-12-14",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "home",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-inspeksi-kotak-pasir-baru-dibersihkan.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga duduk serius di samping kotak pasir bersih sambil mengawasi sekop pasir, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Adegannya selalu sama. Kamu jongkok di depan kotak pasir, menyekop, menambah pasir baru, meratakan permukaannya sampai rapi seperti taman Zen. Belum sempat berdiri, sudah ada sepasang mata bulat yang mengawasi dari belakang. Begitu kamu mundur satu langkah, si anabul langsung masuk, mengendus, menggali, lalu... ya, beraksi. Di pasir yang baru dua detik bersih.</p>
+      <p>Rasanya seperti petugas hotel yang baru selesai merapikan kamar, lalu tamunya langsung melompat ke kasur. Menyebalkan? Sedikit. Lucu? Jelas. Tapi tenang, perilaku ini umumnya wajar. Yuk, kita intip apa yang mungkin ada di kepala si inspektur toilet berbulu ini.</p>
+
+      <h2>1. Pasir bersih itu undangan</h2>
+      <p>Kucing dikenal sebagai makhluk yang cukup rewel soal kebersihan toiletnya. Banyak kucing tampak enggan memakai kotak pasir yang sudah penuh, lalu menahan diri sampai ada yang membersihkan. Jadi begitu pasirnya segar, kesempatan itu langsung diambil. Dari sudut pandang kucing, kamu baru saja menyiapkan toilet VIP, masa nggak dipakai?</p>
+      <p>Kalau ini sering terjadi, bisa jadi itu tanda kecil bahwa kotak pasirnya perlu dibersihkan sedikit lebih sering. Dasar-dasar memilih wadah, pasir, dan lokasi sudah kami bahas di <a href="/artikel/panduan-kotak-pasir-kucing/">panduan kotak pasir kucing</a>.</p>
+
+      <h2>2. Bau sendiri hilang, perlu "ditandai" lagi</h2>
+      <p>Kucing banyak mengandalkan penciuman untuk memahami lingkungannya. Setelah dibersihkan, aroma familier di kotak pasir ikut berkurang. Sebagian kucing seperti ingin memastikan tempat itu masih "miliknya", jadi mereka mengendus dengan teliti, menggali, lalu meninggalkan jejak baru. Mirip dengan cara mereka mengendus sepatu dan tasmu sepulang dari luar, seperti di artikel <a href="/artikel/kucing-mengendus-sepatu-dan-tas/">petugas bea cukai berbulu</a>.</p>
+
+      <h2>3. Kamu sedang melakukan sesuatu yang menarik</h2>
+      <p>Bunyi sekop, suara pasir yang dituang, kamu yang jongkok di "wilayahnya". Buat kucing rumahan, ini hiburan. Banyak anabul memang suka hadir setiap kali pemiliknya mengerjakan sesuatu, entah melipat baju atau membersihkan toilet. Kadang mereka masuk bukan karena kebelet, tapi cuma ingin memeriksa hasil kerjamu. Inspeksi mutu, katanya.</p>
+
+      <p>Ada juga kucing yang tidak langsung masuk, tapi duduk manis di sebelah kotak sambil memandangi setiap gerakan sekopmu. Tenang, ia tidak sedang menilai teknikmu. Kemungkinan besar ia cuma penasaran, atau sekadar ingin dekat denganmu, di mana pun kamu sedang sibuk.</p>
+
+      <h2>4. Rutinitas yang sudah dihafal</h2>
+      <p>Kalau kamu membersihkan kotak pasir di jam yang kurang lebih sama setiap hari, kucing bisa saja menghafalnya. Ia menunggu di dekat kotak, ikut jalan ke sana begitu kamu mengambil sekop, lalu memakai pasir bersih sebagai "jadwal tetap". Kucing umumnya merasa lebih tenang dengan rutinitas yang bisa ditebak, sesuatu yang juga kami bahas di <a href="/artikel/rutinitas-harian-kucing/">kenapa rutinitas harian bikin kucing lebih tenang</a>.</p>
+
+      <h2>Tips biar sesi bersih-bersih tetap nyaman</h2>
+      <ul>
+        <li><strong>Bersihkan secara rutin,</strong> misalnya sekop gumpalan setiap hari, supaya anabul tidak perlu "antre" menunggu pasir bersih.</li>
+        <li><strong>Tetap tenang dan pelan.</strong> Hindari membanting tutup atau menuang pasir dengan suara heboh, supaya kotak pasir tetap terasa sebagai tempat yang aman.</li>
+        <li><strong>Jangan usir dengan kasar</strong> kalau ia datang mengawasi. Cukup selesaikan pekerjaanmu, lalu beri ia ruang.</li>
+        <li><strong>Pertimbangkan kotak cadangan.</strong> Kalau rumahmu cukup luas, kotak pasir kedua bisa membantu, terutama saat kotak utama sedang dicuci.</li>
+        <li><strong>Jangan ganti merek pasir mendadak.</strong> Kalau ingin ganti, campur pelan-pelan dengan pasir lama supaya kucing tidak kaget.</li>
+        <li><strong>Cuci tangan setelahnya,</strong> dan pakai sarung tangan atau masker bila kamu sensitif terhadap debu pasir.</li>
+      </ul>
+
+      <h2>Kapan sebaiknya bertanya ke dokter hewan?</h2>
+      <p>Langsung memakai pasir bersih umumnya bukan hal yang perlu dikhawatirkan. Tapi perhatikan juga hal-hal lain di sekitar kebiasaan toiletnya. Kalau kucing tampak bolak-balik ke kotak pasir tapi hasilnya sedikit atau tidak ada, terlihat mengejan, mengeong kesakitan, buang air di luar kotak padahal biasanya rapi, atau ada perubahan warna dan bau yang mencolok, sebaiknya segera konsultasikan ke dokter hewan. Kamu yang paling kenal kebiasaan anabulmu, jadi perubahan kecil pun layak ditanyakan.</p>
+
+      <h2>Penutup: tanda kotak pasirmu lolos inspeksi</h2>
+      <p>Jadi lain kali si anabul langsung meresmikan pasir yang baru kamu ratakan, anggap saja itu pujian: toiletnya lolos standar kebersihan sang inspektur. Memang sedikit merepotkan karena kamu harus menyekop lagi. Tapi setidaknya kamu tahu, usahamu dihargai, dengan caranya sendiri yang sangat khas kucing.</p>
+    `,
+  },
+  {
     slug: "mengenalkan-kucing-pada-anak-kecil",
     title: "Tangan Mungil, Bulu Lembut: Cara Mengenalkan Kucing pada Anak Kecil di Rumah",
     category: "Gaya Hidup",
