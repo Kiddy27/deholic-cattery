@@ -24,6 +24,56 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-guling-guling-di-lantai",
+    title: "Atraksi Guling-Guling di Lantai: Kenapa Kucing Suka Rolling dan Menggesekkan Punggungnya?",
+    category: "Perilaku",
+    excerpt:
+      "Tiba-tiba anabul menjatuhkan diri lalu guling-guling di lantai? Ini kemungkinan alasan kucing suka rolling dan cara menyiapkan spot rebahan yang bersih.",
+    date: "2026-12-15",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "sparkle",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-guling-guling-di-lantai.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga berguling telentang di lantai ubin yang bersih dengan cahaya matahari pagi, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu sedang jalan santai ke dapur. Tiba-tiba, tanpa aba-aba, si anabul yang berjalan di depanmu menjatuhkan diri ke lantai. Bruk. Lalu ia berguling ke kiri, berguling ke kanan, menggeliat, menggesekkan punggung ke ubin, dan akhirnya diam telentang sambil menatapmu dengan wajah tanpa dosa. Seolah berkata, "Kenapa? Belum pernah lihat pertunjukan?"</p>
+      <p>Atraksi guling-guling ini lucu sekaligus membingungkan. Apa lantainya segitu enaknya? Atau ini bentuk senam pagi khas kucing? Tenang, umumnya perilaku ini wajar. Yuk, kita bahas beberapa kemungkinan alasannya.</p>
+
+      <h2>1. Lantai yang adem itu nikmat</h2>
+      <p>Di hari yang gerah, ubin atau teras yang dingin bisa terasa seperti kasur premium buat kucing. Berguling dan menempelkan badan ke permukaan yang sejuk mungkin membantu mereka merasa lebih nyaman. Sebaliknya, lantai yang kena sinar matahari pagi juga sering jadi favorit karena hangat. Pokoknya, kalau suhu lantainya pas, siap-siap ada yang rebahan di sana. Tips lain supaya anabul tetap nyaman saat cuaca panas ada di artikel <a href="/artikel/menjaga-kucing-tetap-sejuk-saat-panas/">cara menjaga kucing tetap sejuk</a>.</p>
+
+      <h2>2. Garuk punggung gratis</h2>
+      <p>Ada bagian punggung yang susah dijangkau, bahkan oleh makhluk selentur kucing. Menggesekkan punggung ke lantai atau karpet bisa jadi cara praktis untuk menggaruk area itu. Mirip manusia yang menggosokkan punggung ke tiang pintu, hanya saja kucing melakukannya dengan jauh lebih anggun. Atau setidaknya, mereka merasa begitu.</p>
+
+      <h2>3. Meninggalkan "tanda tangan" aroma</h2>
+      <p>Kucing banyak memakai aroma untuk menandai lingkungannya. Saat berguling dan menggosokkan kepala, pipi, atau badan ke lantai, sebagian kucing tampaknya ikut meninggalkan jejak aroma yang membuat tempat itu terasa lebih "miliknya". Ini masih satu keluarga dengan kebiasaan menyundul kepala ke kakimu, yang pernah kami bahas di <a href="/artikel/kucing-suka-menyundul-kepala/">kenapa kucing suka head bunting</a>.</p>
+
+      <h2>4. Pamer santai dan minta perhatian</h2>
+      <p>Banyak kucing berguling tepat di depan pemiliknya, apalagi saat kamu baru pulang atau baru bangun. Posisi telentang dan menggeliat seperti ini sering diartikan sebagai tanda kucing sedang santai dan merasa aman di dekatmu. Kadang juga ada pesan tambahan: "Halo, aku di sini, ayo perhatikan aku."</p>
+      <p>Tapi hati-hati, perut yang terpampang belum tentu undangan untuk dielus. Banyak anabul justru menerkam tangan yang nekat mendekat. Soal jebakan ini sudah kami kupas di <a href="/artikel/kucing-pamer-perut-lalu-menerkam/">kenapa kucing pamer perut tapi menerkam saat dielus</a>. Cara aman: balas dengan suara lembut atau elusan singkat di kepala dulu, lalu lihat reaksinya.</p>
+
+      <h2>5. Ngajak main</h2>
+      <p>Kadang guling-guling adalah pemanasan sebelum sesi main. Ekor bergoyang, kaki menendang udara, mata berbinar mengikuti gerakanmu. Kalau tanda-tandanya begini, ambil mainan tongkat bulu dan biarkan ia mengeluarkan energinya. Lebih baik mainan yang jadi sasaran daripada pergelangan kakimu.</p>
+
+      <h2>Tips menyediakan spot rebahan yang bersih dan nyaman</h2>
+      <ul>
+        <li><strong>Jaga lantai tetap bersih.</strong> Karena anabul suka menempelkan badan ke lantai, rajin menyapu dan mengepel membantu bulunya tidak membawa debu atau kotoran.</li>
+        <li><strong>Pilih pembersih lantai dengan bijak.</strong> Bilas atau keringkan lantai setelah dipel, dan simpan cairan pembersih di tempat yang tidak bisa dijangkau kucing. Bila ragu dengan produk tertentu, tanyakan ke dokter hewan.</li>
+        <li><strong>Sediakan pilihan suhu.</strong> Biarkan ada area ubin yang adem dan area dengan alas lembut yang lebih hangat, supaya anabul bisa memilih sendiri.</li>
+        <li><strong>Pastikan teras aman.</strong> Kalau ia suka guling-guling di teras atau balkon, pastikan area itu tertutup aman dan bebas dari benda tajam, tanaman yang berisiko, atau celah untuk kabur.</li>
+        <li><strong>Sisir bulu secara rutin.</strong> Bulu yang dirawat lebih jarang membawa kotoran dari lantai, dan sesi menyisir bisa jadi momen bonding yang menyenangkan.</li>
+        <li><strong>Hargai momen santainya.</strong> Kalau ia sedang guling-guling dengan tenang, cukup nikmati tontonannya. Tidak perlu langsung diangkat atau diganggu.</li>
+      </ul>
+
+      <h2>Kapan sebaiknya bertanya ke dokter hewan?</h2>
+      <p>Guling-guling sesekali umumnya bukan hal yang perlu dikhawatirkan. Tapi perhatikan kalau kebiasaan ini tiba-tiba jauh lebih sering dari biasanya, kucing terus-menerus menggosok satu bagian tubuh sampai bulunya menipis, kulitnya tampak kemerahan atau luka, ia terlihat gelisah atau kesakitan, atau ada perubahan perilaku lain yang mencolok. Dalam kondisi seperti itu, sebaiknya konsultasikan ke dokter hewan supaya penyebabnya bisa diperiksa dengan tepat.</p>
+
+      <h2>Penutup: pertunjukan gratis tiap hari</h2>
+      <p>Jadi, lain kali anabul mendadak menjatuhkan diri dan berguling di depanmu, anggap saja kamu sedang mendapat tiket VIP ke pertunjukan sirkus mini. Bisa jadi ia sedang mencari lantai yang adem, menggaruk punggung, menandai wilayah, atau cuma ingin bilang, "Aku nyaman di sini, bersamamu." Dan kalau ujung-ujungnya ia menerkam tanganmu, ya sudah, itu bagian dari paket hiburannya.</p>
+    `,
+  },
+  {
     slug: "kucing-inspeksi-kotak-pasir-baru-dibersihkan",
     title: "Inspektur Toilet Berbulu: Kenapa Kucing Langsung Memakai Kotak Pasir yang Baru Dibersihkan?",
     category: "Perilaku",
