@@ -24,6 +24,60 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-mulut-terbuka-setelah-mengendus",
+    title: "Wajah Jijik atau Lagi Mikir? Kenapa Kucing Membuka Mulut Setelah Mengendus Sesuatu",
+    category: "Perilaku",
+    excerpt:
+      "Habis mengendus, anabul bengong dengan mulut sedikit terbuka? Kenalan dengan respons flehmen, cara kucing 'menganalisis' bau yang menarik.",
+    date: "2026-12-16",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "eye",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-mulut-terbuka-setelah-mengendus.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga duduk di lantai dekat sepatu, mulutnya sedikit terbuka dengan ekspresi bengong lucu setelah mengendus, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu baru pulang, meletakkan sepatu di dekat pintu, lalu si anabul datang untuk inspeksi rutin. Ia mengendus pelan, mengendus lagi, lalu... diam. Kepalanya sedikit terangkat, bibir atasnya tertarik, mulutnya terbuka sedikit, dan matanya menatap kosong ke kejauhan. Ekspresinya campuran antara "ih, apa ini?" dan "sebentar, aku lagi berpikir keras."</p>
+      <p>Kalau kamu sempat mengira kucingmu jijik dengan bau kakimu, tenang dulu. Bisa jadi ia justru sedang sangat tertarik. Ekspresi lucu ini punya nama yang terdengar keren: <strong>respons flehmen</strong>. Yuk, kenalan pelan-pelan.</p>
+
+      <h2>Apa itu respons flehmen?</h2>
+      <p>Flehmen adalah perilaku ketika hewan membuka mulut sedikit dan menarik bibir atasnya setelah mencium bau tertentu. Bukan cuma kucing yang melakukannya. Perilaku serupa juga dikenal pada beberapa hewan lain, misalnya kuda, yang ekspresinya sering jadi bahan foto lucu di internet.</p>
+      <p>Pada kucing, ekspresinya biasanya lebih halus. Kadang cuma sedetik dua detik, mulut sedikit menganga, lalu selesai. Karena singkat, banyak pemilik baru sadar setelah melihatnya beberapa kali dan bertanya-tanya, "Anabulku kenapa, sih?"</p>
+
+      <h2>Kenapa kucing melakukannya?</h2>
+      <p>Secara umum, kucing punya organ khusus di langit-langit mulut yang sering disebut organ vomeronasal atau organ Jacobson. Organ ini membantu mereka "membaca" jenis bau tertentu, terutama sinyal kimia dari kucing lain atau hewan lain. Dengan membuka mulut sedikit, kucing diduga membantu molekul bau itu sampai ke organ tersebut.</p>
+      <p>Gampangnya begini: hidung bilang, "Eh, ada bau menarik." Lalu kucing membuka mulut untuk analisis tahap dua. Jadi wajah yang terlihat seperti jijik itu sebenarnya lebih mirip wajah detektif yang sedang menyimak barang bukti. Hanya saja detektifnya berbulu, dan setelah kasusnya selesai biasanya langsung tidur siang.</p>
+
+      <h2>Bau apa yang biasanya memicu flehmen?</h2>
+      <ul>
+        <li><strong>Sepatu dan tas sepulang dari luar.</strong> Benda-benda ini membawa cerita dari dunia luar: jalanan, tempat umum, mungkin juga jejak kucing atau hewan lain. Soal kebiasaan inspeksi ini, kami pernah membahasnya di <a href="/artikel/kucing-mengendus-sepatu-dan-tas/">kenapa kucing suka mengendus sepatu dan tasmu</a>.</li>
+        <li><strong>Jejak aroma kucing lain.</strong> Tempat yang pernah dilewati atau ditandai kucing lain sering menarik perhatian ekstra.</li>
+        <li><strong>Barang baru di rumah.</strong> Kardus paket, tas belanja, atau furnitur yang baru datang bisa membawa campuran bau yang asing.</li>
+        <li><strong>Bekas tempat duduk atau pakaianmu.</strong> Aroma pemilik juga bisa jadi bahan "penelitian" yang serius.</li>
+      </ul>
+
+      <h2>Bedanya flehmen dengan napas lewat mulut</h2>
+      <p>Ini bagian yang penting. Flehmen biasanya singkat, terjadi tepat setelah mengendus sesuatu, dan kucing tampak tenang setelahnya. Ia lalu kembali beraktivitas seperti biasa, entah lanjut mengendus, pergi, atau rebahan di atas sepatumu.</p>
+      <p>Berbeda halnya kalau kucing bernapas dengan mulut terbuka atau terengah-engah tanpa ada kaitannya dengan mengendus, apalagi saat sedang istirahat. Pada kucing, napas lewat mulut seperti itu umumnya bukan hal yang biasa. Kalau kamu melihatnya, terutama disertai lemas, napas cepat, gusi atau lidah tampak berubah warna, atau gejala lain yang membuatmu khawatir, sebaiknya segera hubungi dokter hewan. Lebih baik dicek dan ternyata tidak apa-apa daripada menunggu terlalu lama.</p>
+
+      <h2>Apa yang perlu dilakukan saat anabul flehmen?</h2>
+      <p>Jawaban singkatnya: hampir tidak ada, selain menikmati pertunjukannya. Beberapa tips kecil:</p>
+      <ul>
+        <li><strong>Jangan diganggu dulu.</strong> Biarkan ia menyelesaikan "analisis"-nya. Mengangkat atau mengagetkannya di momen itu bisa bikin ia kesal.</li>
+        <li><strong>Biarkan inspeksi barang baru berjalan.</strong> Kalau ada barang baru, beri kesempatan anabul mengendus dengan tenang. Proses ini bisa membantu kucing mengenali perubahan di rumahnya.</li>
+        <li><strong>Jaga barang berbau tajam tetap aman.</strong> Simpan cairan pembersih, parfum, dan bahan kimia rumah tangga di tempat yang tidak bisa dijangkau kucing. Rasa penasarannya besar, tapi tidak semua bau aman untuk diselidiki dari dekat.</li>
+        <li><strong>Siapkan kamera.</strong> Serius. Ekspresi flehmen adalah salah satu wajah kucing paling lucu yang bisa kamu abadikan.</li>
+      </ul>
+
+      <h2>Bagian dari cara kucing memahami dunia</h2>
+      <p>Kucing sangat mengandalkan aroma untuk mengenali lingkungan, termasuk orang dan hewan di sekitarnya. Itu juga sebabnya mereka suka menyundul dan menggosokkan pipi ke kaki atau barang, seperti yang kami bahas di <a href="/artikel/kucing-suka-menyundul-kepala/">kenapa kucing suka head bunting</a>. Kalau menyundul adalah cara menulis pesan aroma, flehmen bisa dibilang cara membaca pesan dengan lebih teliti.</p>
+      <p>Untuk pemilik pemula, memahami hal kecil seperti ini bikin kita makin paham bahasa anabul secara keseluruhan. Kalau penasaran dengan sinyal lain, coba baca juga soal <a href="/artikel/ekor-kucing-tegak-bergetar-saat-menyambut/">arti ekor kucing yang tegak dan bergetar</a>.</p>
+
+      <h2>Penutup: bukan jijik, cuma serius</h2>
+      <p>Jadi, lain kali anabul mengendus sepatumu lalu memasang wajah bengong dengan mulut sedikit terbuka, jangan buru-buru tersinggung. Kemungkinan besar ia bukan sedang menilai kebersihan kakimu, melainkan sedang membaca "berita terbaru" dari luar rumah. Detektif kecilmu sedang bekerja. Beri ia waktu, lalu siapkan elusan setelah laporannya selesai.</p>
+    `,
+  },
+  {
     slug: "kucing-guling-guling-di-lantai",
     title: "Atraksi Guling-Guling di Lantai: Kenapa Kucing Suka Rolling dan Menggesekkan Punggungnya?",
     category: "Perilaku",
