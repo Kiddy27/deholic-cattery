@@ -24,6 +24,63 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-asisten-koki-di-dapur",
+    title: "Asisten Koki Berbulu: Kenapa Kucing Suka Menempel di Kaki Saat Kamu Memasak?",
+    category: "Perilaku",
+    excerpt:
+      "Baru nyalain kompor, anabul sudah nempel di kaki? Ini alasan kucing suka ikut ke dapur dan cara menjaga dapur tetap aman tanpa drama.",
+    date: "2026-12-17",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "home",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-asisten-koki-di-dapur.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga duduk manis di kursi tinggi dekat meja dapur, menatap penasaran ke arah panci di kompor, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu baru mulai memotong bawang, menyalakan kompor, dan membuka kulkas. Belum lima menit, ada sesuatu yang lembut menempel di betis. Kamu melangkah ke kiri, ia ikut ke kiri. Kamu ke wastafel, ia sudah duduk manis di sana duluan. Selamat, dapurmu resmi punya asisten koki berbulu. Gajinya? Cukup "icip-icip", katanya.</p>
+      <p>Banyak pemilik kucing mengalami momen ini setiap kali memasak. Lucu, tapi kadang juga bikin deg-degan, apalagi kalau di tanganmu ada panci panas. Yuk, kita bahas kenapa anabul suka sekali nongkrong di dapur dan bagaimana menjaganya tetap aman tanpa harus mengusirnya dengan galak.</p>
+
+      <h2>Kenapa kucing suka ikut ke dapur?</h2>
+      <p>Tidak ada satu jawaban pasti untuk semua kucing, tapi ada beberapa alasan yang masuk akal:</p>
+      <ul>
+        <li><strong>Dapur adalah pusat aroma.</strong> Kucing sangat mengandalkan penciuman. Bau ikan, ayam, atau kaldu yang sedang dimasak tentu jauh lebih menarik daripada bau sofa.</li>
+        <li><strong>Dapur sering berarti makanan.</strong> Kalau mangkuk makannya juga diisi di dapur, wajar kalau ia mengaitkan suara pintu kulkas atau bunyi sendok dengan "jam makan". Kucing cepat belajar pola sehari-hari, seperti yang kami bahas di <a href="/artikel/rutinitas-harian-kucing/">kenapa rutinitas harian bikin kucing lebih tenang</a>.</li>
+        <li><strong>Kamu ada di sana.</strong> Bagi sebagian kucing, ikut ke mana pun pemiliknya pergi adalah hobi. Dapur cuma kebetulan jadi lokasi terbarunya.</li>
+        <li><strong>Banyak hal seru terjadi.</strong> Ada suara air mengalir, plastik yang berkeresek, dan benda-benda yang bergerak. Untuk makhluk yang penasaran, dapur itu seperti panggung pertunjukan.</li>
+      </ul>
+
+      <h2>Arti gosok-gosok di kaki saat kamu memasak</h2>
+      <p>Saat anabul menggesekkan badan atau ekornya ke kakimu di dapur, itu bisa jadi campuran sapaan, penandaan aroma, dan sedikit lobi politik. Pesannya kira-kira: "Halo, aku di sini, dan aku tahu kamu pegang ayam." Kalau ia juga suka melingkarkan ekornya ke kakimu, kamu mungkin tertarik membaca <a href="/artikel/kucing-melilitkan-ekor-ke-kaki/">kenapa kucing suka melilitkan ekornya ke kaki</a>.</p>
+      <p>Ini juga mirip dengan kebiasaan anabul yang menatapmu tanpa berkedip saat kamu makan. Bedanya, di dapur ia lebih aktif dan lebih dekat dengan bahaya. Soal penonton setia di meja makan, sudah kami ulas di <a href="/artikel/kucing-menonton-saat-kamu-makan/">kenapa kucing suka memandangi saat kamu makan</a>.</p>
+
+      <h2>Dapur itu seru, tapi juga penuh risiko</h2>
+      <p>Di balik semua kelucuannya, dapur adalah salah satu ruangan dengan banyak potensi bahaya untuk kucing. Beberapa yang perlu diwaspadai:</p>
+      <ul>
+        <li><strong>Permukaan panas.</strong> Kompor, panci, dan wajan yang baru dipakai bisa tetap panas walau api sudah dimatikan. Kucing yang suka melompat ke meja dapur bisa saja mendarat di tempat yang salah.</li>
+        <li><strong>Tersandung.</strong> Kucing yang menempel di kaki bisa membuatmu tersandung saat membawa air panas atau pisau. Risikonya untuk kalian berdua.</li>
+        <li><strong>Makanan manusia.</strong> Beberapa bahan dapur umumnya dikenal tidak aman untuk kucing, misalnya bawang merah, bawang putih, dan cokelat. Makanan berbumbu atau berminyak juga sebaiknya tidak dibagi. Kalau ragu suatu makanan aman atau tidak, tanyakan ke dokter hewan.</li>
+        <li><strong>Sisa kecil yang mudah tertelan.</strong> Tulang kecil, tali pengikat daging, atau plastik pembungkus bisa jadi "mainan" yang berbahaya.</li>
+      </ul>
+      <p>Kalau anabul sempat memakan sesuatu yang mencurigakan atau terlihat tidak seperti biasanya setelah "berburu" di dapur, jangan tunggu lama. Hubungi dokter hewan untuk saran yang sesuai dengan kondisinya.</p>
+
+      <h2>Cara bikin dapur tetap aman tanpa drama</h2>
+      <ul>
+        <li><strong>Sediakan spot pantau.</strong> Taruh kursi tinggi, rak, atau alas empuk di sudut yang aman, agak jauh dari kompor tapi masih bisa melihatmu. Banyak kucing cukup puas asal bisa mengawasi.</li>
+        <li><strong>Beri hadiah di spot itu.</strong> Saat ia duduk di tempat yang kamu siapkan, beri pujian atau camilan kucing. Pelan-pelan ia belajar bahwa duduk di sana lebih menguntungkan daripada menempel di kaki.</li>
+        <li><strong>Atur jam makannya.</strong> Kalau memungkinkan, beri makan anabul sebelum kamu mulai memasak. Perut kenyang biasanya membuat asisten koki lebih santai.</li>
+        <li><strong>Bersihkan meja setelah memasak.</strong> Sisa aroma dan remah makanan adalah undangan terbuka untuk inspeksi malam hari.</li>
+        <li><strong>Tutup tempat sampah.</strong> Tempat sampah dapur adalah harta karun bagi kucing yang penasaran. Pakai yang bertutup rapat.</li>
+        <li><strong>Pakai pembatas sementara.</strong> Saat memasak yang berisiko, seperti menggoreng, tidak apa-apa menutup pintu dapur atau memasang pagar sebentar. Beri ia mainan di luar supaya tidak merasa dihukum.</li>
+      </ul>
+
+      <h2>Jangan lupa: hindari membalas dengan makanan manusia</h2>
+      <p>Wajah memelas anabul memang sulit dilawan. Tapi kalau setiap kali ia menempel di kaki kamu memberinya potongan ayam bumbu, ia akan belajar bahwa merengek di dapur itu berhasil. Lebih baik siapkan camilan khusus kucing di dekat dapur, lalu berikan saat ia tenang di spot pantau, bukan saat ia sedang mengeong keras di kakimu.</p>
+
+      <h2>Penutup: asisten koki yang tetap disayang</h2>
+      <p>Kucing yang ikut ke dapur bukan sedang nakal. Ia penasaran, ingin dekat denganmu, dan tentu saja berharap kebagian sesuatu. Dengan sedikit pengaturan, dapurmu bisa tetap aman, masakanmu tetap selamat, dan anabul tetap merasa jadi bagian dari tim. Siapa tahu, lama-lama ia puas menjadi juri yang duduk manis di kursinya, memberi nilai sempurna untuk setiap aroma yang keluar dari wajanmu.</p>
+    `,
+  },
+  {
     slug: "kucing-mulut-terbuka-setelah-mengendus",
     title: "Wajah Jijik atau Lagi Mikir? Kenapa Kucing Membuka Mulut Setelah Mengendus Sesuatu",
     category: "Perilaku",
