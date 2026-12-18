@@ -24,6 +24,69 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-suka-tidur-di-lemari-dan-laci",
+    title: "Penyewa Gelap di Lemari Baju: Kenapa Kucing Suka Tidur di Lemari dan Laci?",
+    category: "Perilaku",
+    excerpt:
+      "Buka lemari, ada anabul tidur di atas handuk? Ini alasan kucing suka ruang tertutup dan cara membuat spot sembunyi yang tetap aman.",
+    date: "2026-12-18",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "home",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-suka-tidur-di-lemari-dan-laci.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga meringkuk di atas tumpukan handuk dalam lemari kayu yang setengah terbuka, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu membuka lemari untuk mengambil kaus, lalu dua mata bulat menatap balik dari tumpukan handuk. Atau kamu menarik laci, dan ternyata ada gumpalan bulu yang sedang tidur pulas di atas kaus kaki. Pertanyaannya: sejak kapan dia di situ, dan bagaimana caranya masuk? Selamat, anabulmu baru saja menemukan "kamar VIP" pilihannya sendiri.</p>
+      <p>Kebiasaan menyelinap ke lemari dan laci ini cukup umum pada kucing rumahan. Lucu, memang. Tapi ada beberapa hal soal keamanan yang sebaiknya kamu tahu. Yuk, kita bahas kenapa anabul suka ruang tertutup dan cara membuat spot sembunyi yang tetap aman.</p>
+
+      <h2>Kenapa kucing suka ruang sempit dan tertutup?</h2>
+      <p>Setiap kucing punya alasannya sendiri, tapi beberapa penjelasan berikut sering disebut dan masuk akal:</p>
+      <ul>
+        <li><strong>Rasa aman.</strong> Di ruang yang sempit, punggung dan sisi badan kucing terlindungi. Ia bisa beristirahat tanpa merasa harus terus berjaga. Bagi banyak kucing, sudut tertutup terasa seperti benteng pribadi.</li>
+        <li><strong>Hangat dan empuk.</strong> Tumpukan handuk, selimut, atau baju yang terlipat rapi itu jelas lebih nyaman daripada lantai. Bonusnya, sering kali ada aroma pemiliknya juga.</li>
+        <li><strong>Sepi dan gelap.</strong> Kucing bisa tidur cukup lama dalam sehari. Lemari yang redup dan jauh dari keramaian jadi tempat ideal untuk tidur siang tanpa gangguan.</li>
+        <li><strong>Penasaran.</strong> Pintu yang biasanya tertutup tiba-tiba terbuka? Tentu harus diinspeksi. Kalau ternyata nyaman, kunjungan berikutnya tinggal menunggu kesempatan.</li>
+      </ul>
+      <p>Kebiasaan ini masih satu keluarga dengan hobi tidur di wastafel atau keranjang baju, yang sudah kami bahas di <a href="/artikel/kucing-suka-tidur-di-tempat-aneh/">kenapa kucing suka tidur di tempat aneh</a>. Dan tentu saja, sepupu dekatnya adalah obsesi pada kardus, seperti di <a href="/artikel/kucing-masuk-kardus-paket-baru/">kenapa kucing langsung masuk ke kardus paket yang baru datang</a>.</p>
+
+      <h2>Kapan ngumpet di lemari perlu diperhatikan?</h2>
+      <p>Sesekali tidur di lemari biasanya cuma soal selera. Tapi perhatikan kalau kebiasaannya berubah. Misalnya, kucing yang biasanya ramah tiba-tiba sering bersembunyi dan susah dibujuk keluar, apalagi kalau disertai nafsu makan turun, lesu, atau perubahan kebiasaan di kotak pasir. Kucing kadang menyembunyikan rasa tidak nyaman, jadi perubahan seperti ini sebaiknya ditanyakan ke dokter hewan.</p>
+      <p>Bersembunyi juga wajar saat ada hal baru atau ramai di rumah: tamu datang, suara bising, atau kucing baru saja pindah rumah. Kalau anabul baru di rumahmu langsung ngumpet, panduan <a href="/artikel/menyambut-kucing-baru-di-rumah/">cara menyambut kucing baru tanpa drama</a> bisa membantu.</p>
+
+      <h2>Risiko yang sering tidak disadari</h2>
+      <p>Lemari dan laci terlihat aman, tapi ada beberapa hal yang patut diwaspadai:</p>
+      <ul>
+        <li><strong>Terkunci tanpa sengaja.</strong> Ini yang paling sering terjadi. Kamu menutup lemari, berangkat kerja, dan anabul terjebak di dalam berjam-jam tanpa air dan kotak pasir.</li>
+        <li><strong>Laci yang ditutup paksa.</strong> Kucing bisa masuk ke celah di belakang laci. Menutup laci dengan dorongan keras bisa menjepit ekor atau kakinya.</li>
+        <li><strong>Barang berbahaya.</strong> Kapur barus, cairan pembersih, obat, atau benda kecil yang bisa tertelan sebaiknya tidak disimpan di tempat yang mudah dijangkau kucing.</li>
+        <li><strong>Lemari tinggi yang goyah.</strong> Kalau anabul suka melompat ke rak paling atas, pastikan lemarinya kokoh dan tidak mudah terguling.</li>
+      </ul>
+
+      <h2>Kebiasaan kecil biar anabul tetap aman</h2>
+      <ul>
+        <li><strong>Cek dulu sebelum menutup.</strong> Jadikan rutinitas: sebelum menutup lemari atau laci, lihat sekilas ke dalam. Lima detik yang bisa menyelamatkan hari anabul.</li>
+        <li><strong>Hitung kepala sebelum pergi.</strong> Kalau kucing tidak muncul saat kamu mau berangkat, coba panggil dengan bunyi yang ia kenal, misalnya suara kaleng camilan.</li>
+        <li><strong>Tutup laci perlahan.</strong> Dorong pelan-pelan supaya kalau ada ekor yang nyelip, kamu sempat merasakannya.</li>
+        <li><strong>Tutup rapat lemari yang berisi barang penting.</strong> Lemari baju pesta atau dokumen sebaiknya memang tidak jadi kamar tidur kucing.</li>
+      </ul>
+
+      <h2>Bikin spot sembunyi resmi yang lebih menggoda</h2>
+      <p>Daripada sekadar melarang, tawarkan alternatif yang sama nyamannya. Kucing biasanya lebih mudah "pindah kos" kalau tempat barunya memenuhi selera yang sama: tertutup, hangat, dan tenang.</p>
+      <ul>
+        <li><strong>Kardus dengan selimut.</strong> Murah, gampang dibuat, dan sering kali justru jadi favorit.</li>
+        <li><strong>Kasur gua atau rumah-rumahan kucing.</strong> Pilih yang ukurannya pas dan mudah dicuci. Tips memilihnya ada di <a href="/artikel/memilih-tempat-tidur-kucing/">cara memilih tempat tidur kucing</a>.</li>
+        <li><strong>Satu rak lemari yang dikorbankan.</strong> Kalau anabul sangat setia pada lemari tertentu, kamu bisa mengosongkan satu rak bawah, alasi dengan handuk lama, dan biarkan pintunya terganjal terbuka supaya tidak bisa tertutup.</li>
+        <li><strong>Tambahkan aroma familiar.</strong> Kaus lama yang sudah kamu pakai bisa membuat spot baru terasa lebih "rumah".</li>
+      </ul>
+      <p>Taruh spot ini di sudut yang tenang, jauh dari lalu lalang dan suara mesin cuci. Beri camilan kecil di dekatnya saat anabul mau mencoba, supaya ia mengaitkan tempat itu dengan hal yang menyenangkan.</p>
+
+      <h2>Kesimpulan</h2>
+      <p>Kucing yang tidur di lemari atau laci umumnya sedang mencari rasa aman, hangat, dan tenang. Itu kebutuhan yang wajar. Tugas kita cukup sederhana: pastikan ia tidak terkunci, tidak terjepit, dan punya pilihan spot sembunyi yang aman. Kalau kebiasaan bersembunyinya berubah drastis dan disertai tanda lain yang mengkhawatirkan, konsultasikan ke dokter hewan.</p>
+      <p>Jadi, sebelum menutup lemari hari ini, intip dulu ya. Siapa tahu ada penyewa berbulu yang sedang tidur siang di atas handuk favoritmu.</p>
+    `,
+  },
+  {
     slug: "kucing-asisten-koki-di-dapur",
     title: "Asisten Koki Berbulu: Kenapa Kucing Suka Menempel di Kaki Saat Kamu Memasak?",
     category: "Perilaku",
