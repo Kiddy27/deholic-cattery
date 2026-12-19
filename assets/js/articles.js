@@ -24,6 +24,62 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-duduk-seperti-roti-tawar",
+    title: "Roti Tawar Berbulu di Sofa: Kenapa Kucing Suka Duduk dengan Kaki Terlipat (Cat Loaf)?",
+    category: "Perilaku",
+    excerpt:
+      "Kaki hilang, badan bulat seperti roti? Ini alasan kucing suka pose cat loaf dan apa yang bisa dibaca dari cara anabul duduk dan tidur.",
+    date: "2026-12-19",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "sparkle",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-duduk-seperti-roti-tawar.webp",
+    imageAlt: "Ilustrasi kucing British Shorthair abu-abu bermata tembaga duduk dalam pose roti tawar dengan kaki terlipat di atas bantal sofa dekat jendela bercahaya pagi, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu menoleh ke sofa, dan di sana ada sebongkah roti tawar berbulu. Tidak ada kaki yang terlihat, ekor melingkar rapi, mata setengah terpejam, wajah penuh ketenangan seperti sedang memikirkan rahasia alam semesta. Para pencinta kucing di internet menyebut pose ini <em>cat loaf</em>, alias kucing roti tawar. Lucunya kebangetan, tapi pernahkah kamu bertanya kenapa anabul suka melipat kakinya seperti itu?</p>
+      <p>Yuk, kita intip apa yang mungkin ada di balik pose roti ini, plus apa saja yang bisa kamu baca dari cara kucingmu duduk dan tidur.</p>
+
+      <h2>Seperti apa sih pose roti tawar itu?</h2>
+      <p>Dalam pose ini, kucing duduk dengan dada dan perut menempel di alas, sementara kaki depan dilipat ke dalam di bawah dada. Kaki belakang juga tersembunyi di bawah badan, jadi dari samping ia terlihat seperti roti yang baru keluar dari loyang. Kadang ujung kaki depan masih sedikit mengintip, kadang hilang sepenuhnya. Kalau anabulmu British Shorthair yang bulat dan padat, hasilnya bisa makin mirip roti sobek premium.</p>
+      <p>Kebetulan, kucing juga dikenal suka "bikin roti" dengan menguleni selimut. Kalau penasaran soal yang satu itu, baca <a href="/artikel/kucing-suka-menguleni-bikin-roti/">kenapa kucing suka menguleni selimut dan pangkuanmu</a>. Rupanya anabul memang serius di bidang perbakeran.</p>
+
+      <h2>Kenapa kucing duduk seperti roti?</h2>
+      <p>Tidak ada satu jawaban pasti untuk semua kucing, tapi beberapa alasan berikut sering disebut dan cukup masuk akal:</p>
+      <ul>
+        <li><strong>Menjaga tubuh tetap hangat.</strong> Dengan melipat kaki dan menempelkan badan, kucing menyimpan panas tubuhnya. Itu sebabnya pose roti sering muncul di ruangan ber-AC atau saat cuaca sedang sejuk.</li>
+        <li><strong>Santai tapi tetap siaga.</strong> Pose ini sering dianggap tanda kucing sedang cukup nyaman. Tapi ia juga tidak sepenuhnya "off", karena kepalanya tegak dan telinganya masih bisa memantau suara di sekitar. Istirahat ringan sambil tetap memantau rumah.</li>
+        <li><strong>Sekadar posisi favorit.</strong> Ada kucing yang memang hobi jadi roti, ada juga yang jarang sekali melakukannya. Seperti manusia yang punya posisi duduk favorit, kucing pun punya gayanya sendiri.</li>
+      </ul>
+      <p>Jadi kalau anabulmu betah jadi roti di dekat jendela sambil menikmati sinar matahari pagi, besar kemungkinan ia sedang menikmati hidup. Kalau ingin menyediakan spot seperti itu, ada idenya di artikel <a href="/artikel/spot-jendela-berjemur-kucing/">membuat spot berjemur yang aman dan seru</a>.</p>
+
+      <h2>Membaca posisi duduk dan tidur kucing</h2>
+      <p>Pose roti hanyalah satu dari banyak gaya rebahan kucing. Berikut gambaran umum yang sering dipakai pemilik kucing. Anggap ini petunjuk ringan, bukan kamus pasti, karena setiap anabul punya kepribadian sendiri:</p>
+      <ul>
+        <li><strong>Meringkuk seperti donat.</strong> Badan melingkar, ekor menutupi hidung. Biasanya kucing sedang tidur cukup nyenyak dan ingin tetap hangat.</li>
+        <li><strong>Telentang memamerkan perut.</strong> Sering dianggap tanda kucing merasa sangat aman di lingkungannya. Tapi hati-hati, itu belum tentu undangan untuk mengelus perut. Kisah lengkapnya ada di <a href="/artikel/kucing-pamer-perut-lalu-menerkam/">jebakan perut empuk</a>.</li>
+        <li><strong>Rebahan miring dengan kaki terjulur.</strong> Badan memanjang dan rileks. Pose ini sering muncul ketika kucing santai atau sedang kegerahan.</li>
+        <li><strong>Roti tawar.</strong> Santai, hangat, setengah tidur, tapi tetap memantau keadaan. Mode hemat energi ala anabul.</li>
+      </ul>
+      <p>Yang paling berguna sebenarnya bukan menghafal arti tiap pose, melainkan mengenal <em>kebiasaan normal</em> kucingmu sendiri. Dengan begitu, kamu lebih cepat sadar kalau ada sesuatu yang berbeda.</p>
+
+      <h2>Kapan perlu lebih diperhatikan?</h2>
+      <p>Pada umumnya, kucing yang duduk seperti roti dengan mata santai dan napas tenang sedang baik-baik saja. Tapi posisi duduk yang membungkuk dan tegang bisa terlihat agak mirip. Perhatikan perbedaannya: kucing yang tidak nyaman kadang tampak kaku, kepala menunduk, mata menyipit tegang, atau enggan bergerak.</p>
+      <p>Kalau pose duduk kucingmu tampak tidak biasa dan disertai tanda lain, misalnya tidak mau makan, lebih sering bersembunyi, napas terlihat berat, atau tidak mau disentuh di bagian tubuh tertentu, sebaiknya konsultasikan ke dokter hewan. Kamu yang paling mengenal anabulmu, jadi percayai firasatmu saat ada yang terasa janggal.</p>
+
+      <h2>Tips kecil untuk para roti tawar di rumah</h2>
+      <ul>
+        <li><strong>Sediakan alas empuk di spot favoritnya.</strong> Selimut tipis atau bantal kecil di sandaran sofa atau dekat jendela bisa jadi "loyang" kesayangan.</li>
+        <li><strong>Jangan buru-buru membangunkan.</strong> Roti yang sedang santai sebaiknya dibiarkan saja. Kalau ingin menyapa, cukup kedip pelan dari kejauhan.</li>
+        <li><strong>Abadikan momennya.</strong> Ini bukan saran kesehatan, cuma saran pribadi: foto kucing roti tawar adalah koleksi yang tidak pernah membosankan.</li>
+      </ul>
+
+      <h2>Kesimpulan</h2>
+      <p>Pose roti tawar umumnya menandakan kucing sedang santai, hangat, dan tetap waspada secukupnya. Kebiasaan ini termasuk salah satu tingkah lucu yang wajar, sama seperti deretan <a href="/artikel/kebiasaan-aneh-kucing-yang-normal/">kebiasaan aneh kucing yang ternyata normal</a>. Kenali gaya rebahan favorit anabulmu, perhatikan kalau ada perubahan yang tidak biasa, dan jangan ragu bertanya ke dokter hewan bila perlu.</p>
+      <p>Sekarang coba cek sofa di rumah. Siapa tahu ada roti tawar berbulu yang baru keluar dari oven dan sedang menatapmu dengan penuh wibawa.</p>
+    `,
+  },
+  {
     slug: "kucing-suka-tidur-di-lemari-dan-laci",
     title: "Penyewa Gelap di Lemari Baju: Kenapa Kucing Suka Tidur di Lemari dan Laci?",
     category: "Perilaku",
