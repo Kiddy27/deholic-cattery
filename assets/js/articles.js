@@ -24,6 +24,53 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-menggaruk-dan-menggosok-furnitur-baru",
+    title: "Sofa Baru Langsung Diresmikan Cakar? Kenapa Kucing Suka Menggosok dan Menggaruk Furnitur Baru",
+    category: "Gaya Hidup",
+    excerpt:
+      "Baru buka bungkus sofa, anabul sudah menggosok pipi lalu siap mencakar? Ini alasan kucing menandai furnitur baru dan cara menyiasatinya tanpa drama.",
+    date: "2026-12-20",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "home",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-menggaruk-dan-menggosok-furnitur-baru.webp",
+    imageAlt:
+      "Ilustrasi kucing British Shorthair abu-abu bermata tembaga menggosokkan pipinya ke sudut sofa baru berwarna krem di ruang tamu hangat dengan scratching post di sampingnya, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu baru saja menerima sofa atau kursi santai baru. Plastik pembungkus belum sepenuhnya dilipat, aroma toko masih tercium samar, dan kamu baru mau menikmati pemandangan ruang tamu yang terasa lebih segar. Tiba-tiba, anabul melangkah masuk dengan tatapan penuh perhitungan. Pertama ia mengendus sudut sofa, lalu menggosokkan pipinya dengan mantap, dan sedetik kemudian kakinya terangkat—siap meresmikan kain baru itu dengan goresan cakar.</p>
+      <p>Sebelum kamu panik dan berteriak seperti sedang menyelamatkan porselen antik, tarik napas dulu. Kebiasaan kucing menggosok dan menggaruk furnitur baru biasanya bukan bentuk "balas dendam" atau niat merusak. Di mata anabul, ada alasan yang cukup masuk akal di balik upacara peresmian itu.</p>
+
+      <h2>Furnitur baru terasa seperti "tamu asing"</h2>
+      <p>Bagi kita, sofa baru adalah pembaruan dekorasi yang menyenangkan. Bagi kucing, benda besar dengan bau pabrik, gudang, atau kayu baru di tengah wilayahnya bisa terasa seperti tamu asing yang belum dikenal. Kucing sangat mengandalkan aroma untuk merasa aman di rumah, jadi kehadiran bau yang belum akrab sering membuatnya ingin segera "mengenalkan" benda itu ke lingkungan sekitarnya.</p>
+      <p>Polanya sebenarnya mirip dengan saat kamu merombak posisi perabot, seperti yang dibahas di <a href="/artikel/kucing-bingung-saat-furnitur-ditata-ulang/">kenapa kucing mengendus ke mana-mana saat furnitur ditata ulang</a>, atau ketika ia buru-buru duduk di atas belanjaan dalam artikel <a href="/artikel/kucing-klaim-barang-baru-atau-tas-belanja/">kenapa kucing langsung mengklaim barang baru</a>. Intinya, anabul ingin memastikan wilayahnya kembali terasa familier.</p>
+
+      <h2>Beda tujuan antara menggosok pipi dan menggaruk</h2>
+      <p>Meski sering terjadi berurutan, kedua gerakan ini membawa fungsi yang sedikit berbeda bagi kucing:</p>
+      <ul>
+        <li><strong>Menggosokkan pipi atau dagu.</strong> Di area wajah kucing terdapat kelenjar aroma alami. Saat ia menggosokkan pipinya ke kaki meja atau pinggiran sofa, ia sedang meninggalkan aroma yang bagi kucing terasa menenangkan dan akrab—semacam stiker tak kasatmata bertuliskan "ini bagian dari rumahku".</li>
+        <li><strong>Menggaruk permukaan dengan cakar.</strong> Selain membantu merawat lapisan luar kuku dan meregangkan otot bahu serta punggung, menggaruk juga meninggalkan tanda visual sekaligus aroma dari telapak kakinya. Bahan kain bertekstur rapat atau sudut sofa yang kokoh sering terasa sangat pas untuk peregangan.</li>
+      </ul>
+      <p>Jadi, kalau anabul terlihat sangat antusias mendekati kursi barumu, besar kemungkinan ia bukan sedang usil. Ia justru sedang berusaha merasa nyaman di rumah yang aromanya baru saja berubah.</p>
+
+      <h2>Cara menyiasati agar furnitur baru tetap awet</h2>
+      <p>Kabar baiknya, kamu tidak perlu memilih antara rumah yang rapi atau kucing yang bahagia. Kuncinya adalah mengarahkan naluri alaminya ke tempat yang tepat, bukan melarang tanpa memberi alternatif:</p>
+      <ul>
+        <li><strong>Siapkan tiang garuk di titik strategis.</strong> Letakkan <em>scratching post</em> yang kokoh dan cukup tinggi tepat di dekat sudut sofa baru—bukan disembunyikan di pojok kamar yang jarang dilewati. Kalau selama ini tiang garuk di rumah sering dianggurkan, kamu bisa cek tips di <a href="/artikel/scratching-post-kucing-biar-dipakai/">cara memilih dan menaruh scratching post biar mau dipakai</a>.</li>
+        <li><strong>Bantu memindahkan aroma akrab.</strong> Sebelum plastik sofa dilepas sepenuhnya atau tepat setelah terpasang, coba taruh selimut kecil atau alas tidur favorit anabul di atas dudukan. Bau yang sudah ia kenal bisa mengurangi dorongan untuk "menandai" secara berlebihan.</li>
+        <li><strong>Lindungi sudut rawan sementara.</strong> Untuk beberapa minggu pertama, kamu bisa memasang pelindung sudut sofa berbahan halus atau selimut lempar yang menjuntai menutupi sisi lengan sofa. Begitu kebiasaan memakai tiang garuk terbentuk, pelindung sementara ini biasanya lebih mudah dilepas.</li>
+        <li><strong>Arahkan dengan tenang, bukan memarahi.</strong> Jika kamu melihat anabul mulai mengangkat cakar ke sofa, cukup angkat atau panggil ia dengan lembut ke tiang garuknya, lalu beri pujian atau camilan kecil ketika ia menggaruk di sana. Memarahi atau menyemprot air justru bisa membuat kucing bingung dan stres.</li>
+        <li><strong>Rutin merapikan ujung kuku.</strong> Memotong ujung kuku yang runcing secara berkala tidak akan menghentikan naluri menggaruk, tapi bisa membantu mengurangi risiko benang kain sofa tertarik kalau sesekali anabul lupa diri.</li>
+      </ul>
+
+      <h2>Kapan perlu memperhatikan lebih dekat?</h2>
+      <p>Sesekali menggosok pipi atau mencoba menggaruk benda baru adalah perilaku yang wajar. Namun, kalau anabul tiba-tiba tampak jauh lebih gelisah dari biasanya, terus-terusan mencakar banyak permukaan secara obsesif, atau menunjukkan perubahan kebiasaan seperti nafsu makan menurun dan lebih sering bersembunyi setelah rumah berubah, tidak ada salahnya berkonsultasi ke dokter hewan atau tenaga profesional perilaku hewan untuk memastikan tidak ada pemicu stres atau ketidaknyamanan lain.</p>
+
+      <h2>Kesimpulan</h2>
+      <p>Bagi kucing, furnitur baru adalah "wajah baru" di dalam rumahnya yang perlu segera diberi aroma akrab. Menggosok pipi dan menggaruk adalah cara alaminya untuk merasa aman, bukan niat merusak barang kesayanganmu. Dengan menaruh tiang garuk di tempat yang mudah dijangkau, menambahkan selimut beraroma familier, dan sabar mengarahkan di minggu-minggu awal, sofa barumu bisa tetap mulus sementara anabul tetap merasa jadi tuan rumah yang terhormat.</p>
+    `,
+  },
+  {
     slug: "kucing-duduk-seperti-roti-tawar",
     title: "Roti Tawar Berbulu di Sofa: Kenapa Kucing Suka Duduk dengan Kaki Terlipat (Cat Loaf)?",
     category: "Perilaku",
