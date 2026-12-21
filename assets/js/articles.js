@@ -24,6 +24,55 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-suka-menjilati-atau-mengunyah-selimut",
+    title: "Selimut Favorit Jadi Basah? Kenapa Kucing Suka Menjilati dan Mengemut Kain",
+    category: "Perilaku",
+    excerpt:
+      "Selimut favoritmu sering basah karena dijilati atau diemut anabul? Ini alasan kucing suka mengunyah kain dan kapan sebaiknya cek ke dokter hewan.",
+    date: "2026-12-21",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "heart",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-suka-menjilati-atau-mengunyah-selimut.webp",
+    imageAlt:
+      "Ilustrasi kucing British Shorthair abu-abu bermata tembaga sedang berbaring nyaman sambil memeluk dan menjilati ujung selimut rajut berwarna krem lembut di atas kasur hangat, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu sedang bersantai di sofa sambil menarik selimut lembut favoritmu. Anabul ikut naik, mendengkur pelan, lalu mulai memijat-mijat ujung selimut dengan kedua kaki depannya. Awalnya pemandangan itu terasa sangat menggemaskan—sampai beberapa menit kemudian kamu menyentuh sudut selimut yang sama dan mendapati bercak basah misterius. Ternyata, si bos berbulu baru saja asyik menjilati, mengemut, atau bahkan mengunyah kain selimutmu.</p>
+      <p>Bagi pemilik kucing pemula, kebiasaan ini sering bikin bingung sekaligus sedikit geli. Kenapa, sih, kucing suka "ngemut" selimut, bantal, atau kaus rumah yang sedang kamu pakai? Apakah itu tanda ia lapar, kangen, atau justru ada masalah tertentu? Yuk, kita kenali alasannya pelan-pelan.</p>
+
+      <h2>1. Efek nostalgia masa kecil yang menenangkan</h2>
+      <p>Alasan paling umum di balik kebiasaan menjilati atau mengemut kain lembut—sering disebut <em>wool sucking</em>—adalah rasa nyaman yang mengingatkan kucing pada masa menyusu. Tekstur kain yang empuk, hangat, dan berbulu halus seperti selimut <em>fleece</em> atau rajutan lembut sering memicu respons menenangkan yang sama.</p>
+      <p>Itulah kenapa perilaku ini kerap muncul sepaket dengan gerakan memijat dan dengkuran pelan, mirip dengan pembahasan di <a href="/artikel/kucing-suka-menguleni-bikin-roti/">kenapa kucing suka menguleni selimut dan pangkuanmu</a>. Pada beberapa kucing, kebiasaan ini masih terbawa hingga dewasa, terutama ketika mereka sedang sangat rileks atau butuh menenangkan diri sebelum tidur.</p>
+
+      <h2>2. Mencari aroma yang familier (termasuk aromamu)</h2>
+      <p>Kucing hidup di dunia yang sangat bergantung pada penciuman. Selimut di kasur, sweter yang baru kamu lepas, atau sarung bantal biasanya menyimpan aroma pemiliknya sekaligus aroma rumah yang sudah akrab. Menjilati kain yang berbau familier bisa membuat anabul merasa lebih aman, apalagi setelah rumah sempat ramai, ada perubahan rutinitas, atau setelah kamu baru pulang dari bepergian seharian.</p>
+
+      <h2>3. Bosan, stres ringan, atau butuh perhatian</h2>
+      <p>Kadang, mengemut atau mengunyah kain bukan sekadar ritual sebelum tidur, melainkan cara anabul menyalurkan energi berlebih atau meredakan rasa bosan. Kucing rumahan yang kurang mendapat stimulasi fisik maupun mental bisa melampiaskannya pada benda-benda lembut di sekitar tempat tidurnya.</p>
+      <p>Kalau kebiasaan ini lebih sering muncul saat kamu sedang sibuk bekerja atau jarang mengajaknya bermain, cobalah menambah variasi aktivitas harian. Kamu bisa melihat beberapa inspirasi di <a href="/artikel/mainan-stimulasi-kucing-indoor/">ide mainan dan stimulasi untuk kucing indoor</a> supaya anabul punya pelampiasan yang lebih seru daripada ujung selimutmu.</p>
+
+      <h2>4. Beda antara sekadar mengemut dan benar-benar menelan kain</h2>
+      <p>Ini bagian yang paling penting untuk diperhatikan. Kucing yang hanya menjilati atau mengemut sudut selimut sampai lembap sambil mendengkur umumnya jauh berbeda dengan kucing yang aktif menggigit, merobek, lalu menelan potongan kain atau benang. Jika perilaku mengunyah benda non-makanan sudah mengarah pada menelan kain, risikonya lebih serius karena serat atau benang bisa mengganggu saluran pencernaan.</p>
+      <p>Prinsip kehati-hatiannya mirip dengan saat anabul tergoda menggigit benda rumah tangga lain, seperti yang dibahas di <a href="/artikel/kucing-suka-kantong-plastik-dan-tali/">kenapa kucing suka mainan terlarang seperti kresek dan tali</a>. Jadi, selalu cek kondisi selimut atau baju setelah anabul selesai menjilatinya: apakah hanya basah oleh air liur, atau mulai ada lubang dan benang yang hilang?</p>
+
+      <h2>Cara menyikapi kebiasaan ini di rumah</h2>
+      <p>Jika anabul hanya sesekali mengemut selimut saat sedang manja dan tidak sampai merobek kain, kamu biasanya tidak perlu langsung panik. Beberapa langkah sederhana ini bisa membantu menjaganya tetap aman:</p>
+      <ul>
+        <li><strong>Pilih bahan yang lebih aman.</strong> Hindari meninggalkan kain dengan benang longgar, rumbai tipis, kancing kecil, atau bahan yang mudah sobek di area tidur favoritnya.</li>
+        <li><strong>Alihkan dengan lembut.</strong> Kalau anabul mulai mengunyah terlalu bersemangat, jangan memarahinya. Cukup alihkan perhatiannya dengan mainan pancingan atau ajak bermain sebentar agar fokusnya berpindah.</li>
+        <li><strong>Jaga rutinitas tetap stabil.</strong> Jam makan, sesi bermain, dan waktu istirahat yang teratur sering membantu kucing merasa lebih tenang sehingga dorongan mencari pelampiasan berkurang.</li>
+        <li><strong>Siapkan alas khusus.</strong> Menyediakan satu selimut khusus yang kuat dan tidak mudah terurai benangnya bisa menyelamatkan baju atau seprai kesayanganmu dari "tanda tangan basah" dadakan.</li>
+      </ul>
+
+      <h2>Kapan perlu ditanyakan ke dokter hewan?</h2>
+      <p>Sebaiknya jadwalkan konsultasi ke dokter hewan jika kamu melihat tanda-tanda berikut: anabul mulai merobek dan menelan kain, perilaku mengunyah terjadi sangat sering atau terasa kompulsif, muncul tiba-tiba pada kucing dewasa yang sebelumnya tidak pernah melakukannya, atau disertai gejala lain seperti muntah, nafsu makan turun, lesu, atau kesulitan buang air besar. Dokter hewan dapat membantu mengecek apakah ada pemicu medis, ketidaknyamanan di mulut atau pencernaan, maupun faktor stres yang perlu ditangani.</p>
+
+      <h2>Kesimpulan</h2>
+      <p>Melihat kucing mengemut ujung selimut sampai basah memang terasa unik, dan sering kali itu hanyalah cara anabul mencari rasa hangat serta nyaman di dekat aroma pemiliknya. Selama ia tidak merobek atau menelan kain, cukup pastikan bahannya aman, beri stimulasi bermain yang cukup, dan pantau kebiasaannya dari waktu ke waktu. Kalau perilaku mengunyahnya mulai berlebihan atau bikin khawatir, jangan ragu berkonsultasi dengan dokter hewan, ya.</p>
+    `,
+  },
+  {
     slug: "kucing-menggaruk-dan-menggosok-furnitur-baru",
     title: "Sofa Baru Langsung Diresmikan Cakar? Kenapa Kucing Suka Menggosok dan Menggaruk Furnitur Baru",
     category: "Gaya Hidup",
