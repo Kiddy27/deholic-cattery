@@ -24,6 +24,58 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-suka-minum-dari-gelas-manusia",
+    title: "Mangkuk Sendiri Penuh, Gelas Kamu yang Diseruput: Kenapa Kucing Suka Minum dari Gelas Manusia?",
+    category: "Perilaku",
+    excerpt:
+      "Mangkuk minumnya penuh, tapi anabul malah menyeruput gelasmu? Ini alasan kucing suka minum dari gelas manusia dan cara mengatasinya dengan aman.",
+    date: "2026-12-22",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "bowl",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-suka-minum-dari-gelas-manusia.webp",
+    imageAlt:
+      "Ilustrasi kucing British Shorthair abu-abu bermata tembaga sedang mengintip penasaran ke dalam gelas kaca bening berisi air di atas meja kayu hangat, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu baru saja menuang segelas air dingin, menaruhnya di meja kerja, lalu beranjak sebentar ke dapur. Begitu kembali, pemandangan klasik pun terjadi: wajah bulat anabul sudah masuk setengah ke dalam gelasmu, sementara lidahnya asyik menjilati permukaan air dengan penuh penghayatan. Padahal, mangkuk minumnya sendiri baru diisi penuh lima menit lalu!</p>
+      <p>Tingkah "pencuri air" ini memang sering bikin kita tertawa sekaligus sedikit pasrah—karena jelas gelas itu sekarang resmi menjadi miliknya. Tapi sebenarnya, kenapa sih kucing begitu tergoda minum dari gelas atau mug manusia? Apakah air di gelas kita memang terasa lebih istimewa bagi mereka? Yuk, kita bahas alasannya.</p>
+
+      <h2>1. Air di gelasmu dianggap lebih segar dan aman</h2>
+      <p>Di alam liar, kucing secara naluriah berhati-hati terhadap sumber air yang sudah lama tergenang. Gelas yang baru saja kamu tuang dari dispenser atau teko terasa lebih dingin, bersih, dan segar dibandingkan air di mangkuk yang mungkin sudah terpapar udara sejak pagi. Terlebih lagi, ketika anabul melihat kamu meminumnya lebih dulu, secara tidak langsung ia menangkap sinyal bahwa air di gelas itu aman untuk dinikmati.</p>
+      <p>Naluri mencari sumber air yang terasa segar ini juga berkaitan erat dengan kebiasaan anabul yang senang memperhatikan keran menyala, seperti yang dibahas di <a href="/artikel/kucing-penasaran-air-mengalir-tapi-ogah-mandi/">kenapa kucing penasaran dengan air mengalir</a>.</p>
+
+      <h2>2. Lokasi mangkuk minumnya kurang cocok menurut anabul</h2>
+      <p>Sering kali, kucing melirik gelasmu bukan karena ia sekadar iseng, melainkan karena posisi mangkuk minumnya sendiri kurang nyaman. Banyak kucing tidak terlalu suka minum jika wadah airnya diletakkan tepat bersebelahan dengan mangkuk makanan atau terlalu dekat dengan kotak pasir. Aroma sisa makanan yang menempel di dekat air bisa membuat sebagian kucing enggan minum di sana.</p>
+      <p>Sementara itu, gelasmu biasanya berada di meja kerja, nakas samping tempat tidur, atau ruang tamu—jauh dari area makan dan kotak pasir. Di mata anabul, itu adalah "stasiun minum" baru yang jauh lebih strategis dan menenangkan.</p>
+
+      <h2>3. Bentuk gelas dan posisi minum yang terasa menarik</h2>
+      <p>Posisi gelas yang berada di atas meja membuat kucing tidak perlu menunduk terlalu dalam, dan sebagian kucing memang menyukai sensasi minum dari wadah yang lebih tinggi. Selain itu, permukaan air di gelas bening yang memantulkan cahaya sering memancing rasa ingin tahu. Tidak jarang anabul mencelupkan ujung kakinya dulu ke dalam gelas lalu menjilati cakarnya, seolah sedang mengecek kedalaman air agar kumisnya tidak terlalu tertekan di pinggiran wadah.</p>
+
+      <h2>4. Rasa ingin tahu dan dorongan ikut-ikutan pemiliknya</h2>
+      <p>Kucing mungkin terlihat cuek, tetapi mereka adalah pengamat ulung yang sering tertarik pada apa pun yang sedang kamu pegang atau konsumsi. Sama seperti pembahasan di <a href="/artikel/kucing-menonton-saat-kamu-makan/">kenapa kucing suka menonton saat kamu makan</a>, melihatmu meraih gelas berulang kali membuat benda itu otomatis naik kasta menjadi sesuatu yang wajib diinspeksi. Bagi anabul, mencicipi isi gelasmu adalah bagian dari "pengecekan rutin" terhadap aktivitas manusia kesayangannya.</p>
+
+      <h2>Hal yang perlu diwaspadai dari kebiasaan ini</h2>
+      <p>Kalau isi gelasmu hanya air putih bersih, momen anabul ikut menyeruputnya biasanya lebih merepotkan buatmu daripada berbahaya baginya. Namun, situasinya berbeda jika gelas tersebut berisi minuman manusia lainnya. Kopi, teh, cokelat, minuman beralkohol, susu tertentu, atau minuman dengan pemanis buatan tidak aman bagi kucing.</p>
+      <p>Selain itu, gelas kaca yang ringan dan tinggi mudah sekali tersenggol hingga tumpah atau pecah saat anabul berusaha memasukkan kepalanya. Pecahan kaca tentu berisiko melukai cakarnya, dan air yang tumpah di dekat laptop bisa bikin harimu ikut berantakan.</p>
+
+      <h2>Cara menyikapi tanpa bikin drama</h2>
+      <p>Supaya gelasmu tetap aman dan anabul tetap terhidrasi dengan baik, kamu bisa mencoba beberapa kebiasaan sederhana ini:</p>
+      <ul>
+        <li><strong>Gunakan botol minum atau tumbler bertutup.</strong> Ini cara paling praktis untuk meja kerja dan kamar tidur, terutama kalau kamu sering minum kopi, teh, atau minuman manis.</li>
+        <li><strong>Sediakan "gelas umpan" khusus untuk anabul.</strong> Jika ia benar-benar suka konsep gelas di tempat agak tinggi, kamu bisa menaruh mug keramik yang lebar dan berat berisi air putih bersih di sudut meja yang aman khusus untuknya.</li>
+        <li><strong>Pindahkan dan segarkan mangkuk airnya.</strong> Coba letakkan wadah air terpisah dari mangkuk makan, ganti airnya secara rutin, dan pilih bahan keramik atau baja tahan karat yang lebar. Kamu bisa membaca panduan lengkapnya di <a href="/artikel/tips-air-minum-kucing-rumahan/">tips air minum untuk kucing rumahan</a>.</li>
+        <li><strong>Arahkan dengan lembut.</strong> Bila anabul mulai mengintip mug kopimu, cukup geser gelas dengan tenang atau arahkan ia ke wadah minumnya sendiri tanpa perlu membentak.</li>
+      </ul>
+
+      <h2>Kapan perlu berkonsultasi ke dokter hewan?</h2>
+      <p>Sesekali mencuri teguk dari gelas air putihmu adalah tingkah wajar yang sering dialami banyak pemilik kucing. Namun, segera hubungi dokter hewan jika anabul tidak sengaja meminum kopi, teh, cokelat, atau minuman berisiko lainnya. Perhatikan juga bila kucing tiba-tiba tampak jauh lebih sering haus dan terus-menerus mencari air dari berbagai sumber di luar kebiasaannya—perubahan pola minum yang mencolok sebaiknya selalu diperiksakan ke dokter hewan agar penyebabnya bisa dipastikan sejak dini.</p>
+
+      <h2>Kesimpulan</h2>
+      <p>Bagi kucing, gelas di mejamu bukan sekadar wadah biasa, melainkan sumber air yang terasa lebih segar, strategis, dan "sudah lolos uji" karena kamu sendiri meminumnya. Dengan beralih ke gelas bertutup untuk minuman pribadimu serta menata ulang mangkuk air anabul agar lebih segar dan nyaman, kamu bisa menikmati minumanmu dengan tenang sambil tetap memastikan si bos berbulu cukup minum setiap hari.</p>
+    `,
+  },
+  {
     slug: "kucing-suka-menjilati-atau-mengunyah-selimut",
     title: "Selimut Favorit Jadi Basah? Kenapa Kucing Suka Menjilati dan Mengemut Kain",
     category: "Perilaku",
