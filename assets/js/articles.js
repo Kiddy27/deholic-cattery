@@ -24,6 +24,54 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-suka-menyelinap-ke-balik-selimut",
+    title: "Ada Gundukan Berbulu di Kasur: Kenapa Kucing Suka Menyelinap ke Balik Selimut?",
+    category: "Perilaku",
+    excerpt:
+      "Baru mau tidur siang, anabul ikut menyelinap ke balik selimut? Ini alasan kucing suka tidur di bawah selimut dan cara bikin spot rebahan yang nyaman.",
+    date: "2026-12-23",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "home",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-suka-menyelinap-ke-balik-selimut.webp",
+    imageAlt:
+      "Ilustrasi kucing British Shorthair abu-abu bermata tembaga mengintip nyaman dari balik selimut katun lembut di atas kasur dengan cahaya sore hangat, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Akhir pekan tiba, hujan rintik di luar, dan kamu baru saja menarik selimut untuk menikmati tidur siang yang tenang. Belum sampai lima menit memejamkan mata, tiba-tiba ada hidung dingin menyundul tepi selimut, disusul sepasang kaki berbulu yang menyelinap masuk dengan percaya diri. Tahu-tahu, ada "gundukan" hangat mendengkur pelan tepat di samping lututmu.</p>
+      <p>Bagi pemilik kucing, pemandangan selimut yang tiba-tiba bergelombang—padahal kasurnya rapi tadi pagi—bukan lagi hal aneh. Banyak kucing memang senang bersembunyi di balik selimut, bed cover, atau bahkan kolong seprai saat pemiliknya sedang rebahan. Sebenarnya, apa sih yang bikin ruang gelap di bawah selimut terasa begitu istimewa bagi anabul? Yuk, kita kenali alasannya.</p>
+
+      <h2>1. Hangat, tenang, dan terasa seperti gua pribadi</h2>
+      <p>Secara naluriah, kucing menyukai tempat istirahat yang tertutup di beberapa sisi. Ruang di balik selimut menahan suhu hangat dari tubuhmu sekaligus meredam cahaya dan suara sekitar. Buat anabul, celah di bawah selimut persis seperti gua mungil yang empuk dan aman—tempat sempurna untuk tidur pulas tanpa perlu waspada ke segala arah.</p>
+      <p>Sifat pencari ruang tertutup ini mirip dengan alasan di balik kebiasaan anabul menyelinap ke tempat penyimpanan baju, seperti yang dibahas di <a href="/artikel/kucing-suka-tidur-di-lemari-dan-laci/">kenapa kucing suka tidur di lemari dan laci</a>. Bedanya, di balik selimut ada bonus tambahan yang tidak dimiliki lemari: pemanas alami bernama kamu!</p>
+
+      <h2>2. Dekat dengan aroma dan detak jantungmu</h2>
+      <p>Kucing membangun rasa aman lewat penciuman dan rutinitas yang akrab. Selimut di kasurmu menyimpan aroma pemiliknya yang sudah sangat ia kenali. Ketika anabul ikut masuk ke balik selimut saat kamu tidur siang, itu sering kali menjadi tanda bahwa ia merasa nyaman dan percaya berada di dekatmu.</p>
+      <p>Sebagian kucing memilih posisi menempel di samping perut atau punggung, sementara sebagian lain lebih suka langsung tidur di atas badan pemiliknya. Kalau anabulmu juga hobi melakukan yang kedua, kamu bisa membaca penjelasannya di <a href="/artikel/kucing-tidur-di-dada-atau-kepala/">kenapa kucing suka tidur di atas badanmu saat malam</a>.</p>
+
+      <h2>3. Menghindari udara dingin AC atau kipas angin</h2>
+      <p>Meski tubuhnya dilapisi bulu, kucing tetap bisa merasa kedinginan—terutama saat AC kamar dipasang cukup rendah, cuaca sedang mendung, atau angin kipas mengarah langsung ke tempat tidurnya. Karena suhu nyaman kucing cenderung sedikit lebih hangat daripada sebagian manusia, selimut menjadi solusi paling praktis bagi anabul untuk menjaga tubuhnya tetap hangat saat tidur panjang.</p>
+
+      <h2>4. Cara halus mencari ketenangan saat rumah ramai</h2>
+      <p>Kadang, menyelinap ke balik selimut bukan sekadar soal dingin atau mengantuk. Saat rumah sedang agak bising—misalnya ada suara pekerjaan rumah, tamu datang, atau perubahan jadwal—sebagian kucing memilih "mengungsi" ke bawah selimut karena di sana terasa gelap, sunyi, dan minim gangguan visual.</p>
+
+      <h2>Cara bikin spot rebahan bareng yang aman dan nyaman</h2>
+      <p>Pada umumnya, membiarkan kucing tidur di balik selimut bersama pemiliknya tidak masalah selama anabul bisa keluar-masuk dengan bebas. Supaya tidur siangmu tetap nyenyak dan anabul pun aman, beberapa tips sederhana ini bisa dicoba:</p>
+      <ul>
+        <li><strong>Sisakan celah udara yang lega.</strong> Hindari menutup selimut terlalu rapat atau memakai bed cover yang sangat berat di atas tubuh kucing, terutama jika anabul masih anak kucing atau bertubuh mungil. Pastikan ia selalu mudah mendorong selimut dan keluar sendiri kapan pun ia mau.</li>
+        <li><strong>Cek "gundukan" sebelum duduk atau berguling.</strong> Kebiasaan kecil menepuk pelan selimut sebelum menjatuhkan badan ke kasur bisa mencegah kejadian tidak sengaja menindih anabul yang sedang tidur nyenyak di dalamnya.</li>
+        <li><strong>Sediakan kantong tidur atau selimut khusus.</strong> Kalau kamu kurang nyaman berbagi selimut atau khawatir bulu menempel di seprai, coba taruh satu selimut tipis yang dilipat longgar seperti terowongan di ujung kasur. Pilihan kasur model gua juga sering disukai; kamu bisa melihat tips lengkapnya di <a href="/artikel/memilih-tempat-tidur-kucing/">cara memilih tempat tidur kucing</a>.</li>
+        <li><strong>Jaga kebersihan seprai secara rutin.</strong> Mengganti dan mencuci selimut lebih sering membantu mengurangi tumpukan bulu serta debu pasir yang mungkin terbawa dari kaki anabul.</li>
+      </ul>
+
+      <h2>Kapan kebiasaan bersembunyi perlu diperhatikan lebih lanjut?</h2>
+      <p>Menyelinap ke balik selimut lalu keluar lagi dengan santai saat jam makan atau bermain biasanya adalah perilaku normal yang menggemaskan. Namun, perhatikan bila kebiasaan bersembunyi muncul mendadak dan anabul terus-terusan mengurung diri di bawah selimut atau kolong kasur sepanjang hari, terlihat lesu, nafsu makannya turun, menolak disentuh, atau menunjukkan tanda tidak nyaman lain. Jika perubahan seperti itu terjadi, sebaiknya segera konsultasikan ke dokter hewan agar kondisinya bisa diperiksa dengan tepat.</p>
+
+      <h2>Kesimpulan</h2>
+      <p>Gundukan berbulu yang tiba-tiba muncul di balik selimutmu umumnya hanyalah cara anabul mencari kehangatan, ketenangan, dan rasa aman di dekat pemiliknya. Selama ruang udaranya lega, selimut tidak terlalu berat, dan kamu ingat mengecek kasur sebelum merebahkan badan, sesi tidur siang bareng bisa jadi momen santai yang bikin kamu dan anabul sama-sama betah di rumah.</p>
+    `,
+  },
+  {
     slug: "kucing-suka-minum-dari-gelas-manusia",
     title: "Mangkuk Sendiri Penuh, Gelas Kamu yang Diseruput: Kenapa Kucing Suka Minum dari Gelas Manusia?",
     category: "Perilaku",
