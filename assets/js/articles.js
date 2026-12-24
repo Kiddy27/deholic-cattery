@@ -24,6 +24,57 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-tidur-bertumpuk-cuddle-puddle",
+    title: "Tumpukan Bulu di Sofa: Kenapa Kucing Suka Tidur Menempel dengan Sesama Kucing (Cuddle Puddle)?",
+    category: "Perilaku",
+    excerpt:
+      "Melihat dua kucing tidur saling menempel memang bikin gemas. Ini alasan munculnya cuddle puddle dan cara mendukung kucing serumah agar tetap akur.",
+    date: "2026-12-24",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "heart",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-tidur-bertumpuk-cuddle-puddle.webp",
+    imageAlt:
+      "Ilustrasi dua kucing British Shorthair abu-abu bermata tembaga sedang tidur pulas saling menempel dan meringkuk nyaman di atas bantal empuk berwarna krem dengan cahaya sore hangat, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu sudah susah payah menyiapkan dua kasur empuk yang terpisah, lengkap dengan selimut lembut di sudut sofa. Eh, begitu siang menjelang, kedua anabul di rumah malah berdesakan di satu kasur yang sama—yang satu menjadikan punggung temannya sebagai bantal, yang satu lagi melingkarkan kaki di atas ekor saudaranya sampai bentuknya mirip gumpalan bulu raksasa.</p>
+      <p>Di kalangan pencinta kucing, pemandangan menggemaskan ini sering dijuluki <em>cuddle puddle</em> alias "kubangan peluk". Selain bikin siapa pun langsung refleks mengambil ponsel untuk memotret, kebiasaan tidur saling menempel ini sebenarnya menyimpan banyak cerita tentang rasa nyaman, kehangatan, dan hubungan sosial antar kucing di rumahmu.</p>
+
+      <h2>1. Berbagi kehangatan dengan cara paling praktis</h2>
+      <p>Secara alami, kucing menyukai suhu yang hangat dan stabil saat beristirahat. Ketika ruangan terasa agak sejuk karena pendingin udara atau cuaca sedang mendung, menempelkan tubuh ke sesama kucing adalah cara paling mudah untuk menjaga badan tetap hangat tanpa perlu repot mencari selimut. Semakin rapat mereka meringkuk, semakin sedikit panas tubuh yang terbuang ke udara.</p>
+      <p>Nggak heran kalau fenomena <em>cuddle puddle</em> lebih sering terlihat saat malam hari, musim hujan, atau di ruangan ber-AC. Kalau kamu ingin menyiapkan area istirahat yang mendukung kebiasaan ini, panduan <a href="/artikel/memilih-tempat-tidur-kucing/">memilih tempat tidur kucing</a> bisa membantu menentukan ukuran dan bahan alas yang paling disukai anabul.</p>
+
+      <h2>2. Tanda rasa percaya dan ikatan sosial yang baik</h2>
+      <p>Tidur adalah momen ketika kucing berada dalam posisi paling lengah. Karena itu, kucing biasanya tidak sembarangan mau memejamkan mata rapat-rapat sambil menempelkan punggung ke makhluk lain. Ketika dua kucing atau lebih memilih tidur bertumpuk, hal tersebut umumnya menandakan mereka merasa cukup aman dan akrab satu sama lain.</p>
+      <p>Perilaku ini punya semangat yang mirip dengan <a href="/artikel/kucing-tidur-di-dada-atau-kepala/">kucing yang suka tidur di dada atau dekat kepala pemiliknya</a>. Bedanya, di sini mereka saling menjadi "penjaga" sekaligus bantal hangat bagi sesama anggota kelompok di rumah.</p>
+
+      <h2>3. Membawa kebiasaan sejak masa anak kucing</h2>
+      <p>Sejak baru lahir, anak kucing terbiasa tidur bergerombol bersama induk dan saudara-saudaranya untuk mendapatkan rasa aman sekaligus kehangatan. Pada sebagian kucing—terutama yang tumbuh bersama sejak kecil atau punya kecocokan karakter—kebiasaan menempel saat tidur itu terbawa hingga dewasa. Mereka merasa lebih cepat rileks saat mendengar embusan napas teratur dari teman di sebelahnya.</p>
+
+      <h2>4. Saling bertukar aroma agar terasa seperti "satu tim"</h2>
+      <p>Kucing sangat mengandalkan penciuman untuk mengenali lingkungan dan teman serumahnya. Saat mereka tidur berdempetan, apalagi bila didahului sesi saling menjilat bulu di sekitar kepala atau telinga, aroma tubuh mereka ikut bercampur. Aroma kelompok yang akrab ini membantu kucing merasa bahwa rumah adalah wilayah yang tenang dan bersahabat.</p>
+
+      <h2>Kalau kucingku tidak mau tidur menempel, apakah artinya mereka bermusuhan?</h2>
+      <p>Belum tentu, kok! Sama seperti manusia, setiap kucing punya batas ruang pribadi yang berbeda-beda. Ada kucing yang memang tipe penyayang dan hobi nempel, ada pula yang lebih suka tidur di ujung sofa yang berbeda meski sebenarnya mereka baik-baik saja. Selama mereka bisa makan dengan tenang, berbagi ruangan tanpa saling mengejar secara agresif, dan tetap santai saat berpapasan, hubungan mereka sudah termasuk sehat.</p>
+
+      <h2>Cara mendukung kucing serumah agar tetap akur</h2>
+      <p>Kamu tidak perlu memaksa dua kucing untuk tidur berdampingan karena kedekatan memang perlu tumbuh secara alami. Namun, kamu bisa menciptakan suasana rumah yang ramah agar mereka makin nyaman bersama:</p>
+      <ul>
+        <li><strong>Sediakan sumber daya yang cukup.</strong> Pastikan jumlah mangkuk makan, wadah minum, kotak pasir, dan tempat bertengger memadai sehingga mereka tidak merasa perlu berebut wilayah.</li>
+        <li><strong>Berikan pilihan tempat tidur.</strong> Taruh beberapa alas tidur dengan ukuran berbeda—termasuk bantal atau kasur yang cukup lebar jika sewaktu-waktu mereka ingin berbagi ruang.</li>
+        <li><strong>Kenalkan kucing baru secara bertahap.</strong> Bila salah satu anabul baru saja bergabung di rumah, proses perkenalan yang sabar sangat menentukan kenyamanan jangka panjang. Kamu bisa menyimak langkah awalnya di artikel <a href="/artikel/menyambut-kucing-baru-di-rumah/">menyambut kucing baru di rumah</a>.</li>
+        <li><strong>Ajak bermain bersama tanpa memicu persaingan.</strong> Gunakan dua tongkat mainan atau beri giliran bermain yang adil agar keduanya punya pengalaman seru saat berada di ruangan yang sama.</li>
+      </ul>
+
+      <h2>Kapan perlu memperhatikan lebih dekat atau bertanya ke dokter hewan?</h2>
+      <p>Tidur menempel umumnya adalah pemandangan manis yang tidak perlu dikhawatirkan. Meski begitu, ada baiknya tetap peka terhadap perubahan perilaku yang mendadak. Jika salah satu kucing tiba-tiba tampak jauh lebih sering tidur dari biasanya, menggigil, enggan makan, atau justru mendadak mendesis dan menolak didekati teman yang biasanya akrab dengannya, sebaiknya konsultasikan ke dokter hewan. Perubahan sikap yang tiba-tiba terkadang bisa berkaitan dengan rasa tidak nyaman pada tubuhnya.</p>
+
+      <h2>Kesimpulan</h2>
+      <p><em>Cuddle puddle</em> adalah kombinasi hangat antara insting mencari kenyamanan, kehangatan tubuh, dan rasa percaya antar kucing serumah. Entah anabulmu hobi tidur bertumpuk seperti bantal bulu atau lebih suka menjaga jarak sopan di sudut kasur masing-masing, tugas kita cukup menyediakan ruang yang aman, nyaman, dan bebas rebutan—sisanya biar mereka sendiri yang mengatur formasi tidur siang paling enak.</p>
+    `,
+  },
+  {
     slug: "kucing-suka-menyelinap-ke-balik-selimut",
     title: "Ada Gundukan Berbulu di Kasur: Kenapa Kucing Suka Menyelinap ke Balik Selimut?",
     category: "Perilaku",
