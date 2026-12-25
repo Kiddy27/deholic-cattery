@@ -24,6 +24,52 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-suka-menatap-hujan-dari-jendela",
+    title: "Nonton Hujan dari Balik Kaca: Kenapa Kucing Betah Menatap Tetes Air di Jendela?",
+    category: "Perilaku",
+    excerpt:
+      "Saat hujan turun, anabul sering duduk diam menatap kaca jendela seperti lagi nonton film. Ini alasan di balik kebiasaan gemas itu dan cara bikin spot aman.",
+    date: "2026-12-25",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "eye",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-suka-menatap-hujan-dari-jendela.webp",
+    imageAlt:
+      "Ilustrasi kucing British Shorthair abu-abu bermata tembaga sedang duduk santai di ambang jendela sambil menatap tetesan air hujan di kaca, dengan nuansa ruangan hangat dan cahaya lembut, gaya pastel tanpa teks",
+    content: `
+      <p>Langit mulai mendung, rintik hujan turun pelan, dan kamu baru saja menyeduh teh hangat di ruang tamu. Di saat yang sama, anabul di rumah mendadak bertingkah seperti tokoh utama film indie: duduk manis di ambang jendela, ekornya melingkar rapi, lalu menatap lurus ke arah kaca dengan ekspresi penuh penghayatan seolah sedang merenungi nasib persediaan <em>wet food</em> bulan depan.</p>
+      <p>Pemandangan ini sering bikin pemilik kucing senyum-senyum sendiri. Padahal kalau diminta mandi, jangankan hujan deras, kena cipratan air sedikit saja langsung lari terbirit-birit. Lalu, kenapa ya kucing justru betah berlama-lama "nonton" hujan dari balik jendela?</p>
+
+      <h2>1. Tetesan air di kaca itu seperti "TV alam" yang seru</h2>
+      <p>Bagi kucing rumahan, dunia di luar jendela adalah layar hiburan yang tidak pernah membosankan. Saat hujan turun, ada begitu banyak gerakan kecil yang langsung memancing insting pengamatnya: tetes air yang meluncur zig-zag di kaca, daun pohon yang bergoyang tertiup angin, sampai bayangan awan yang berubah-ubah.</p>
+      <p>Mata kucing sangat peka terhadap gerakan cepat dan pola yang berubah secara acak. Kadang kamu bahkan bisa melihat kepalanya ikut naik-turun mengikuti satu butir air yang mengalir ke bawah, atau cakarnya sesekali menepuk kaca pelan seolah ingin menangkap "mangsa" bening tersebut.</p>
+
+      <h2>2. Suara dan aroma hujan membawa informasi baru</h2>
+      <p>Bukan cuma visual, hujan juga mengubah suasana suara dan bau di sekitar rumah. Rintik air yang jatuh ke atap, genteng, atau kanopi menghasilkan bunyi berirama yang konstan—sering kali cukup menenangkan selama tidak terlalu menggelegar. Di sisi lain, udara lembap membawa aroma tanah basah, tanaman, dan lingkungan luar yang masuk tipis-tipis lewat celah ventilasi.</p>
+      <p>Buat kucing yang indra penciuman dan pendengarannya tajam, perubahan kecil seperti ini seperti berita terbaru yang menarik untuk dipantau. Ia duduk tenang bukan karena sedang galau, melainkan karena sedang fokus membaca "kabar cuaca" dari pos pemantauan favoritnya.</p>
+
+      <h2>3. Sensasi aman di dalam rumah yang hangat</h2>
+      <p>Kucing umumnya tidak suka bulunya basah kuyup dan kedinginan, tetapi mereka sangat suka mengamati situasi dari tempat yang aman. Duduk di balik kaca memberinya posisi terbaik: bisa menonton semua keramaian cuaca di luar sambil tetap kering, hangat, dan terlindungi di dalam ruangan.</p>
+      <p>Kalau udara di sekitar jendela mulai terasa dingin, kamu bisa menambahkan alas empuk agar ia tetap betah. Panduan <a href="/artikel/kucing-nyaman-saat-musim-hujan/">menjaga kucing tetap nyaman saat musim hujan</a> juga bisa membantumu mengatur suhu ruangan dan tempat istirahatnya supaya tidak kedinginan.</p>
+
+      <h2>Cara bikin spot "nonton hujan" yang aman dan nyaman</h2>
+      <p>Supaya hobi melamun di jendela ini tetap aman untuk anabul, ada beberapa hal sederhana yang bisa kamu siapkan di rumah:</p>
+      <ul>
+        <li><strong>Pastikan kaca dan kasa jendela terkunci rapat.</strong> Kucing yang terlalu bersemangat mengejar bayangan tetes air atau serangga di luar kadang lupa jarak dan menubruk kaca atau mendorong kasa. Pastikan penguncinya kuat dan tidak mudah terbuka; tips lebih lengkap soal keamanan area ini bisa kamu baca di <a href="/artikel/spot-jendela-berjemur-kucing/">cara membuat spot jendela yang aman buat anabul</a>.</li>
+        <li><strong>Sediakan alas hangat yang tidak licin.</strong> Permukaan ambang jendela dari keramik atau kayu sering terasa dingin saat hujan dan agak licin kalau terkena embun. Taruh matras tipis anti-selip atau selimut lipat yang rapi agar anabul nyaman duduk lama.</li>
+        <li><strong>Jauhkan benda pecah belah dari ambang jendela.</strong> Pot tanaman kecil, lilin, atau pajangan kaca sebaiknya dipindahkan dulu supaya tidak ikut jatuh kalau anabul tiba-tiba berbalik badan atau melompat turun.</li>
+        <li><strong>Perhatikan reaksi saat hujan disertai petir.</strong> Sebagian kucing santai saja menonton hujan rintik, tetapi langsung tegang begitu guntur menggelegar. Jika telinganya mulai turun, ekornya menyelip, atau ia terlihat gelisah, jangan dipaksa tetap di jendela—biarkan ia pindah ke tempat persembunyian yang lebih tenang. Kamu bisa menerapkan langkah praktis dari artikel <a href="/artikel/kucing-takut-suara-bising/">membantu anabul tetap tenang saat rumah bising</a>.</li>
+      </ul>
+
+      <h2>Kapan perlu lebih diperhatikan?</h2>
+      <p>Duduk santai menatap hujan lalu kembali aktif bermain atau makan seperti biasa adalah perilaku yang sangat wajar. Namun, jika anabul tiba-tiba terlihat sangat lesu, terus-menerus meringkuk di dekat jendela tanpa mau makan, menggigil, bersin berulang, atau menunjukkan tanda tidak enak badan lainnya, sebaiknya jangan menebak-nebak sendiri—konsultasikan ke dokter hewan agar kondisinya bisa diperiksa dengan tepat.</p>
+
+      <h2>Kesimpulan</h2>
+      <p>Saat anabulmu duduk diam menatap tetes air di kaca, ia bukan sedang membuat video klip lagu sedih—ia hanya sedang menikmati "tayangan langsung" favoritnya dari kursi VIP yang hangat dan kering. Dengan jendela yang terkunci aman dan alas duduk yang nyaman, momen hujan sore bisa jadi waktu santai paling seru buat kamu dan anabul di rumah.</p>
+    `,
+  },
+  {
     slug: "kucing-tidur-bertumpuk-cuddle-puddle",
     title: "Tumpukan Bulu di Sofa: Kenapa Kucing Suka Tidur Menempel dengan Sesama Kucing (Cuddle Puddle)?",
     category: "Perilaku",
