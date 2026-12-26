@@ -24,6 +24,57 @@
 
 window.ARTICLES = [
   {
+    slug: "persiapan-kucing-malam-tahun-baru",
+    title: "Checklist Malam Tahun Baru: Persiapan Praktis Biar Anabul Tenang Saat Kembang Api",
+    category: "Perawatan",
+    excerpt:
+      "Malam tahun baru identik dengan kembang api dan rumah ramai. Ini checklist praktis dari sehari sebelumnya agar anabul tetap aman dan tenang.",
+    date: "2026-12-26",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "shield",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/persiapan-kucing-malam-tahun-baru.webp",
+    imageAlt:
+      "Ilustrasi kucing British Shorthair abu-abu bermata tembaga sedang meringkuk tenang di dalam tenda selimut empuk di ruang tamu yang hangat dan redup, dengan tirai jendela tertutup rapat di malam pergantian tahun, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Menjelang 31 Desember, manusia biasanya sibuk menyusun rencana: mau bakar-bakaran di teras, kumpul bareng keluarga, atau sekadar rebahan sambil menunggu hitung mundur tengah malam. Sementara itu, anabul di rumah mungkin punya "resolusi" yang jauh lebih sederhana: melewati malam dengan tenang tanpa mendengar suara ledakan misterius dari langit.</p>
+      <p>Buat banyak kucing, malam pergantian tahun bukan cuma soal suara kembang api, melainkan kombinasi lengkap antara terompet, lalu-lalang kendaraan, kilatan cahaya di jendela, sampai suasana rumah yang lebih ramai dari biasanya. Kalau kamu sudah sempat membaca panduan umum tentang <a href="/artikel/kucing-takut-suara-bising/">menenangkan kucing saat rumah bising</a>, kali ini kita bikin versi yang lebih konkret: checklist persiapan malam tahun baru dari sehari sebelumnya sampai pagi 1 Januari.</p>
+
+      <h2>H-1 (30 Desember): Siapkan "Bunker Nyaman" Lebih Awal</h2>
+      <p>Kunci agar persiapan tidak bikin anabul tambah curiga adalah memulainya sebelum suara bising benar-benar datang. Kucing cenderung lebih santai saat ia sudah mengenal tempat persembunyiannya terlebih dahulu.</p>
+      <ul>
+        <li><strong>Pilih satu ruangan paling tenang.</strong> Idealnya kamar di bagian dalam rumah yang jauh dari jalan raya atau halaman tempat kembang api biasanya dinyalakan.</li>
+        <li><strong>Tata tempat bersembunyi yang akrab.</strong> Taruh kardus berlapis selimut, tenda kucing, atau biarkan akses ke kolong ranjang dan lemari yang aman tetap terbuka. Jangan lupa letakkan pakaianmu yang sudah dipakai agar ada aroma familiar.</li>
+        <li><strong>Pindahkan kebutuhan dasar sementara.</strong> Pastikan mangkuk air, makanan, dan kotak pasir mudah dijangkau dari ruangan tersebut supaya anabul tidak perlu melintasi ruang tamu yang ramai.</li>
+        <li><strong>Cek pengaman pintu, jendela, dan identitas.</strong> Periksa apakah ada celah balkon atau kasa nyamuk yang longgar. Jika anabul terbiasa memakai kalung, pastikan informasi kontaknya masih terbaca jelas—kamu bisa menyimak tipsnya di artikel <a href="/artikel/kalung-dan-tag-identitas-kucing-indoor/">kalung dan tag identitas kucing rumahan</a>.</li>
+      </ul>
+
+      <h2>31 Desember Sore: Kunci Rutinitas Sebelum Langit Gelap</h2>
+      <p>Saat matahari mulai turun, biasanya sudah mulai terdengar suara petasan uji coba dari tetangga yang tidak sabaran. Di jam-jam ini, fokus utamamu adalah menjaga ritme harian anabul tetap terasa normal.</p>
+      <ul>
+        <li><strong>Ajak main lebih awal, lalu beri makan sore.</strong> Sesi main aktif selama 10–15 menit dilanjutkan makan biasanya membantu kucing merasa lebih rileks dan mengantuk sebelum puncak keramaian tiba.</li>
+        <li><strong>Tutup jendela dan tarik tirai tebal.</strong> Selain meredam suara dari luar, tirai yang tertutup rapat menghalangi kilatan cahaya kembang api yang sering membuat kucing kaget.</li>
+        <li><strong>Ingatkan tamu atau keluarga soal pintu.</strong> Jika kamu mengadakan acara kumpul di rumah, beri tahu tamu sejak awal agar selalu menutup pintu masuk dengan rapat dan tidak memaksa menggendong anabul yang sedang bersembunyi. Tips tambahan soal suasana ramai bisa kamu baca di <a href="/artikel/kucing-nyaman-saat-ada-tamu/">cara bikin kucing tetap nyaman saat ada tamu</a>.</li>
+      </ul>
+
+      <h2>Menjelang Tengah Malam: Temani dengan Sikap Santai</h2>
+      <p>Ketika jam mendekati pukul 00.00 dan suara kembang api mulai bersahutan, reaksi kita ikut memengaruhi suasana hati kucing. Kalau kamu ikut panik, mondar-mandir, atau terus menariknya keluar dari kolong kasur, anabul justru bisa merasa memang ada bahaya besar.</p>
+      <ul>
+        <li><strong>Nyalakan suara latar yang stabil.</strong> Suara televisi bervolume normal, musik instrumental lembut, atau dengung kipas angin dapat membantu menyamarkan suara letupan mendadak dari luar.</li>
+        <li><strong>Biarkan anabul memilih jaraknya sendiri.</strong> Jika ia ingin meringkuk di pangkuanmu, temani dengan elusan pelan. Bila ia lebih memilih bersembunyi di balik selimut, biarkan saja dan cukup duduk tenang di dekatnya sambil sesekali menyapa dengan suara lembut.</li>
+        <li><strong>Jangan tinggalkan makanan pesta sembarangan.</strong> Sisa daging berbumbu, tusuk sate, bawang, atau cokelat dari acara bakar-bakaran sebaiknya langsung dibereskan agar tidak tercium lalu dijilat anabul yang penasaran.</li>
+      </ul>
+
+      <h2>Pagi 1 Januari: Cek Kondisi dan Kembalikan Ritme</h2>
+      <p>Begitu suasana kembali lengang keesokan paginya, beri waktu bagi anabul untuk keluar dari tempat persembunyiannya dengan ritmenya sendiri. Berikan sarapan seperti biasa, cek apakah ia sudah mau minum dan menggunakan kotak pasir, lalu puji dengan nada hangat saat ia mulai kembali menjelajahi rumah.</p>
+      <p>Perlu diingat, setiap kucing punya tingkat sensitivitas yang berbeda. Apabila anabulmu punya riwayat stres berat setiap malam tahun baru—misalnya terengah-engah berlebihan, gemetar hebat, atau tidak mau makan hingga keesokan harinya—ada baiknya berkonsultasi dengan dokter hewan sejak sebelum akhir tahun. Dokter hewan bisa membantu menilai kondisinya dan menyarankan dukungan yang paling aman sesuai kebutuhan anabulmu.</p>
+
+      <h2>Kesimpulan</h2>
+      <p>Menyambut tahun baru bersama kucing tidak harus penuh drama. Dengan menyiapkan ruang tenang sejak H-1, menutup tirai sebelum gelap, menjaga pintu tetap aman, dan menemani dengan sikap santai, kamu sudah memberi hadiah tahun baru terbaik buat anabul: perasaan aman di rumahnya sendiri.</p>
+    `,
+  },
+  {
     slug: "kucing-suka-menatap-hujan-dari-jendela",
     title: "Nonton Hujan dari Balik Kaca: Kenapa Kucing Betah Menatap Tetes Air di Jendela?",
     category: "Perilaku",
