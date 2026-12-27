@@ -24,6 +24,52 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-suka-menggigit-kertas-dan-kalender",
+    title: "Kalender Baru Sudah Berlubang? Kenapa Kucing Suka Menggigit Sudut Kertas yang Bergoyang",
+    category: "Perilaku",
+    excerpt:
+      "Sudut kalender dinding atau kertas yang bergoyang kena angin sering jadi target gigitan anabul. Ini alasan di baliknya dan cara aman menyiasatinya.",
+    date: "2026-12-27",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "paw",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-suka-menggigit-kertas-dan-kalender.webp",
+    imageAlt:
+      "Ilustrasi kucing British Shorthair abu-abu bermata tembaga sedang mendongak penasaran sambil menjulurkan cakar pelan ke arah sudut kalender dinding polos yang bergoyang tertiup angin di ruang kerja hangat, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Baru saja menggantung kalender dinding yang masih mulus, atau menempel catatan penting di sudut meja kerja, eh besok paginya pinggirannya sudah punya "motif renda" bekas taring kecil. Pelakunya? Tentu saja si anabul yang sekarang duduk manis di dekat situ dengan wajah polos, seolah kertasnya memang terlahir berlubang dari percetakan.</p>
+      <p>Kalau sebelumnya kamu mungkin sudah akrab dengan kebiasaan <a href="/artikel/kucing-duduk-di-buku-atau-kertas-yang-dibaca/">kucing yang suka duduk di buku atau kertas yang sedang dibaca</a> demi mencuri perhatian, kali ini ceritanya sedikit berbeda. Tanpa perlu kamu pegang pun, selembar kertas yang menggantung dan bergoyang pelan tertiup angin kipas atau AC sudah cukup untuk mengaktifkan mode "pemburu kertas" di dalam diri kucing. Kenapa ya benda sesederhana sudut kalender bisa sebegitu menggoda?</p>
+
+      <h2>1. Gerakan halus tertiup angin memicu insting berburu</h2>
+      <p>Bagi mata kucing yang sangat peka terhadap gerakan kecil, ujung kalender dinding, poster tipis, atau nota yang melambai pelan kena embusan angin terlihat tidak jauh beda dari sayap serangga atau ekor mangsa kecil. Gerakannya yang tak terduga—kadang diam, lalu tiba-tiba bergetar sedikit—justru membuat anabul makin fokus mengintai.</p>
+      <p>Begitu ia merasa waktunya pas, refleks menerkam, menepuk, lalu menggigit sudut kertas itu pun muncul secara alami. Buat manusia, itu kalender untuk setahun penuh; buat kucing, itu "target latihan" yang kebetulan dipasang sejajar dengan jangkauan cakarnya.</p>
+
+      <h2>2. Tekstur renyah dan bunyi gemerisik yang memuaskan</h2>
+      <p>Selain gerakannya, kertas punya sensasi suara dan tekstur yang menarik bagi kucing. Saat dicakar atau digigit pelan, kertas menghasilkan bunyi gemerisik dan sensasi sedikit "krenyes" ketika berlubang. Sensasi yang mirip juga sering membuat kucing tergoda pada benda rumah tangga lain—seperti yang dibahas di artikel <a href="/artikel/kucing-suka-kantong-plastik-dan-tali/">kenapa kucing suka mainan terlarang seperti kresek dan tali</a>.</p>
+      <p>Beberapa kucing sebenarnya tidak berniat memakan kertasnya. Mereka hanya menikmati sensasi melubangi atau merobek sudutnya sedikit demi sedikit, lalu meludahkannya lagi ke lantai sebagai "karya seni" baru untuk kamu sapu.</p>
+
+      <h2>3. Bosan dan butuh pelampiasan energi</h2>
+      <p>Kucing rumahan yang energinya belum tersalurkan sering kali mencari hiburan sendiri dari benda-benda paling mudah dijangkau di sekitar rumah. Jika kalender atau tumpukan kertas tergantung rendah di dekat sofa, meja belajar, atau jalur patrolinya, benda itu akan cepat masuk daftar permainan favoritnya—terutama saat suasana rumah sedang sepi atau menjelang jam aktifnya di pagi dan sore hari.</p>
+
+      <h2>4. Cara menyiasati biar kertas dan kalender tetap aman</h2>
+      <p>Kabar baiknya, kamu tidak perlu memarahi anabul atau menyingkirkan semua kertas dari rumah. Cukup lakukan beberapa penyesuaian kecil agar kebiasaan ini tidak berubah jadi drama dokumen penting:</p>
+      <ul>
+        <li><strong>Gantung kalender sedikit lebih tinggi dan rata dengan dinding.</strong> Hindari posisi tepat di atas meja, sandaran sofa, atau rak yang bisa dipakai anabul sebagai pijakan. Kalau bagian bawah kalender sering melambai kena angin kipas, jepit pelan atau tahan sudut bawahnya agar tidak terus bergoyang.</li>
+        <li><strong>Simpan dokumen penting di map atau laci tertutup.</strong> Kwitansi, paspor, tugas kerja, atau kertas berperekat sebaiknya tidak dibiarkan menjuntai di tepi meja. Sudut kertas yang menjulur keluar adalah undangan terbuka bagi cakar penasaran.</li>
+        <li><strong>Arahkan ke mainan yang memberi sensasi serupa.</strong> Sediakan mainan pancingan berbulu, bola kertas remas berukuran cukup besar (pastikan tidak mudah tertelan dan tetap diawasi), atau mainan berbunyi gemerisik khusus kucing. Kamu juga bisa mencari variasi permainan aman di panduan <a href="/artikel/mainan-stimulasi-kucing-indoor/">ide mainan dan stimulasi untuk kucing indoor</a>.</li>
+        <li><strong>Jangan dijadikan permainan kejar-kejaran.</strong> Kalau setiap kali ia menggigit sudut kalender kamu langsung heboh berteriak sambil melambaikan kertasnya, sebagian kucing malah menganggap itu sinyal bahwa kamu ikut bermain. Lebih efektif jika kamu mengalihkan perhatiannya secara tenang ke mainan aslinya.</li>
+      </ul>
+
+      <h2>Kapan perlu waspada dan bertanya ke dokter hewan?</h2>
+      <p>Sesekali menepuk atau melubangi sudut kertas lalu meninggalkannya umumnya hanya perilaku bermain dan rasa penasaran biasa. Namun, lain ceritanya jika anabul terlihat sering mengunyah lalu benar-benar menelan potongan kertas, kardus, plastik, atau benda non-makanan lainnya secara berulang.</p>
+      <p>Kebiasaan memakan benda bukan makanan bisa berkaitan dengan stres, kebosanan berat, atau kondisi kesehatan tertentu, dan berisiko mengganggu pencernaan—apalagi jika kertas mengandung tinta tebal, lem, atau staples. Jika anabul tampak terobsesi menelan kertas, sering tersedak, muntah, kurang nafsu makan, atau terlihat tidak nyaman di area mulut dan giginya, sebaiknya segera konsultasikan ke dokter hewan agar bisa diperiksa dengan tepat.</p>
+
+      <h2>Kesimpulan</h2>
+      <p>Kalender baru yang tiba-tiba punya lubang gigi di sudutnya bukan tanda anabulmu sedang protes soal jadwal liburan—ia hanya tergoda oleh gerakan halus kertas yang tertiup angin dan sensasi renyahnya saat digigit. Dengan menggantung kalender sedikit lebih tinggi, merapikan dokumen penting, dan memberinya mainan yang lebih seru untuk diburu, kalendermu bisa bertahan mulus sampai akhir tahun tanpa mengurangi keseruan si pemburu kecil di rumah.</p>
+    `,
+  },
+  {
     slug: "persiapan-kucing-malam-tahun-baru",
     title: "Checklist Malam Tahun Baru: Persiapan Praktis Biar Anabul Tenang Saat Kembang Api",
     category: "Perawatan",
