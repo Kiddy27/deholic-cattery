@@ -24,6 +24,55 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-tidur-menutupi-wajah-dengan-cakar",
+    title: "Pose Malu-Malu Saat Tidur: Kenapa Kucing Suka Menutupi Wajah dengan Cakarnya?",
+    category: "Perilaku",
+    excerpt:
+      "Anabul tidur sambil menutup hidung atau matanya dengan cakar depan? Kenali arti pose menggemaskan ini dan cara menjaga tidurnya tetap nyaman.",
+    date: "2026-12-28",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "heart",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-tidur-menutupi-wajah-dengan-cakar.webp",
+    imageAlt:
+      "Ilustrasi kucing British Shorthair abu-abu bermata tembaga sedang tidur meringkuk pulas di atas bantal lembut dengan satu cakar depan menutupi sebagian wajah dan hidungnya di ruang keluarga yang hangat, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Lagi asyik jalan melewati sofa, tiba-tiba kamu berhenti melangkah dan langsung refleks mengambil ponsel. Di sana, si anabul sedang meringkuk pulas dengan satu—atau bahkan dua—cakar depannya diletakkan rapi menutupi hidung dan mata. Gayanya persis seperti orang yang bilang, "Lima menit lagi ya, jangan nyalakan lampu dulu!"</p>
+      <p>Pose tidur yang kelihatan malu-malu ini memang sukses bikin siapa pun gemas. Tapi di balik tampilannya yang cocok masuk album foto favorit, kebiasaan menutupi wajah saat tidur sebenarnya punya beberapa alasan praktis yang sangat masuk akal bagi kucing. Yuk, kenali apa saja yang biasanya sedang dicari anabul saat ia mengambil posisi ini.</p>
+
+      <h2>1. "Masker tidur" alami untuk menghalau cahaya</h2>
+      <p>Berbeda dengan manusia yang bisa menarik penutup mata atau mematikan lampu kamar sendiri, kucing harus pintar-pintar beradaptasi dengan cahaya di sekitarnya. Padahal, kucing rumahan sering tidur di siang hari ketika matahari sedang terang atau lampu ruang keluarga masih menyala.</p>
+      <p>Menaruh cakar depan di atas mata adalah cara paling simpel bagi kucing untuk meredupkan cahaya yang terlalu silau. Dengan begitu, ia bisa tetap istirahat nyenyak di tempat favoritnya tanpa harus pindah ruangan. Kalau kamu sering melihatnya melakukan ini di siang bolong, kemungkinan besar ia cuma sedang membuat tirai pribadi versi mini.</p>
+
+      <h2>2. Menjaga kehangatan hidung dan wajah</h2>
+      <p>Pernah meraba ujung hidung atau telinga kucing saat AC menyala cukup dingin? Area wajah yang bulunya lebih tipis memang lebih cepat terasa sejuk dibanding bagian punggungnya. Saat suhu ruangan mulai turun, kucing biasanya mencari cara untuk mempertahankan panas tubuhnya.</p>
+      <p>Selain meringkuk rapat seperti bola atau duduk rapi seperti yang dibahas di artikel <a href="/artikel/kucing-duduk-seperti-roti-tawar/">kenapa kucing suka duduk seperti roti tawar (cat loaf)</a>, meletakkan cakar di depan hidung membantu menghangatkan udara kecil di sekitar wajahnya. Pada kucing yang gemar kehangatan ekstra, kebiasaan ini sering muncul bersamaan dengan hobi lain, seperti <a href="/artikel/kucing-suka-menyelinap-ke-balik-selimut/">menyelinap ke balik selimut</a> saat malam atau musim hujan.</p>
+
+      <h2>3. Tanda ia merasa aman dan santai</h2>
+      <p>Di alam bebas, kucing perlu selalu waspada terhadap lingkungan sekitar, termasuk mengandalkan penglihatan dan penciumannya. Ketika seekor kucing rela menutup mata dan hidungnya rapat-rapat sambil tidur pulas di tengah rumah, itu umumnya sinyal yang sangat manis: ia merasa lingkungannya cukup tenang dan aman untuk benar-benar "mematikan radar" sejenak.</p>
+      <p>Tentu saja tiap kucing punya karakter sendiri. Ada kucing yang paling suka tidur telentang memamerkan perut, ada juga yang lebih nyaman meringkuk sambil menutup wajah. Selama napasnya tenang dan tubuhnya tampak rileks, pose ini termasuk perilaku tidur yang normal.</p>
+
+      <h2>4. Kode halus "jangan diganggu dulu"</h2>
+      <p>Kadang pose menutup wajah juga bisa dibaca sebagai papan tanda kecil bertuliskan <em>Do Not Disturb</em>. Saat anabul sedang benar-benar ingin istirahat tanpa diajak main atau dielus terus-menerus, ia cenderung menyembunyikan wajahnya agar tidak langsung melakukan kontak mata.</p>
+      <p>Kalau kamu melihatnya dalam posisi ini, tahan dulu godaan untuk mencolek hidung atau membangunkannya demi foto dari jarak dekat. Membiarkan kucing menikmati jam tidurnya tanpa gangguan justru membuatnya makin percaya bahwa rumah adalah ruang istirahat yang nyaman.</p>
+
+      <h2>5. Cara bikin sudut tidurnya makin nyaman</h2>
+      <p>Kamu tidak perlu mengubah banyak hal, tapi beberapa penyesuaian kecil bisa membuat tidur si anabul jauh lebih berkualitas:</p>
+      <ul>
+        <li><strong>Sediakan pilihan spot yang sedikit teduh.</strong> Selain area berjemur di dekat jendela, ada baiknya menyiapkan satu sudut tidur yang agak redup dan tidak langsung terkena sorot lampu utama.</li>
+        <li><strong>Perhatikan aliran angin AC atau kipas.</strong> Hindari menaruh kasur kucing tepat di jalur embusan angin dingin agar wajah dan tubuhnya tetap hangat.</li>
+        <li><strong>Pilih alas tidur yang sesuai gayanya.</strong> Beberapa kucing suka kasur bertepi empuk untuk menyandarkan dagu dan cakarnya. Kamu bisa melihat beberapa ide praktis di panduan <a href="/artikel/memilih-tempat-tidur-kucing/">cara memilih tempat tidur kucing</a>.</li>
+      </ul>
+
+      <h2>Kapan perlu memperhatikan lebih dekat?</h2>
+      <p>Menutupi wajah dengan cakar saat tidur umumnya adalah kebiasaan yang wajar dan menggemaskan. Namun, bedakan antara pose tidur yang rileks dengan perilaku menggosok wajah berulang kali saat sedang terjaga. Jika kamu melihat anabul sering mengucek mata atau hidungnya dengan cakar, matanya tampak berair atau memerah, sering bersin, atau terlihat sangat tidak nyaman terhadap cahaya bahkan saat bangun, sebaiknya segera konsultasikan ke dokter hewan agar penyebabnya bisa diperiksa dengan tepat.</p>
+
+      <h2>Kesimpulan</h2>
+      <p>Saat anabul tidur sambil menutupi wajahnya dengan cakar, ia bukan sedang malu difoto—melainkan sedang menghalau silau, menjaga wajah tetap hangat, dan menikmati rasa aman di rumahmu. Cukup senyum pelan, abadikan dari jauh tanpa lampu kilat, lalu biarkan si kecil melanjutkan tidur siangnya dengan tenang.</p>
+    `,
+  },
+  {
     slug: "kucing-suka-menggigit-kertas-dan-kalender",
     title: "Kalender Baru Sudah Berlubang? Kenapa Kucing Suka Menggigit Sudut Kertas yang Bergoyang",
     category: "Perilaku",
