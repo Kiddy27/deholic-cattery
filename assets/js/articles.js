@@ -24,6 +24,55 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-menjulurkan-ujung-lidah-blep",
+    title: "Lidah Ketinggalan di Luar: Kenapa Kucing Suka Blep dan Kapan Perlu Dicek?",
+    category: "Perilaku",
+    excerpt:
+      "Anabul diam dengan ujung lidah mengintip keluar? Yuk kenali kenapa ekspresi blep yang lucu ini muncul dan tanda kapan perlu ditanyakan ke dokter hewan.",
+    date: "2026-12-29",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "sparkle",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-menjulurkan-ujung-lidah-blep.webp",
+    imageAlt:
+      "Ilustrasi kucing British Shorthair abu-abu bermata tembaga duduk santai di atas bantal sofa dengan ujung lidah merah muda sedikit menjulur keluar dan ekspresi polos, cahaya sore yang hangat, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu sedang rebahan di sofa, lalu menoleh ke samping. Di sana ada si anabul, duduk tegak dengan wajah serius seperti sedang rapat penting. Matanya tenang, kumisnya rapi, tapi ada satu detail kecil yang merusak wibawanya: ujung lidah merah muda yang mengintip keluar dari mulut. Ia tidak sadar. Ia tidak peduli. Dan kamu langsung panik mencari ponsel sebelum lidahnya masuk lagi.</p>
+      <p>Di internet, ekspresi ini punya nama yang sama lucunya: <em>blep</em>. Kelihatannya seperti kucing lupa "menyimpan" lidahnya, dan sering kali memang sesederhana itu. Yuk, kenali kenapa blep bisa terjadi, plus kapan sebaiknya kamu memperhatikannya sedikit lebih serius.</p>
+
+      <h2>1. Terlalu santai sampai lupa merapikan diri</h2>
+      <p>Alasan paling umum dan paling menggemaskan: kucing sedang sangat rileks. Saat mengantuk, baru bangun tidur, atau sedang setengah melamun di tempat favoritnya, otot wajahnya ikut kendur. Ujung lidah yang biasanya tersimpan rapi pun bisa sedikit tergelincir keluar tanpa ia sadari.</p>
+      <p>Kalau blep muncul bersamaan dengan mata setengah terpejam atau <a href="/artikel/kedipan-pelan-kucing-slow-blink/">kedipan pelan khas kucing</a>, anggap saja itu tanda ia sedang benar-benar nyaman di dekatmu. Bukan ekspresi paling elegan, tapi jelas ekspresi yang jujur.</p>
+
+      <h2>2. Grooming yang belum selesai</h2>
+      <p>Kucing menghabiskan banyak waktu untuk menjilati bulunya sendiri. Kadang di tengah sesi grooming, ada sesuatu yang menarik perhatiannya, misalnya suara bungkus camilan atau burung lewat di jendela. Ia berhenti mendadak, menatap ke arah sumber suara, dan lidahnya masih tertinggal di luar seperti kalimat yang belum selesai diucapkan.</p>
+      <p>Biasanya beberapa detik kemudian lidahnya akan masuk sendiri, atau ia melanjutkan menjilat seolah tidak terjadi apa-apa. Profesional sekali.</p>
+
+      <h2>3. Habis mengendus atau mencicipi sesuatu</h2>
+      <p>Kucing mengenali dunia lewat penciuman, dan mulut serta lidahnya ikut berperan dalam proses itu. Setelah mengendus aroma yang menarik, ada kucing yang membuka mulut sedikit dengan ekspresi aneh, seperti yang dibahas di artikel <a href="/artikel/kucing-mulut-terbuka-setelah-mengendus/">kenapa kucing membuka mulut setelah mengendus sesuatu</a>. Pada beberapa kucing, momen ini bisa berakhir dengan lidah yang sedikit menjulur sebelum mulutnya kembali tertutup rapat.</p>
+      <p>Blep juga kadang muncul setelah kucing menjilat sesuatu yang teksturnya baru, misalnya kain, kulit tanganmu, atau sisa makanan basah di sekitar mulutnya.</p>
+
+      <h2>4. Bentuk wajah dan mulut tiap kucing berbeda</h2>
+      <p>Setiap kucing punya bentuk kepala, rahang, dan susunan gigi yang sedikit berbeda. Pada sebagian kucing, terutama yang wajahnya lebih bulat atau pendek, ruang di dalam mulut bisa terasa lebih "pas-pasan", sehingga lidahnya lebih mudah mengintip keluar saat rileks. Ada juga kucing yang memang lebih sering blep dibanding saudara serumahnya tanpa alasan yang jelas, ya memang begitulah gayanya.</p>
+      <p>Yang penting adalah mengenali pola normal anabulmu sendiri. Kalau sejak dulu ia sesekali blep sambil tetap makan lahap, aktif bermain, dan terlihat ceria, kemungkinan besar itu hanya bagian dari kepribadiannya.</p>
+
+      <h2>5. Boleh difoto, tapi jangan dicolek</h2>
+      <p>Godaan terbesar saat melihat blep adalah menyentuh ujung lidahnya. Sebaiknya ditahan dulu, ya. Lidah dan area mulut cukup sensitif, dan colekan mendadak bisa membuat kucing kaget atau merasa tidak nyaman. Ini juga bisa membuatnya jadi kurang santai saat kamu berada di dekatnya.</p>
+      <ul>
+        <li><strong>Abadikan dari jauh.</strong> Matikan lampu kilat dan jangan menyodorkan ponsel terlalu dekat ke wajahnya.</li>
+        <li><strong>Biarkan ia "sadar" sendiri.</strong> Biasanya lidahnya akan masuk dalam hitungan detik sampai menit.</li>
+        <li><strong>Jadikan momen untuk cek kebiasaan mulutnya.</strong> Sesekali perhatikan napas, gusi, dan cara makannya. Kalau mau mulai merawat mulut anabul dengan lembut, kamu bisa membaca panduan <a href="/artikel/perawatan-gigi-kucing-pemula/">perawatan gigi kucing untuk pemula</a>.</li>
+      </ul>
+
+      <h2>Kapan sebaiknya ditanyakan ke dokter hewan?</h2>
+      <p>Blep sesekali yang muncul saat kucing santai umumnya bukan hal yang perlu dikhawatirkan. Namun, perhatikan jika lidah terlihat menjulur hampir terus-menerus padahal sebelumnya tidak begitu, atau disertai tanda lain seperti air liur berlebihan, bau mulut yang tajam, sulit atau enggan makan, sering mengais-ngais mulut dengan cakar, gusi tampak merah atau bengkak, serta bernapas dengan mulut terbuka atau terengah-engah saat tidak habis bermain berat. Dalam kondisi seperti itu, sebaiknya segera konsultasikan ke dokter hewan agar penyebabnya bisa diperiksa dengan tepat.</p>
+
+      <h2>Kesimpulan</h2>
+      <p>Saat anabul blep, biasanya ia cuma sedang terlalu santai, terdistraksi di tengah grooming, atau baru selesai menyelidiki aroma menarik. Nikmati saja momennya, ambil foto dari jauh, dan biarkan ia merapikan lidahnya sendiri dengan penuh martabat (yang tinggal sedikit itu). Tetap perhatikan perubahan yang tidak biasa, dan kalau ragu, dokter hewan adalah tempat bertanya terbaik.</p>
+    `,
+  },
+  {
     slug: "kucing-tidur-menutupi-wajah-dengan-cakar",
     title: "Pose Malu-Malu Saat Tidur: Kenapa Kucing Suka Menutupi Wajah dengan Cakarnya?",
     category: "Perilaku",
