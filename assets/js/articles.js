@@ -24,6 +24,59 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-goyang-pantat-sebelum-menerkam",
+    title: "Goyang Dulu, Baru Terkam! Kenapa Kucing Suka Menggoyangkan Pantat Sebelum Menyerang Mainan?",
+    category: "Perilaku",
+    excerpt:
+      "Pantat anabul bergoyang kiri-kanan sebelum menerkam mainan? Yuk kenali arti pemanasan lucu ini dan cara mengajak main yang seru sekaligus aman.",
+    date: "2026-12-30",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "sparkle",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-goyang-pantat-sebelum-menerkam.webp",
+    imageAlt:
+      "Ilustrasi kucing British Shorthair abu-abu bermata tembaga merunduk rendah di atas karpet dengan pantat sedikit terangkat dan bergoyang, mata fokus menatap mainan tongkat bulu di depannya, suasana ruang tamu yang hangat, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu menggerakkan mainan tongkat bulu pelan-pelan di lantai. Si anabul langsung merunduk, badannya rata dengan karpet, matanya membulat fokus. Lalu terjadilah momen yang selalu bikin kamu menahan tawa: pantatnya mulai bergoyang ke kiri dan ke kanan, kaki belakangnya menjinjit-jinjit kecil, seperti penari yang sedang menunggu aba-aba. Satu, dua, tiga... <em>hap!</em> Mainan diterkam.</p>
+      <p>Gerakan ini sering disebut <em>butt wiggle</em>, dan hampir semua pemilik kucing pernah melihatnya. Lucu? Jelas. Tapi apa sebenarnya yang sedang dilakukan si anabul? Yuk, kita bahas pelan-pelan.</p>
+
+      <h2>1. Pemanasan sebelum lompat</h2>
+      <p>Penjelasan yang paling sering disebut adalah soal persiapan fisik. Saat menerkam, kucing banyak mengandalkan dorongan dari kaki belakang. Goyangan kecil itu diduga membantu ia mengatur posisi kaki, memastikan pijakannya mantap, dan "memanaskan" otot sebelum melesat ke depan.</p>
+      <p>Bayangkan pelari yang menggoyangkan kaki sebelum start. Bedanya, pelari tidak terlihat semenggemaskan itu. Perlu dicatat juga, belum ada satu jawaban pasti yang disepakati soal alasan goyangan ini, jadi anggap penjelasan di sini sebagai dugaan umum yang masuk akal, bukan rumus baku.</p>
+
+      <h2>2. Mengunci target</h2>
+      <p>Selama goyang, perhatikan kepala anabul. Badannya bergerak, tapi kepalanya cenderung diam dan matanya terkunci pada sasaran. Banyak pemilik kucing menganggap momen ini sebagai fase "membidik": ia sedang mengukur jarak dan menunggu waktu yang paling pas untuk melompat.</p>
+      <p>Makanya, kalau mainan tiba-tiba berhenti atau menghilang di balik sofa, goyangannya bisa makin lama. Ia sedang menunggu mangsa palsu itu bergerak lagi, persis seperti pemburu sabar yang tidak mau terburu-buru.</p>
+
+      <h2>3. Insting berburu yang tetap menyala</h2>
+      <p>Kucing rumahan mungkin tidak pernah berburu tikus sungguhan, tapi naluri berburunya tetap ada. Mengintai, merunduk, goyang, lalu menerkam adalah rangkaian gerakan alami yang muncul saat ia melihat sesuatu yang bergerak seperti mangsa. Itulah kenapa kakimu di balik selimut pun bisa jadi sasaran, seperti yang pernah kita bahas di artikel <a href="/artikel/kucing-berburu-kaki-di-balik-selimut/">kucing yang suka menerkam kaki di balik selimut</a>.</p>
+      <p>Jadi goyangan pantat bukan tanda anabul nakal. Ia hanya sedang menjadi kucing, lengkap dengan seluruh "SOP" berburunya.</p>
+
+      <h2>4. Tanda ia sedang menikmati permainan</h2>
+      <p>Kucing yang santai dan percaya diri cenderung lebih mudah masuk ke mode main seperti ini. Kalau anabulmu sering goyang pantat saat diajak main, itu kabar baik: ia merasa cukup aman untuk fokus berburu mainan, bukan sibuk waspada pada sekitarnya.</p>
+      <p>Hanya saja, jangan tertukar dengan jebakan klasik lain. Pose merunduk sambil goyang ini berbeda dengan anabul yang <a href="/artikel/kucing-pamer-perut-lalu-menerkam/">pamer perut lalu tiba-tiba menerkam tanganmu</a>. Yang satu sedang membidik mainan, yang satu lagi sedang menguji refleks pemiliknya.</p>
+
+      <h2>Cara mengajak main supaya goyangannya makin seru</h2>
+      <p>Kalau kamu senang melihat atraksi ini (siapa yang tidak?), beberapa trik sederhana ini bisa membantu:</p>
+      <ul>
+        <li><strong>Gerakkan mainan seperti mangsa.</strong> Mangsa sungguhan jarang melompat-lompat ke wajah kucing. Coba gerakkan mainan menjauh, bersembunyi di balik kursi, lalu muncul sedikit. Gerakan "kabur" seperti ini biasanya memancing mode mengintai.</li>
+        <li><strong>Beri jeda.</strong> Diamkan mainan sebentar setelah bergerak. Jeda inilah yang sering memancing fase goyang sebelum menerkam.</li>
+        <li><strong>Biarkan ia menang.</strong> Sesekali biarkan anabul benar-benar menangkap mainannya. Berburu tanpa pernah berhasil tentu bikin frustrasi, baik untuk kucing maupun untuk kita.</li>
+        <li><strong>Main sebentar tapi rutin.</strong> Tidak perlu berjam-jam. Beberapa sesi pendek setiap hari sering lebih efektif. Ide lengkapnya bisa kamu baca di <a href="/artikel/sesi-main-kucing-singkat-efektif/">panduan sesi main singkat yang efektif</a>.</li>
+        <li><strong>Gunakan mainan, bukan tangan.</strong> Kalau tangan atau kaki dijadikan mainan, anabul bisa belajar bahwa kulit manusia boleh diterkam. Lebih aman pakai tongkat bulu atau bola kecil.</li>
+      </ul>
+
+      <h2>Perhatikan juga keamanannya</h2>
+      <p>Saat sedang fokus membidik, kucing bisa lupa sekeliling. Pastikan area main bebas dari benda yang mudah jatuh, sudut meja tajam, atau tali dan karet kecil yang bisa tertelan. Simpan mainan bertali setelah selesai bermain, jangan dibiarkan tergeletak begitu saja.</p>
+      <p>Kalau kucing yang biasanya aktif tiba-tiba tidak mau melompat lagi, tampak kesulitan saat menggerakkan kaki belakang, atau terlihat tidak nyaman saat bergerak, sebaiknya jangan ditebak-tebak sendiri. Konsultasikan dengan dokter hewan supaya penyebabnya bisa diperiksa dengan tepat.</p>
+
+      <h2>Penutup: penari kecil di ruang tamu</h2>
+      <p>Goyang pantat sebelum menerkam adalah salah satu pertunjukan gratis terbaik yang bisa kamu tonton di rumah. Di balik gerakan konyolnya, ada insting berburu, fokus penuh, dan semangat bermain yang membuat anabul tetap aktif dan bahagia.</p>
+      <p>Jadi lain kali pantat berbulu itu mulai bergoyang, siapkan ponsel, tahan tawa, dan biarkan ia menyelesaikan aksinya. Yang penting, mainannya tetap selamat... setidaknya sampai terkaman berikutnya.</p>
+    `,
+  },
+  {
     slug: "kucing-menjulurkan-ujung-lidah-blep",
     title: "Lidah Ketinggalan di Luar: Kenapa Kucing Suka Blep dan Kapan Perlu Dicek?",
     category: "Perilaku",
