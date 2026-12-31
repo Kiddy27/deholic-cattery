@@ -24,6 +24,62 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-duduk-atau-tidur-membelakangimu",
+    title: "Pantat Menghadapmu, Bukan Berarti Cuek: Kenapa Kucing Suka Duduk atau Tidur Membelakangimu?",
+    category: "Perilaku",
+    excerpt:
+      "Anabul duduk membelakangimu di sofa? Jangan baper dulu. Yuk kenali kenapa posisi ini sering dianggap tanda nyaman dan percaya.",
+    date: "2026-12-31",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "heart",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-duduk-atau-tidur-membelakangimu.webp",
+    imageAlt:
+      "Ilustrasi kucing British Shorthair abu-abu bermata tembaga duduk santai membelakangi pemiliknya di sofa, menatap jendela dengan cahaya sore yang hangat, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu pulang kerja, duduk di sofa, lalu si anabul datang dengan langkah anggun. Ia naik, berputar sekali, dan... duduk membelakangimu. Pantat berbulu menghadap wajahmu, kepalanya menatap tembok atau jendela seolah kamu cuma perabot tambahan. Rasanya seperti dicuekin pacar, ya?</p>
+      <p>Tenang dulu, jangan buru-buru merasa ditolak. Banyak pemilik kucing dan pemerhati perilaku kucing justru menganggap posisi "punggung menghadapmu" ini sebagai salah satu tanda manis bahwa anabul merasa nyaman di dekatmu. Yuk, kita bahas pelan-pelan kenapa begitu.</p>
+
+      <h2>1. Punggung adalah bagian yang "rawan"</h2>
+      <p>Kucing itu makhluk yang waspada. Meski di rumah ia tinggal bermalas-malasan, nalurinya tetap suka mengawasi sekitar. Bagian belakang tubuhnya adalah area yang tidak bisa ia lihat. Jadi, saat ia memilih membelakangimu, ada dugaan yang masuk akal: ia merasa tidak perlu mengawasimu, karena kamu dianggap aman.</p>
+      <p>Mirip seperti kamu yang berani tidur di kursi kereta kalau duduk di sebelah teman dekat, tapi tetap melek kalau di sebelah orang asing. Bedanya, anabul tidak ngiler. Biasanya.</p>
+
+      <h2>2. "Aku jaga depan, kamu jaga belakang"</h2>
+      <p>Coba perhatikan arah wajahnya. Sering kali kucing yang duduk membelakangimu justru menghadap pintu, jendela, atau lorong, tempat "kejadian" paling mungkin muncul. Ada yang menyebutnya kerja sama tim ala anabul: ia mengawasi arah depan, sementara kamu dianggap menjaga sisi belakang.</p>
+      <p>Apakah anabul benar-benar berpikir sejauh itu? Tidak ada yang bisa memastikan isi kepalanya. Tapi pola ini cukup sering terlihat, dan jujur saja, rasanya menyenangkan dianggap rekan satu regu oleh makhluk sekecil itu.</p>
+
+      <h2>3. Dekat, tapi tetap punya ruang</h2>
+      <p>Tidak semua kucing suka ditatap lama-lama. Dalam bahasa tubuh kucing, tatapan lurus tanpa kedip kadang terasa menekan. Dengan duduk membelakangi, ia bisa tetap dekat denganmu tanpa harus adu pandang. Kompromi yang cerdas: tetap menempel, tapi tetap santai.</p>
+      <p>Kalau kamu ingin "membalas" kedekatan itu dengan cara yang sopan, coba pelajari <a href="/artikel/kedipan-pelan-kucing-slow-blink/">trik kedipan pelan ala kucing</a>. Banyak pemilik merasa cara ini bikin anabul makin rileks di dekat mereka.</p>
+
+      <h2>4. Minta dielus di spot favorit</h2>
+      <p>Ada juga kemungkinan yang lebih praktis: ia sedang menawarkan punggung, pangkal ekor, atau leher belakang untuk digaruk. Banyak kucing menyukai elusan di area-area ini. Kalau setelah kamu elus ia malah mengangkat pantat sedikit atau mendorong badannya ke tanganmu, itu kode yang cukup jelas: "Lanjutkan, manusia."</p>
+      <p>Tapi tetap baca situasi, ya. Setiap kucing punya batas sendiri, dan tanda "sudah cukup" bisa muncul tiba-tiba, mirip cerita di artikel <a href="/artikel/kucing-pamer-perut-lalu-menerkam/">kucing pamer perut tapi menerkam saat dielus</a>.</p>
+
+      <h2>Bagaimana membedakan "percaya" dan "lagi bete"?</h2>
+      <p>Tentu saja, membelakangi tidak selalu berarti hal manis. Lihat juga sinyal lain dari tubuhnya:</p>
+      <ul>
+        <li><strong>Rileks:</strong> badan lemas, ekor tenang atau melingkar santai, telinga menghadap ke depan atau samping dengan santai, kadang sambil mendengkur atau menguap.</li>
+        <li><strong>Kurang nyaman:</strong> badan kaku, ekor mengibas keras, telinga merapat ke belakang, atau ia sengaja menjauh setiap kali kamu mendekat.</li>
+      </ul>
+      <p>Kalau ia memilih duduk di dekatmu dan tampak santai, kemungkinan besar itu tanda nyaman. Kalau ia menjauh dan terlihat tegang, mungkin ia sedang butuh waktu sendiri. Hormati saja dulu; kucing biasanya kembali sendiri saat suasana hatinya membaik.</p>
+      <p>Satu catatan kecil: kalau anabul yang biasanya manja tiba-tiba menghindar terus, tampak lesu, tidak mau makan, atau perilakunya berubah drastis, sebaiknya konsultasikan ke dokter hewan. Perubahan sikap kadang jadi cara kucing memberi tahu bahwa ada yang tidak beres.</p>
+
+      <h2>Cara bikin anabul makin betah di dekatmu</h2>
+      <ul>
+        <li><strong>Biarkan ia yang memilih posisi.</strong> Jangan memutar badannya supaya menghadapmu. Membelakangi itu pilihannya, dan itu sudah bentuk kedekatan.</li>
+        <li><strong>Sediakan spot nyaman di dekatmu.</strong> Selimut kecil di sofa atau bantal di samping meja kerja sering jadi tempat favorit baru.</li>
+        <li><strong>Elus di area yang ia sukai.</strong> Umumnya pipi, dagu, atau punggung lebih aman dibanding perut, tapi setiap kucing beda selera.</li>
+        <li><strong>Rayakan sambutan kecilnya.</strong> Kucing punya banyak cara menunjukkan senang, misalnya <a href="/artikel/ekor-kucing-tegak-bergetar-saat-menyambut/">ekor tegak yang bergetar saat kamu pulang</a>. Respons dengan suara lembut dan elusan singkat.</li>
+      </ul>
+
+      <h2>Jadi, jangan baper dulu</h2>
+      <p>Lain kali si anabul duduk dengan pantat menghadap wajahmu, coba lihat dari sudut pandang lain. Bisa jadi itu caranya bilang, "Aku tenang kalau ada kamu." Bukan cuek, cuma gaya mencintai yang sedikit nyeleneh.</p>
+      <p>Dan kalau ia tiba-tiba menoleh sebentar lalu kembali menatap jendela, anggap saja itu laporan singkat dari penjaga depan: "Aman, bos. Lanjut rebahan."</p>
+    `,
+  },
+  {
     slug: "kucing-goyang-pantat-sebelum-menerkam",
     title: "Goyang Dulu, Baru Terkam! Kenapa Kucing Suka Menggoyangkan Pantat Sebelum Menyerang Mainan?",
     category: "Perilaku",
