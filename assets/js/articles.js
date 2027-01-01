@@ -24,6 +24,62 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-meong-tanpa-suara-silent-meow",
+    title: "Mulut Terbuka, Suaranya Hilang: Kenapa Kucing Suka Silent Meow?",
+    category: "Perilaku",
+    excerpt:
+      "Mulut anabul terbuka tapi suaranya nyaris tak terdengar? Yuk kenali arti silent meow, cara meresponsnya, dan kapan perlu dicek ke vet.",
+    date: "2027-01-01",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "heart",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-meong-tanpa-suara-silent-meow.webp",
+    imageAlt:
+      "Ilustrasi kucing British Shorthair abu-abu bermata tembaga duduk manis di atas sofa, menatap ke atas dengan mulut sedikit terbuka seperti mengeong tanpa suara, cahaya pagi yang lembut, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu sedang rebahan, lalu si anabul datang, duduk manis di depanmu, menatap dalam-dalam, dan membuka mulutnya lebar-lebar seperti mau bilang sesuatu yang penting. Kamu sudah siap mendengar "meong" yang lantang. Tapi yang keluar... tidak ada. Atau paling banter cuma desahan tipis yang nyaris tak terdengar. Mulutnya bergerak, suaranya entah ke mana.</p>
+      <p>Selamat, kamu baru saja menerima <em>silent meow</em>, alias meong tanpa suara. Banyak pemilik kucing menganggap ini salah satu ekspresi paling menggemaskan dari anabul. Tapi sebenarnya, apa sih yang sedang terjadi? Yuk kita bahas santai, sambil menikmati hari pertama tahun yang baru.</p>
+
+      <h2>1. Mungkin ada suaranya, tapi telinga kita yang kurang peka</h2>
+      <p>Salah satu dugaan yang sering dibicarakan adalah bahwa sebagian meong itu sebenarnya tetap bersuara, hanya saja terlalu pelan atau nadanya sulit ditangkap telinga manusia. Pendengaran kucing dikenal jauh lebih tajam daripada kita, jadi bisa saja "obrolan" itu terdengar jelas bagi sesama kucing, sementara kita cuma melihat mulut yang membuka dan menutup.</p>
+      <p>Perlu dicatat, belum ada satu jawaban pasti yang disepakati semua orang soal ini. Anggap saja sebagai salah satu kemungkinan yang masuk akal, bukan rumus baku.</p>
+
+      <h2>2. Versi "sopan" dari permintaan</h2>
+      <p>Banyak pemilik kucing memperhatikan bahwa silent meow sering muncul saat anabul sedang meminta sesuatu dengan halus: minta dielus, minta ditemani, atau sekadar ingin diperhatikan. Kalau meong biasa itu seperti mengetuk pintu, silent meow lebih mirip mengintip sambil tersenyum dari balik pintu.</p>
+      <p>Menariknya, kucing dewasa jarang mengeong ke sesama kucing dewasa. Meong sering dianggap sebagai "bahasa khusus" yang dipakai kucing untuk berkomunikasi dengan manusia. Kalau kamu ingin kenal lebih jauh dengan ragam suara anabul, coba baca juga panduan <a href="/artikel/arti-suara-kucing-meong-dengkur-desis/">arti meong, dengkur, dan desis kucing</a>.</p>
+
+      <h2>3. Tanda ia merasa dekat dan nyaman</h2>
+      <p>Silent meow biasanya datang bersama bahasa tubuh yang santai: mata setengah terpejam, telinga menghadap ke depan, ekor tegak atau bergerak tenang. Kombinasi seperti ini umumnya menandakan anabul sedang dalam suasana hati yang baik dan merasa aman di dekatmu.</p>
+      <p>Kalau setelah meong tanpa suara itu ia juga memberi kedipan lambat, jangan ragu membalasnya. Itu momen manis yang sering dianggap sebagai "ucapan sayang" versi kucing, seperti yang pernah kita bahas di artikel <a href="/artikel/kedipan-pelan-kucing-slow-blink/">kedipan pelan alias slow blink</a>.</p>
+
+      <h2>4. Ia sudah tahu kamu bakal paham</h2>
+      <p>Kucing itu pembelajar yang cerdik. Kalau dulu meong pelan saja sudah cukup membuatmu bangun dan mengambilkan camilan, buat apa repot-repot berteriak? Lama-lama, sebagian anabul seolah menemukan bahwa gerakan mulut plus tatapan memelas sudah sangat efektif.</p>
+      <p>Hasilnya, kamu punya "kode rahasia" berdua. Orang lain mungkin tidak sadar ia sedang bicara, tapi kamu langsung tahu: oh, mangkuknya kosong. Atau: oh, dia mau duduk di pangkuan. Mirip dengan anabul yang hafal jadwalmu dan sudah <a href="/artikel/kucing-menunggu-di-depan-pintu/">menunggu di depan pintu</a> sebelum kamu pulang.</p>
+
+      <h2>Cara merespons silent meow dengan baik</h2>
+      <ul>
+        <li><strong>Perhatikan konteksnya.</strong> Lihat jam, posisi anabul, dan arah tatapannya. Dekat mangkuk? Mungkin soal makanan. Di sebelah pangkuanmu? Mungkin minta dipangku.</li>
+        <li><strong>Balas dengan suara lembut.</strong> Banyak kucing tampak senang diajak "ngobrol". Tidak perlu paham bahasanya, nada yang ramah biasanya sudah cukup.</li>
+        <li><strong>Jangan selalu menuruti permintaan camilan.</strong> Menggemaskan bukan berarti setiap silent meow harus dibayar snack. Tetap ikuti porsi makan yang wajar.</li>
+        <li><strong>Hargai kalau ia hanya ingin ditemani.</strong> Kadang yang ia minta cuma kehadiranmu. Elusan sebentar atau duduk di dekatnya bisa jadi jawaban terbaik.</li>
+      </ul>
+
+      <h2>Kapan sebaiknya dicek ke dokter hewan?</h2>
+      <p>Silent meow yang muncul sesekali, sementara anabul tetap aktif, makan dengan lahap, dan suaranya normal di waktu lain, umumnya bukan hal yang perlu dikhawatirkan. Namun, ada baiknya waspada kalau:</p>
+      <ul>
+        <li>Kucing yang biasanya cerewet tiba-tiba kehilangan suara sama sekali dalam waktu yang cukup lama.</li>
+        <li>Suaranya terdengar serak atau berubah drastis.</li>
+        <li>Perubahan suara disertai tanda lain seperti bersin terus-menerus, susah menelan, nafsu makan turun, atau tampak lesu.</li>
+      </ul>
+      <p>Dalam kondisi seperti itu, sebaiknya konsultasikan ke dokter hewan supaya penyebabnya bisa diperiksa langsung. Kamu yang paling kenal kebiasaan anabulmu, jadi percayakan pada insting itu.</p>
+
+      <h2>Penutup: obrolan tanpa kata</h2>
+      <p>Silent meow adalah pengingat bahwa komunikasi dengan kucing tidak selalu soal suara. Ada tatapan, kedipan, posisi ekor, dan mulut kecil yang membuka tanpa bunyi. Semakin sering kamu memperhatikan, semakin lancar "percakapan" kalian, walau tanpa kata sedikit pun.</p>
+      <p>Jadi lain kali anabul membuka mulut tanpa suara di depanmu, jangan buru-buru mengira ia lupa caranya mengeong. Bisa jadi ia sedang bilang hal paling manis hari ini, dengan cara yang hanya kalian berdua yang mengerti.</p>
+    `,
+  },
+  {
     slug: "kucing-duduk-atau-tidur-membelakangimu",
     title: "Pantat Menghadapmu, Bukan Berarti Cuek: Kenapa Kucing Suka Duduk atau Tidur Membelakangimu?",
     category: "Perilaku",
