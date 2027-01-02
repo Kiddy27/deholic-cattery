@@ -24,6 +24,56 @@
 
 window.ARTICLES = [
   {
+    slug: "kucing-salam-hidung-nose-boop",
+    title: "Boop! Kenapa Kucing Suka Menyodorkan Hidung ke Hidung atau Jarimu?",
+    category: "Perilaku",
+    excerpt:
+      "Anabul tiba-tiba menempelkan hidung mungilnya ke jarimu? Yuk kenali arti salam hidung kucing dan cara membalasnya dengan sopan.",
+    date: "2027-01-02",
+    readTime: 5,
+    author: "Tim Deholic Cattery",
+    icon: "heart",
+    accent: ["#d9e1ea", "#f3d2b5"],
+    image: "assets/img/artikel/kucing-salam-hidung-nose-boop.webp",
+    imageAlt:
+      "Ilustrasi kucing British Shorthair abu-abu bermata tembaga menjulurkan hidungnya untuk menyentuh ujung jari manusia dengan lembut, suasana ruang tamu yang hangat, gaya pastel lembut tanpa teks",
+    content: `
+      <p>Kamu sedang duduk santai, lalu tanpa aba-aba si anabul mendekat, menjulurkan leher, dan... <em>boop</em>. Hidung mungilnya yang dingin dan sedikit lembap menempel di ujung jarimu, atau bahkan langsung ke hidungmu. Sedetik saja, lalu ia pergi seolah tidak terjadi apa-apa. Kamu yang ditinggal malah senyum-senyum sendiri.</p>
+      <p>Momen kecil ini sering disebut "salam hidung" atau <em>nose boop</em>. Kelihatannya sepele, tapi bagi kucing, sentuhan hidung punya makna tersendiri. Yuk kita bahas santai, kenapa anabul suka menyapa dengan cara ini dan bagaimana membalasnya tanpa bikin ia ilfeel.</p>
+
+      <h2>1. Hidung adalah "kartu nama" kucing</h2>
+      <p>Penciuman kucing dikenal jauh lebih tajam daripada manusia. Buat mereka, aroma itu seperti informasi lengkap: siapa kamu, habis dari mana, barusan pegang apa. Saat anabul menempelkan hidung ke jarimu, ia sebenarnya sedang "membaca" kabar terbaru tentangmu.</p>
+      <p>Itulah kenapa jari yang baru saja memegang bawang, sabun, atau camilan ikan sering mendapat perhatian ekstra. Jangan heran kalau ia mengendus agak lama, lalu memasang wajah serius seperti detektif yang sedang menyelidiki kasus.</p>
+
+      <h2>2. Sapaan ramah ala sesama kucing</h2>
+      <p>Banyak pemilik yang punya lebih dari satu kucing memperhatikan bahwa anabul yang akrab sering saling menempelkan hidung saat bertemu. Kesannya mirip orang yang saling sapa "hai" di depan rumah. Ketika anabul melakukannya padamu, besar kemungkinan ia sedang memperlakukanmu sebagai bagian dari kelompoknya.</p>
+      <p>Salam hidung sering datang satu paket dengan gestur sayang lain. Setelah boop, kadang ia lanjut menggosokkan pipi atau <a href="/artikel/kucing-suka-menyundul-kepala/">menyundulkan kepalanya</a> ke tanganmu. Kalau sudah begitu, selamat: kamu resmi lolos seleksi teman dekat.</p>
+
+      <h2>3. Cara mengecek situasi dengan aman</h2>
+      <p>Tidak semua salam hidung berarti "aku sayang kamu". Kadang itu cara anabul berkenalan dengan hati-hati. Kucing yang baru datang ke rumah atau baru bertemu orang asing biasanya mendekat pelan, menjulurkan hidung sejauh mungkin, sambil badannya tetap siap mundur.</p>
+      <p>Ini wajar banget. Ia sedang menimbang apakah kamu aman. Kalau kamu sedang dalam tahap pendekatan dengan anabul baru, beri ia waktu, seperti tips di artikel <a href="/artikel/menyambut-kucing-baru-di-rumah/">menyambut kucing baru di rumah</a>. Biarkan ia yang memutuskan kapan boop pertamanya terjadi.</p>
+
+      <h2>4. Minta perhatian dengan gaya elegan</h2>
+      <p>Sebagian anabul tahu persis bahwa satu boop di pipi atau hidungmu bisa membuatmu langsung menoleh. Apalagi kalau kamu sedang sibuk menatap layar. Daripada mengeong keras, cukup sentuhan hidung singkat, dan perhatianmu otomatis jadi miliknya. Efisien, sopan, dan sangat kucing.</p>
+
+      <h2>Cara membalas salam hidung dengan sopan</h2>
+      <ul>
+        <li><strong>Tawarkan, jangan paksakan.</strong> Ulurkan satu jari pelan-pelan setinggi hidungnya, lalu diam. Biarkan anabul yang memilih mau mendekat atau tidak.</li>
+        <li><strong>Jangan langsung menyentuh hidungnya.</strong> Hidung kucing termasuk area sensitif. Menekannya tiba-tiba bisa terasa mengagetkan, jadi lebih baik ia yang menyentuhmu.</li>
+        <li><strong>Lanjutkan dengan elusan ringan kalau ia mau.</strong> Setelah boop, banyak kucing senang dielus di pipi atau bawah dagu. Perhatikan reaksinya: kalau ia menjauh, hargai pilihannya.</li>
+        <li><strong>Balas dengan kedipan.</strong> Selain boop, kamu bisa menjawab dengan <a href="/artikel/kedipan-pelan-kucing-slow-blink/">kedipan pelan alias slow blink</a>. Banyak anabul tampak membalasnya dengan kedipan juga.</li>
+        <li><strong>Jaga tangan tetap bersih dari aroma menyengat.</strong> Bau parfum atau sabun yang terlalu kuat mungkin membuat anabul enggan mendekat. Ini tidak wajib, tapi bisa membantu.</li>
+      </ul>
+
+      <h2>Kalau hidungnya terasa berbeda dari biasanya</h2>
+      <p>Hidung kucing bisa terasa dingin, hangat, basah, atau kering tergantung suasana, jadi satu kali sentuhan saja tidak bisa dijadikan patokan kesehatan. Yang lebih penting adalah perubahan yang menetap. Kalau kamu melihat ingus yang tidak biasa, bersin terus-menerus, luka atau kerak di hidung, atau anabul tampak lesu dan nafsu makannya turun, sebaiknya konsultasikan ke dokter hewan supaya bisa diperiksa langsung.</p>
+
+      <h2>Penutup: sapaan kecil, makna besar</h2>
+      <p>Salam hidung mungkin cuma berlangsung sedetik, tapi di balik boop itu ada rasa penasaran, rasa aman, dan sedikit keinginan untuk diperhatikan. Semakin kamu menghargai cara anabul berkomunikasi, semakin sering ia mampir untuk menyapa.</p>
+      <p>Jadi kalau besok pagi ada hidung dingin yang tiba-tiba menempel di wajahmu, jangan kaget. Itu mungkin cara paling manis anabul bilang, "Selamat pagi, aku di sini." Balas saja dengan senyum, satu jari yang terulur, dan mungkin... semangkuk sarapan tepat waktu.</p>
+    `,
+  },
+  {
     slug: "kucing-meong-tanpa-suara-silent-meow",
     title: "Mulut Terbuka, Suaranya Hilang: Kenapa Kucing Suka Silent Meow?",
     category: "Perilaku",
